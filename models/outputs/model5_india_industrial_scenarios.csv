@@ -1,0 +1,11 @@
+entity_id,entity_name,metric_name,model_name,year,point_forecast,lower_80,upper_80,lower_95,upper_95,backtest_mape_pct,backtest_rmse,is_selected_model,data_status
+IND,India,india_production_total_inr_cr,Damped_Trend_Scenario,2026,204754.2,195390.3,210105.1,191231.9,214673.8,,,True,small_n_trend_scenario
+IND,India,india_production_total_inr_cr,Damped_Trend_Scenario,2027,235529.8,214479.5,248000.8,209914.9,253393.6,,,True,small_n_trend_scenario
+IND,India,india_production_total_inr_cr,Damped_Trend_Scenario,2028,270931.0,235433.7,292731.7,230423.2,299097.1,,,True,small_n_trend_scenario
+IND,India,india_production_total_inr_cr,Damped_Trend_Scenario,2029,311653.2,258435.2,345530.4,252935.1,353043.9,,,True,small_n_trend_scenario
+IND,India,india_production_total_inr_cr,Damped_Trend_Scenario,2030,358496.2,283683.8,407852.2,277646.4,416720.9,,,True,small_n_trend_scenario
+IND,India,india_exports_inr_cr,Damped_Trend_Scenario,2026,46877.3,43918.6,48567.9,36610.5,58262.9,,,True,small_n_trend_scenario
+IND,India,india_exports_inr_cr,Damped_Trend_Scenario,2027,57190.3,50199.0,61389.9,41845.9,73644.3,,,True,small_n_trend_scenario
+IND,India,india_exports_inr_cr,Damped_Trend_Scenario,2028,69772.1,57377.5,77596.8,47829.8,93086.4,,,True,small_n_trend_scenario
+IND,India,india_exports_inr_cr,Damped_Trend_Scenario,2029,85122.0,65582.4,98082.4,54669.5,117661.2,,,True,small_n_trend_scenario
+IND,India,india_exports_inr_cr,Damped_Trend_Scenario,2030,103848.9,74960.7,123976.1,62487.2,148723.8,,,True,small_n_trend_scenario

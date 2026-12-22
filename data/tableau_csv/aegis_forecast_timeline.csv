@@ -1,0 +1,1066 @@
+entity_id,entity_name,year,series_type,model_name,value_bn,lower_80,upper_80,lower_95,upper_95,backtest_mape_pct,is_selected_model
+AUS,Australia,2026,Forecast,ARIMA_Log,26.165,25.523,26.806,25.184,27.146,16.84,True
+AUS,Australia,2027,Forecast,ARIMA_Log,26.054,25.146,26.962,24.666,27.442,16.84,True
+AUS,Australia,2028,Forecast,ARIMA_Log,26.115,25.004,27.227,24.416,27.815,16.84,True
+AUS,Australia,2029,Forecast,ARIMA_Log,26.081,24.798,27.365,24.119,28.044,16.84,True
+AUS,Australia,2030,Forecast,ARIMA_Log,26.1,24.665,27.535,23.906,28.294,16.84,True
+AUS,Australia,2026,Forecast,Holt_Damped,25.976,25.312,26.64,24.96,26.991,16.63,False
+AUS,Australia,2027,Forecast,Holt_Damped,25.985,25.046,26.924,24.549,27.421,16.63,False
+AUS,Australia,2028,Forecast,Holt_Damped,25.993,24.842,27.143,24.234,27.752,16.63,False
+AUS,Australia,2029,Forecast,Holt_Damped,25.999,24.671,27.327,23.968,28.03,16.63,False
+AUS,Australia,2030,Forecast,Holt_Damped,26.004,24.519,27.489,23.734,28.275,16.63,False
+AUS,Australia,2026,Forecast,Naive_Drift,26.359,25.669,27.049,25.304,27.414,15.99,False
+AUS,Australia,2027,Forecast,Naive_Drift,26.753,25.777,27.73,25.261,28.246,15.99,False
+AUS,Australia,2028,Forecast,Naive_Drift,27.148,25.952,28.343,25.32,28.976,15.99,False
+AUS,Australia,2029,Forecast,Naive_Drift,27.542,26.162,28.923,25.432,29.653,15.99,False
+AUS,Australia,2030,Forecast,Naive_Drift,27.937,26.393,29.48,25.577,30.296,15.99,False
+AUS,Australia,1990,Observed,Observed_US_CPI_Deflated,12.161586463929716,,,,,,True
+AUS,Australia,1991,Observed,Observed_US_CPI_Deflated,12.223149105259536,,,,,,True
+AUS,Australia,1992,Observed,Observed_US_CPI_Deflated,11.624939066632924,,,,,,True
+AUS,Australia,1993,Observed,Observed_US_CPI_Deflated,11.048390078209732,,,,,,True
+AUS,Australia,1994,Observed,Observed_US_CPI_Deflated,11.928317792346782,,,,,,True
+AUS,Australia,1995,Observed,Observed_US_CPI_Deflated,11.92350549032666,,,,,,True
+AUS,Australia,1996,Observed,Observed_US_CPI_Deflated,12.395266061378736,,,,,,True
+AUS,Australia,1997,Observed,Observed_US_CPI_Deflated,11.719509827429725,,,,,,True
+AUS,Australia,1998,Observed,Observed_US_CPI_Deflated,10.334493083396108,,,,,,True
+AUS,Australia,1999,Observed,Observed_US_CPI_Deflated,11.056169887922012,,,,,,True
+AUS,Australia,2000,Observed,Observed_US_CPI_Deflated,10.011642555249713,,,,,,True
+AUS,Australia,2001,Observed,Observed_US_CPI_Deflated,9.42777848657613,,,,,,True
+AUS,Australia,2002,Observed,Observed_US_CPI_Deflated,10.471264404739093,,,,,,True
+AUS,Australia,2003,Observed,Observed_US_CPI_Deflated,12.789769410507294,,,,,,True
+AUS,Australia,2004,Observed,Observed_US_CPI_Deflated,15.051995005141608,,,,,,True
+AUS,Australia,2005,Observed,Observed_US_CPI_Deflated,16.06614014977385,,,,,,True
+AUS,Australia,2006,Observed,Observed_US_CPI_Deflated,16.74210981367138,,,,,,True
+AUS,Australia,2007,Observed,Observed_US_CPI_Deflated,19.646142564009686,,,,,,True
+AUS,Australia,2008,Observed,Observed_US_CPI_Deflated,20.51234724167325,,,,,,True
+AUS,Australia,2009,Observed,Observed_US_CPI_Deflated,20.946853689287906,,,,,,True
+AUS,Australia,2010,Observed,Observed_US_CPI_Deflated,25.23663882867748,,,,,,True
+AUS,Australia,2011,Observed,Observed_US_CPI_Deflated,28.025302694545914,,,,,,True
+AUS,Australia,2012,Observed,Observed_US_CPI_Deflated,27.064198534384758,,,,,,True
+AUS,Australia,2013,Observed,Observed_US_CPI_Deflated,25.257910937158577,,,,,,True
+AUS,Australia,2014,Observed,Observed_US_CPI_Deflated,25.814295189090835,,,,,,True
+AUS,Australia,2015,Observed,Observed_US_CPI_Deflated,24.0462058602555,,,,,,True
+AUS,Australia,2016,Observed,Observed_US_CPI_Deflated,26.05425099509197,,,,,,True
+AUS,Australia,2017,Observed,Observed_US_CPI_Deflated,26.775765128401197,,,,,,True
+AUS,Australia,2018,Observed,Observed_US_CPI_Deflated,25.333814095071535,,,,,,True
+AUS,Australia,2019,Observed,Observed_US_CPI_Deflated,24.177856860072055,,,,,,True
+AUS,Australia,2020,Observed,Observed_US_CPI_Deflated,25.00192029036637,,,,,,True
+AUS,Australia,2021,Observed,Observed_US_CPI_Deflated,28.618464026783393,,,,,,True
+AUS,Australia,2022,Observed,Observed_US_CPI_Deflated,26.277005596197245,,,,,,True
+AUS,Australia,2023,Observed,Observed_US_CPI_Deflated,25.193515878434138,,,,,,True
+AUS,Australia,2024,Observed,Observed_US_CPI_Deflated,25.864596582293352,,,,,,True
+AUS,Australia,2025,Observed,Observed_US_CPI_Deflated,25.964708373803752,,,,,,True
+CAN,Canada,2026,Forecast,ARIMA_Log,29.456,26.998,31.913,25.699,33.213,10.35,False
+CAN,Canada,2027,Forecast,ARIMA_Log,30.214,26.739,33.689,24.901,35.527,10.35,False
+CAN,Canada,2028,Forecast,ARIMA_Log,30.509,26.253,34.765,24.002,37.016,10.35,False
+CAN,Canada,2029,Forecast,ARIMA_Log,30.622,25.708,35.537,23.108,38.136,10.35,False
+CAN,Canada,2030,Forecast,ARIMA_Log,30.666,25.171,36.161,22.265,39.067,10.35,False
+CAN,Canada,2026,Forecast,Holt_Damped,28.507,26.31,30.704,25.148,31.865,7.01,True
+CAN,Canada,2027,Forecast,Holt_Damped,30.247,27.141,33.354,25.497,34.997,7.01,True
+CAN,Canada,2028,Forecast,Holt_Damped,31.664,27.859,35.469,25.846,37.481,7.01,True
+CAN,Canada,2029,Forecast,Holt_Damped,32.816,28.422,37.21,26.099,39.533,7.01,True
+CAN,Canada,2030,Forecast,Holt_Damped,33.753,28.841,38.666,26.243,41.264,7.01,True
+CAN,Canada,2026,Forecast,Naive_Drift,27.754,25.325,30.182,24.041,31.467,9.33,False
+CAN,Canada,2027,Forecast,Naive_Drift,27.949,24.515,31.384,22.698,33.201,9.33,False
+CAN,Canada,2028,Forecast,Naive_Drift,28.145,23.939,32.352,21.714,34.576,9.33,False
+CAN,Canada,2029,Forecast,Naive_Drift,28.341,23.484,33.198,20.915,35.767,9.33,False
+CAN,Canada,2030,Forecast,Naive_Drift,28.537,23.106,33.967,20.234,36.839,9.33,False
+CAN,Canada,1990,Observed,Observed_US_CPI_Deflated,20.706385329078415,,,,,,True
+CAN,Canada,1991,Observed,Observed_US_CPI_Deflated,19.73261729039857,,,,,,True
+CAN,Canada,1992,Observed,Observed_US_CPI_Deflated,18.22399156688594,,,,,,True
+CAN,Canada,1993,Observed,Observed_US_CPI_Deflated,16.84835672158249,,,,,,True
+CAN,Canada,1994,Observed,Observed_US_CPI_Deflated,15.314564453024856,,,,,,True
+CAN,Canada,1995,Observed,Observed_US_CPI_Deflated,14.273754130916872,,,,,,True
+CAN,Canada,1996,Observed,Observed_US_CPI_Deflated,13.01951603264014,,,,,,True
+CAN,Canada,1997,Observed,Observed_US_CPI_Deflated,11.731699454193908,,,,,,True
+CAN,Canada,1998,Observed,Observed_US_CPI_Deflated,11.266613068161547,,,,,,True
+CAN,Canada,1999,Observed,Observed_US_CPI_Deflated,11.682990227692104,,,,,,True
+CAN,Canada,2000,Observed,Observed_US_CPI_Deflated,11.423318172069797,,,,,,True
+CAN,Canada,2001,Observed,Observed_US_CPI_Deflated,11.21132988937054,,,,,,True
+CAN,Canada,2002,Observed,Observed_US_CPI_Deflated,11.194185136546395,,,,,,True
+CAN,Canada,2003,Observed,Observed_US_CPI_Deflated,12.830478809878134,,,,,,True
+CAN,Canada,2004,Observed,Observed_US_CPI_Deflated,14.22539915443728,,,,,,True
+CAN,Canada,2005,Observed,Observed_US_CPI_Deflated,15.76313195121349,,,,,,True
+CAN,Canada,2006,Observed,Observed_US_CPI_Deflated,17.412408064914953,,,,,,True
+CAN,Canada,2007,Observed,Observed_US_CPI_Deflated,19.909858877006055,,,,,,True
+CAN,Canada,2008,Observed,Observed_US_CPI_Deflated,21.292816650402106,,,,,,True
+CAN,Canada,2009,Observed,Observed_US_CPI_Deflated,20.920435589937085,,,,,,True
+CAN,Canada,2010,Observed,Observed_US_CPI_Deflated,20.99532742005476,,,,,,True
+CAN,Canada,2011,Observed,Observed_US_CPI_Deflated,22.542430529543985,,,,,,True
+CAN,Canada,2012,Observed,Observed_US_CPI_Deflated,21.11335152733828,,,,,,True
+CAN,Canada,2013,Observed,Observed_US_CPI_Deflated,18.838418653738596,,,,,,True
+CAN,Canada,2014,Observed,Observed_US_CPI_Deflated,19.70944714843331,,,,,,True
+CAN,Canada,2015,Observed,Observed_US_CPI_Deflated,18.2215782347525,,,,,,True
+CAN,Canada,2016,Observed,Observed_US_CPI_Deflated,17.243496013549237,,,,,,True
+CAN,Canada,2017,Observed,Observed_US_CPI_Deflated,20.66515905996089,,,,,,True
+CAN,Canada,2018,Observed,Observed_US_CPI_Deflated,20.375262269250356,,,,,,True
+CAN,Canada,2019,Observed,Observed_US_CPI_Deflated,19.725347801999025,,,,,,True
+CAN,Canada,2020,Observed,Observed_US_CPI_Deflated,21.48255497945021,,,,,,True
+CAN,Canada,2021,Observed,Observed_US_CPI_Deflated,21.60377712748432,,,,,,True
+CAN,Canada,2022,Observed,Observed_US_CPI_Deflated,20.346546320020035,,,,,,True
+CAN,Canada,2023,Observed,Observed_US_CPI_Deflated,22.463315776560272,,,,,,True
+CAN,Canada,2024,Observed,Observed_US_CPI_Deflated,23.134016883898997,,,,,,True
+CAN,Canada,2025,Observed,Observed_US_CPI_Deflated,27.5579375131784,,,,,,True
+CHN,China,2026,Forecast,ARIMA_Log,251.461,240.942,261.98,235.379,267.543,19.01,False
+CHN,China,2027,Forecast,ARIMA_Log,256.183,241.307,271.059,233.44,278.926,19.01,False
+CHN,China,2028,Forecast,ARIMA_Log,260.773,242.554,278.992,232.918,288.628,19.01,False
+CHN,China,2029,Forecast,ARIMA_Log,265.231,244.193,286.269,233.067,297.395,19.01,False
+CHN,China,2030,Forecast,ARIMA_Log,269.558,246.037,293.079,233.597,305.518,19.01,False
+CHN,China,2026,Forecast,Holt_Damped,251.047,241.582,260.513,236.576,265.519,17.86,True
+CHN,China,2027,Forecast,Holt_Damped,255.29,241.903,268.676,234.824,275.755,17.86,True
+CHN,China,2028,Forecast,Holt_Damped,259.343,242.948,275.737,234.277,284.408,17.86,True
+CHN,China,2029,Forecast,Holt_Damped,263.215,244.284,282.146,234.272,292.158,17.86,True
+CHN,China,2030,Forecast,Holt_Damped,266.915,245.749,288.08,234.556,299.274,17.86,True
+CHN,China,2026,Forecast,Naive_Drift,253.139,247.305,258.972,244.22,262.057,13.39,False
+CHN,China,2027,Forecast,Naive_Drift,259.67,251.421,267.92,247.058,272.283,13.39,False
+CHN,China,2028,Forecast,Naive_Drift,266.202,256.098,276.305,250.755,281.649,13.39,False
+CHN,China,2029,Forecast,Naive_Drift,272.733,261.066,284.4,254.896,290.57,13.39,False
+CHN,China,2030,Forecast,Naive_Drift,279.265,266.221,292.308,259.322,299.207,13.39,False
+CHN,China,1990,Observed,Observed_US_CPI_Deflated,18.00660899583544,,,,,,True
+CHN,China,1991,Observed,Observed_US_CPI_Deflated,17.05926404312948,,,,,,True
+CHN,China,1992,Observed,Observed_US_CPI_Deflated,20.682501231677676,,,,,,True
+CHN,China,1993,Observed,Observed_US_CPI_Deflated,20.279783001874048,,,,,,True
+CHN,China,1994,Observed,Observed_US_CPI_Deflated,15.777872806531274,,,,,,True
+CHN,China,1995,Observed,Observed_US_CPI_Deflated,19.263827405270256,,,,,,True
+CHN,China,1996,Observed,Observed_US_CPI_Deflated,21.571646006678833,,,,,,True
+CHN,China,1997,Observed,Observed_US_CPI_Deflated,23.181823011903937,,,,,,True
+CHN,China,1998,Observed,Observed_US_CPI_Deflated,24.764509672861323,,,,,,True
+CHN,China,1999,Observed,Observed_US_CPI_Deflated,29.13201821411558,,,,,,True
+CHN,China,2000,Observed,Observed_US_CPI_Deflated,30.607318508829184,,,,,,True
+CHN,China,2001,Observed,Observed_US_CPI_Deflated,35.55450833282893,,,,,,True
+CHN,China,2002,Observed,Observed_US_CPI_Deflated,39.904672835776395,,,,,,True
+CHN,China,2003,Observed,Observed_US_CPI_Deflated,42.703646090749565,,,,,,True
+CHN,China,2004,Observed,Observed_US_CPI_Deflated,47.56389958908891,,,,,,True
+CHN,China,2005,Observed,Observed_US_CPI_Deflated,51.932305241609015,,,,,,True
+CHN,China,2006,Observed,Observed_US_CPI_Deflated,60.49518001124571,,,,,,True
+CHN,China,2007,Observed,Observed_US_CPI_Deflated,71.02950070538047,,,,,,True
+CHN,China,2008,Observed,Observed_US_CPI_Deflated,86.79235290791037,,,,,,True
+CHN,China,2009,Observed,Observed_US_CPI_Deflated,106.7239555358043,,,,,,True
+CHN,China,2010,Observed,Observed_US_CPI_Deflated,114.69860418633432,,,,,,True
+CHN,China,2011,Observed,Observed_US_CPI_Deflated,132.01347167885072,,,,,,True
+CHN,China,2012,Observed,Observed_US_CPI_Deflated,149.81978243615268,,,,,,True
+CHN,China,2013,Observed,Observed_US_CPI_Deflated,166.9298476388817,,,,,,True
+CHN,China,2014,Observed,Observed_US_CPI_Deflated,182.32523555209713,,,,,,True
+CHN,China,2015,Observed,Observed_US_CPI_Deflated,196.53882723079002,,,,,,True
+CHN,China,2016,Observed,Observed_US_CPI_Deflated,196.22897765476665,,,,,,True
+CHN,China,2017,Observed,Observed_US_CPI_Deflated,203.6988088402362,,,,,,True
+CHN,China,2018,Observed,Observed_US_CPI_Deflated,219.49398527288247,,,,,,True
+CHN,China,2019,Observed,Observed_US_CPI_Deflated,222.79708310734884,,,,,,True
+CHN,China,2020,Observed,Observed_US_CPI_Deflated,236.29201083929465,,,,,,True
+CHN,China,2021,Observed,Observed_US_CPI_Deflated,250.2204786476764,,,,,,True
+CHN,China,2022,Observed,Observed_US_CPI_Deflated,236.13715407246997,,,,,,True
+CHN,China,2023,Observed,Observed_US_CPI_Deflated,230.4476306074937,,,,,,True
+CHN,China,2024,Observed,Observed_US_CPI_Deflated,235.6656582665099,,,,,,True
+CHN,China,2025,Observed,Observed_US_CPI_Deflated,246.6072807454592,,,,,,True
+DEU,Germany,2026,Forecast,ARIMA_Log,92.788,79.559,106.018,72.562,113.015,20.47,False
+DEU,Germany,2027,Forecast,ARIMA_Log,88.814,70.104,107.523,60.209,117.418,20.47,False
+DEU,Germany,2028,Forecast,ARIMA_Log,90.44,67.526,113.355,55.407,125.474,20.47,False
+DEU,Germany,2029,Forecast,ARIMA_Log,89.763,63.303,116.222,49.31,130.215,20.47,False
+DEU,Germany,2030,Forecast,ARIMA_Log,90.043,60.46,119.626,44.815,135.271,20.47,False
+DEU,Germany,2026,Forecast,Holt_Damped,93.45,80.036,106.864,72.942,113.958,20.27,True
+DEU,Germany,2027,Forecast,Holt_Damped,101.422,82.452,120.392,72.42,130.425,20.27,True
+DEU,Germany,2028,Forecast,Holt_Damped,107.8,84.567,131.034,72.28,143.321,20.27,True
+DEU,Germany,2029,Forecast,Holt_Damped,112.903,86.075,139.73,71.887,153.918,20.27,True
+DEU,Germany,2030,Forecast,Holt_Damped,116.984,86.99,146.978,71.128,162.841,20.27,True
+DEU,Germany,2026,Forecast,Naive_Drift,83.815,69.666,97.963,62.184,105.446,22.22,False
+DEU,Germany,2027,Forecast,Naive_Drift,84.145,64.136,104.154,53.554,114.736,22.22,False
+DEU,Germany,2028,Forecast,Naive_Drift,84.475,59.97,108.981,47.009,121.942,22.22,False
+DEU,Germany,2029,Forecast,Naive_Drift,84.806,56.509,113.103,41.544,128.068,22.22,False
+DEU,Germany,2030,Forecast,Naive_Drift,85.136,53.499,116.773,36.767,133.504,22.22,False
+DEU,Germany,1990,Observed,Observed_US_CPI_Deflated,71.92611506596764,,,,,,True
+DEU,Germany,1991,Observed,Observed_US_CPI_Deflated,64.43424622200779,,,,,,True
+DEU,Germany,1992,Observed,Observed_US_CPI_Deflated,66.41670495291471,,,,,,True
+DEU,Germany,1993,Observed,Observed_US_CPI_Deflated,57.20931267131443,,,,,,True
+DEU,Germany,1994,Observed,Observed_US_CPI_Deflated,54.429962932929485,,,,,,True
+DEU,Germany,1995,Observed,Observed_US_CPI_Deflated,59.98116987956779,,,,,,True
+DEU,Germany,1996,Observed,Observed_US_CPI_Deflated,55.20242395405672,,,,,,True
+DEU,Germany,1997,Observed,Observed_US_CPI_Deflated,45.955603768801005,,,,,,True
+DEU,Germany,1998,Observed,Observed_US_CPI_Deflated,45.156264277595746,,,,,,True
+DEU,Germany,1999,Observed,Observed_US_CPI_Deflated,43.482148773586665,,,,,,True
+DEU,Germany,2000,Observed,Observed_US_CPI_Deflated,36.39279832265997,,,,,,True
+DEU,Germany,2001,Observed,Observed_US_CPI_Deflated,34.425830734639035,,,,,,True
+DEU,Germany,2002,Observed,Observed_US_CPI_Deflated,36.3851544556337,,,,,,True
+DEU,Germany,2003,Observed,Observed_US_CPI_Deflated,42.412793063903884,,,,,,True
+DEU,Germany,2004,Observed,Observed_US_CPI_Deflated,44.76583260650356,,,,,,True
+DEU,Germany,2005,Observed,Observed_US_CPI_Deflated,43.28927451729759,,,,,,True
+DEU,Germany,2006,Observed,Observed_US_CPI_Deflated,42.22694641616937,,,,,,True
+DEU,Germany,2007,Observed,Observed_US_CPI_Deflated,45.91215130992228,,,,,,True
+DEU,Germany,2008,Observed,Observed_US_CPI_Deflated,49.84841874609088,,,,,,True
+DEU,Germany,2009,Observed,Observed_US_CPI_Deflated,49.39281554826531,,,,,,True
+DEU,Germany,2010,Observed,Observed_US_CPI_Deflated,46.812961732982416,,,,,,True
+DEU,Germany,2011,Observed,Observed_US_CPI_Deflated,47.650535490331144,,,,,,True
+DEU,Germany,2012,Observed,Observed_US_CPI_Deflated,45.211718504429896,,,,,,True
+DEU,Germany,2013,Observed,Observed_US_CPI_Deflated,45.0264832165182,,,,,,True
+DEU,Germany,2014,Observed,Observed_US_CPI_Deflated,44.77536709283593,,,,,,True
+DEU,Germany,2015,Observed,Observed_US_CPI_Deflated,38.1871125943453,,,,,,True
+DEU,Germany,2016,Observed,Observed_US_CPI_Deflated,39.448333432024924,,,,,,True
+DEU,Germany,2017,Observed,Observed_US_CPI_Deflated,41.163200152759316,,,,,,True
+DEU,Germany,2018,Observed,Observed_US_CPI_Deflated,43.91235276099586,,,,,,True
+DEU,Germany,2019,Observed,Observed_US_CPI_Deflated,45.4970946635759,,,,,,True
+DEU,Germany,2020,Observed,Observed_US_CPI_Deflated,48.92883618124928,,,,,,True
+DEU,Germany,2021,Observed,Observed_US_CPI_Deflated,49.43817105790985,,,,,,True
+DEU,Germany,2022,Observed,Observed_US_CPI_Deflated,45.456028601296694,,,,,,True
+DEU,Germany,2023,Observed,Observed_US_CPI_Deflated,53.34984069446394,,,,,,True
+DEU,Germany,2024,Observed,Observed_US_CPI_Deflated,65.09191885309251,,,,,,True
+DEU,Germany,2025,Observed,Observed_US_CPI_Deflated,83.48466555003576,,,,,,True
+DZA,Algeria,2026,Forecast,ARIMA_Log,18.697,14.737,22.658,12.643,24.752,40.13,True
+DZA,Algeria,2027,Forecast,ARIMA_Log,18.697,13.097,24.298,10.135,27.26,40.13,True
+DZA,Algeria,2028,Forecast,ARIMA_Log,18.697,11.838,25.557,8.21,29.184,40.13,True
+DZA,Algeria,2029,Forecast,ARIMA_Log,18.697,10.777,26.618,6.588,30.807,40.13,True
+DZA,Algeria,2030,Forecast,ARIMA_Log,18.697,9.842,27.553,5.159,32.236,40.13,True
+DZA,Algeria,2026,Forecast,Holt_Damped,19.123,15.32,22.926,13.309,24.938,38.54,False
+DZA,Algeria,2027,Forecast,Holt_Damped,19.547,14.168,24.925,11.324,27.77,38.54,False
+DZA,Algeria,2028,Forecast,Holt_Damped,19.969,13.381,26.556,9.897,30.04,38.54,False
+DZA,Algeria,2029,Forecast,Holt_Damped,20.388,12.782,27.994,8.759,32.017,38.54,False
+DZA,Algeria,2030,Forecast,Holt_Damped,20.805,12.301,29.31,7.804,33.807,38.54,False
+DZA,Algeria,2026,Forecast,Naive_Drift,19.185,15.428,22.941,13.441,24.928,38.08,False
+DZA,Algeria,2027,Forecast,Naive_Drift,19.672,14.359,24.985,11.55,27.794,38.08,False
+DZA,Algeria,2028,Forecast,Naive_Drift,20.159,13.653,26.666,10.212,30.107,38.08,False
+DZA,Algeria,2029,Forecast,Naive_Drift,20.647,13.134,28.16,9.16,32.133,38.08,False
+DZA,Algeria,2030,Forecast,Naive_Drift,21.134,12.734,29.534,8.292,33.976,38.08,False
+DZA,Algeria,1990,Observed,Observed_US_CPI_Deflated,1.640363510536931,,,,,,True
+DZA,Algeria,1991,Observed,Observed_US_CPI_Deflated,0.9834511227719742,,,,,,True
+DZA,Algeria,1992,Observed,Observed_US_CPI_Deflated,1.7791927457850591,,,,,,True
+DZA,Algeria,1993,Observed,Observed_US_CPI_Deflated,2.095065249651048,,,,,,True
+DZA,Algeria,1994,Observed,Observed_US_CPI_Deflated,2.1345707808864187,,,,,,True
+DZA,Algeria,1995,Observed,Observed_US_CPI_Deflated,1.9203823879083906,,,,,,True
+DZA,Algeria,1996,Observed,Observed_US_CPI_Deflated,2.1947774317054276,,,,,,True
+DZA,Algeria,1997,Observed,Observed_US_CPI_Deflated,2.5875660149417863,,,,,,True
+DZA,Algeria,1998,Observed,Observed_US_CPI_Deflated,2.77857262587887,,,,,,True
+DZA,Algeria,1999,Observed,Observed_US_CPI_Deflated,2.598893816756809,,,,,,True
+DZA,Algeria,2000,Observed,Observed_US_CPI_Deflated,2.589243696999668,,,,,,True
+DZA,Algeria,2001,Observed,Observed_US_CPI_Deflated,2.7997998214528033,,,,,,True
+DZA,Algeria,2002,Observed,Observed_US_CPI_Deflated,2.767913871667029,,,,,,True
+DZA,Algeria,2003,Observed,Observed_US_CPI_Deflated,2.8427812692474705,,,,,,True
+DZA,Algeria,2004,Observed,Observed_US_CPI_Deflated,3.5163235543846607,,,,,,True
+DZA,Algeria,2005,Observed,Observed_US_CPI_Deflated,3.5497269972861427,,,,,,True
+DZA,Algeria,2006,Observed,Observed_US_CPI_Deflated,3.6376773599233245,,,,,,True
+DZA,Algeria,2007,Observed,Observed_US_CPI_Deflated,4.510535174752161,,,,,,True
+DZA,Algeria,2008,Observed,Observed_US_CPI_Deflated,5.693996942422668,,,,,,True
+DZA,Algeria,2009,Observed,Observed_US_CPI_Deflated,5.833908197452939,,,,,,True
+DZA,Algeria,2010,Observed,Observed_US_CPI_Deflated,6.164470389679471,,,,,,True
+DZA,Algeria,2011,Observed,Observed_US_CPI_Deflated,9.116808321554801,,,,,,True
+DZA,Algeria,2012,Observed,Observed_US_CPI_Deflated,9.627818681395325,,,,,,True
+DZA,Algeria,2013,Observed,Observed_US_CPI_Deflated,10.338681808751554,,,,,,True
+DZA,Algeria,2014,Observed,Observed_US_CPI_Deflated,11.877285517033473,,,,,,True
+DZA,Algeria,2015,Observed,Observed_US_CPI_Deflated,10.4073452443615,,,,,,True
+DZA,Algeria,2016,Observed,Observed_US_CPI_Deflated,10.089790595920357,,,,,,True
+DZA,Algeria,2017,Observed,Observed_US_CPI_Deflated,9.74038258293699,,,,,,True
+DZA,Algeria,2018,Observed,Observed_US_CPI_Deflated,9.045972781797387,,,,,,True
+DZA,Algeria,2019,Observed,Observed_US_CPI_Deflated,9.552347549215918,,,,,,True
+DZA,Algeria,2020,Observed,Observed_US_CPI_Deflated,8.890755463476333,,,,,,True
+DZA,Algeria,2021,Observed,Observed_US_CPI_Deflated,7.9706616469421245,,,,,,True
+DZA,Algeria,2022,Observed,Observed_US_CPI_Deflated,7.407059873622762,,,,,,True
+DZA,Algeria,2023,Observed,Observed_US_CPI_Deflated,14.206919598438498,,,,,,True
+DZA,Algeria,2024,Observed,Observed_US_CPI_Deflated,16.480138045502194,,,,,,True
+DZA,Algeria,2025,Observed,Observed_US_CPI_Deflated,18.69728496837111,,,,,,True
+ESP,Spain,2026,Forecast,ARIMA_Log,29.555,24.934,34.177,22.489,36.621,15.72,False
+ESP,Spain,2027,Forecast,ARIMA_Log,29.555,23.019,36.091,19.563,39.548,15.72,False
+ESP,Spain,2028,Forecast,ARIMA_Log,29.555,21.55,37.56,17.317,41.794,15.72,False
+ESP,Spain,2029,Forecast,ARIMA_Log,29.555,20.312,38.799,15.423,43.687,15.72,False
+ESP,Spain,2030,Forecast,ARIMA_Log,29.555,19.221,39.89,13.755,45.355,15.72,False
+ESP,Spain,2026,Forecast,Holt_Damped,29.77,25.147,34.393,22.701,36.839,15.71,False
+ESP,Spain,2027,Forecast,Holt_Damped,32.74,26.202,39.279,22.744,42.737,15.71,False
+ESP,Spain,2028,Forecast,Holt_Damped,35.117,27.109,43.125,22.874,47.36,15.71,False
+ESP,Spain,2029,Forecast,Holt_Damped,37.018,27.771,46.265,22.881,51.155,15.71,False
+ESP,Spain,2030,Forecast,Holt_Damped,38.539,28.2,48.877,22.733,54.345,15.71,False
+ESP,Spain,2026,Forecast,Naive_Drift,29.794,25.061,34.526,22.559,37.028,16.72,True
+ESP,Spain,2027,Forecast,Naive_Drift,30.032,23.34,36.724,19.8,40.263,16.72,True
+ESP,Spain,2028,Forecast,Naive_Drift,30.27,22.074,38.467,17.739,42.801,16.72,True
+ESP,Spain,2029,Forecast,Naive_Drift,30.508,21.044,39.973,16.039,44.978,16.72,True
+ESP,Spain,2030,Forecast,Naive_Drift,30.747,20.165,41.328,14.569,46.924,16.72,True
+ESP,Spain,1990,Observed,Observed_US_CPI_Deflated,21.215049233347564,,,,,,True
+ESP,Spain,1991,Observed,Observed_US_CPI_Deflated,20.32738964118171,,,,,,True
+ESP,Spain,1992,Observed,Observed_US_CPI_Deflated,20.692513862531428,,,,,,True
+ESP,Spain,1993,Observed,Observed_US_CPI_Deflated,16.4754004942562,,,,,,True
+ESP,Spain,1994,Observed,Observed_US_CPI_Deflated,16.138537111890223,,,,,,True
+ESP,Spain,1995,Observed,Observed_US_CPI_Deflated,17.793627461514614,,,,,,True
+ESP,Spain,1996,Observed,Observed_US_CPI_Deflated,17.066911686093338,,,,,,True
+ESP,Spain,1997,Observed,Observed_US_CPI_Deflated,14.567859088128213,,,,,,True
+ESP,Spain,1998,Observed,Observed_US_CPI_Deflated,15.024971438810788,,,,,,True
+ESP,Spain,1999,Observed,Observed_US_CPI_Deflated,15.813544430484509,,,,,,True
+ESP,Spain,2000,Observed,Observed_US_CPI_Deflated,14.140884651247932,,,,,,True
+ESP,Spain,2001,Observed,Observed_US_CPI_Deflated,13.683012035743735,,,,,,True
+ESP,Spain,2002,Observed,Observed_US_CPI_Deflated,13.533639760094347,,,,,,True
+ESP,Spain,2003,Observed,Observed_US_CPI_Deflated,16.595634389750035,,,,,,True
+ESP,Spain,2004,Observed,Observed_US_CPI_Deflated,19.151833541219297,,,,,,True
+ESP,Spain,2005,Observed,Observed_US_CPI_Deflated,19.415741932227917,,,,,,True
+ESP,Spain,2006,Observed,Observed_US_CPI_Deflated,20.28391812777182,,,,,,True
+ESP,Spain,2007,Observed,Observed_US_CPI_Deflated,22.937441644960003,,,,,,True
+ESP,Spain,2008,Observed,Observed_US_CPI_Deflated,24.469515889869275,,,,,,True
+ESP,Spain,2009,Observed,Observed_US_CPI_Deflated,22.292631117759257,,,,,,True
+ESP,Spain,2010,Observed,Observed_US_CPI_Deflated,21.424780548863556,,,,,,True
+ESP,Spain,2011,Observed,Observed_US_CPI_Deflated,20.752957805118157,,,,,,True
+ESP,Spain,2012,Observed,Observed_US_CPI_Deflated,19.47041294746035,,,,,,True
+ESP,Spain,2013,Observed,Observed_US_CPI_Deflated,17.54346522176877,,,,,,True
+ESP,Spain,2014,Observed,Observed_US_CPI_Deflated,17.198927735743485,,,,,,True
+ESP,Spain,2015,Observed,Observed_US_CPI_Deflated,15.187168681379601,,,,,,True
+ESP,Spain,2016,Observed,Observed_US_CPI_Deflated,13.83983855626141,,,,,,True
+ESP,Spain,2017,Observed,Observed_US_CPI_Deflated,15.513204087462627,,,,,,True
+ESP,Spain,2018,Observed,Observed_US_CPI_Deflated,16.823191139365715,,,,,,True
+ESP,Spain,2019,Observed,Observed_US_CPI_Deflated,15.93601682273565,,,,,,True
+ESP,Spain,2020,Observed,Observed_US_CPI_Deflated,15.980865131761394,,,,,,True
+ESP,Spain,2021,Observed,Observed_US_CPI_Deflated,17.46800816686035,,,,,,True
+ESP,Spain,2022,Observed,Observed_US_CPI_Deflated,16.78261081975388,,,,,,True
+ESP,Spain,2023,Observed,Observed_US_CPI_Deflated,19.320104306932812,,,,,,True
+ESP,Spain,2024,Observed,Observed_US_CPI_Deflated,19.040492629531613,,,,,,True
+ESP,Spain,2025,Observed,Observed_US_CPI_Deflated,29.55528287215603,,,,,,True
+FRA,France,2026,Forecast,ARIMA_Log,50.51,48.556,52.465,47.522,53.499,10.06,False
+FRA,France,2027,Forecast,ARIMA_Log,50.51,47.746,53.275,46.284,54.737,10.06,False
+FRA,France,2028,Forecast,ARIMA_Log,50.51,47.125,53.896,45.334,55.686,10.06,False
+FRA,France,2029,Forecast,ARIMA_Log,50.51,46.601,54.42,44.534,56.487,10.06,False
+FRA,France,2030,Forecast,ARIMA_Log,50.51,46.14,54.881,43.828,57.193,10.06,False
+FRA,France,2026,Forecast,Holt_Damped,49.969,47.995,51.943,46.951,52.988,9.03,True
+FRA,France,2027,Forecast,Holt_Damped,49.955,47.163,52.747,45.687,54.224,9.03,True
+FRA,France,2028,Forecast,Holt_Damped,49.943,46.524,53.363,44.715,55.171,9.03,True
+FRA,France,2029,Forecast,Holt_Damped,49.933,45.984,53.882,43.896,55.97,9.03,True
+FRA,France,2030,Forecast,Holt_Damped,49.924,45.509,54.339,43.174,56.673,9.03,True
+FRA,France,2026,Forecast,Naive_Drift,49.559,47.148,51.97,45.873,53.245,7.23,False
+FRA,France,2027,Forecast,Naive_Drift,49.133,45.724,52.542,43.92,54.345,7.23,False
+FRA,France,2028,Forecast,Naive_Drift,48.707,44.531,52.883,42.323,55.091,7.23,False
+FRA,France,2029,Forecast,Naive_Drift,48.281,43.459,53.103,40.909,55.653,7.23,False
+FRA,France,2030,Forecast,Naive_Drift,47.855,42.464,53.246,39.613,56.097,7.23,False
+FRA,France,1990,Observed,Observed_US_CPI_Deflated,64.89557868999344,,,,,,True
+FRA,France,1991,Observed,Observed_US_CPI_Deflated,62.42372709021355,,,,,,True
+FRA,France,1992,Observed,Observed_US_CPI_Deflated,64.02291687453548,,,,,,True
+FRA,France,1993,Observed,Observed_US_CPI_Deflated,58.69753412213602,,,,,,True
+FRA,France,1994,Observed,Observed_US_CPI_Deflated,59.62579553017332,,,,,,True
+FRA,France,1995,Observed,Observed_US_CPI_Deflated,62.408897490127195,,,,,,True
+FRA,France,1996,Observed,Observed_US_CPI_Deflated,58.899493797758126,,,,,,True
+FRA,France,1997,Observed,Observed_US_CPI_Deflated,51.23451231985396,,,,,,True
+FRA,France,1998,Observed,Observed_US_CPI_Deflated,48.903793024899464,,,,,,True
+FRA,France,1999,Observed,Observed_US_CPI_Deflated,46.506542279814504,,,,,,True
+FRA,France,2000,Observed,Observed_US_CPI_Deflated,39.19154011350089,,,,,,True
+FRA,France,2001,Observed,Observed_US_CPI_Deflated,37.44800248016767,,,,,,True
+FRA,France,2002,Observed,Observed_US_CPI_Deflated,40.48258195873057,,,,,,True
+FRA,France,2003,Observed,Observed_US_CPI_Deflated,49.80515440168131,,,,,,True
+FRA,France,2004,Observed,Observed_US_CPI_Deflated,55.97121243860848,,,,,,True
+FRA,France,2005,Observed,Observed_US_CPI_Deflated,53.95884340082032,,,,,,True
+FRA,France,2006,Observed,Observed_US_CPI_Deflated,53.88699777753479,,,,,,True
+FRA,France,2007,Observed,Observed_US_CPI_Deflated,58.015035768252346,,,,,,True
+FRA,France,2008,Observed,Observed_US_CPI_Deflated,61.196667848540685,,,,,,True
+FRA,France,2009,Observed,Observed_US_CPI_Deflated,62.60654660376479,,,,,,True
+FRA,France,2010,Observed,Observed_US_CPI_Deflated,56.62486468908291,,,,,,True
+FRA,France,2011,Observed,Observed_US_CPI_Deflated,57.10152844441479,,,,,,True
+FRA,France,2012,Observed,Observed_US_CPI_Deflated,51.83713675340517,,,,,,True
+FRA,France,2013,Observed,Observed_US_CPI_Deflated,52.92275934810525,,,,,,True
+FRA,France,2014,Observed,Observed_US_CPI_Deflated,53.26863332841566,,,,,,True
+FRA,France,2015,Observed,Observed_US_CPI_Deflated,45.6679113675741,,,,,,True
+FRA,France,2016,Observed,Observed_US_CPI_Deflated,45.175063924718614,,,,,,True
+FRA,France,2017,Observed,Observed_US_CPI_Deflated,46.368691780045644,,,,,,True
+FRA,France,2018,Observed,Observed_US_CPI_Deflated,48.467839180311856,,,,,,True
+FRA,France,2019,Observed,Observed_US_CPI_Deflated,46.7718256614551,,,,,,True
+FRA,France,2020,Observed,Observed_US_CPI_Deflated,49.024546388523994,,,,,,True
+FRA,France,2021,Observed,Observed_US_CPI_Deflated,51.38155801751812,,,,,,True
+FRA,France,2022,Observed,Observed_US_CPI_Deflated,44.33620385783705,,,,,,True
+FRA,France,2023,Observed,Observed_US_CPI_Deflated,46.31502668171597,,,,,,True
+FRA,France,2024,Observed,Observed_US_CPI_Deflated,48.035769469795625,,,,,,True
+FRA,France,2025,Observed,Observed_US_CPI_Deflated,49.984969096542955,,,,,,True
+GBR,United Kingdom,2026,Forecast,ARIMA_Log,62.42,56.433,68.407,53.267,71.574,9.82,True
+GBR,United Kingdom,2027,Forecast,ARIMA_Log,62.42,53.954,70.887,49.476,75.365,9.82,True
+GBR,United Kingdom,2028,Forecast,ARIMA_Log,62.42,52.051,72.79,46.567,78.274,9.82,True
+GBR,United Kingdom,2029,Forecast,ARIMA_Log,62.42,50.447,74.394,44.114,80.727,9.82,True
+GBR,United Kingdom,2030,Forecast,ARIMA_Log,62.42,49.033,75.808,41.953,82.887,9.82,True
+GBR,United Kingdom,2026,Forecast,Holt_Damped,65.396,59.451,71.341,56.307,74.485,9.67,False
+GBR,United Kingdom,2027,Forecast,Holt_Damped,65.395,56.987,73.802,52.541,78.249,9.67,False
+GBR,United Kingdom,2028,Forecast,Holt_Damped,65.394,55.096,75.691,49.651,81.137,9.67,False
+GBR,United Kingdom,2029,Forecast,Holt_Damped,65.393,53.503,77.283,47.214,83.571,9.67,False
+GBR,United Kingdom,2030,Forecast,Holt_Damped,65.392,52.098,78.686,45.068,85.716,9.67,False
+GBR,United Kingdom,2026,Forecast,Naive_Drift,65.009,58.348,71.67,54.825,75.193,11.97,False
+GBR,United Kingdom,2027,Forecast,Naive_Drift,64.621,55.201,74.041,50.219,79.023,11.97,False
+GBR,United Kingdom,2028,Forecast,Naive_Drift,64.232,52.695,75.77,46.594,81.871,11.97,False
+GBR,United Kingdom,2029,Forecast,Naive_Drift,63.844,50.522,77.166,43.476,84.212,11.97,False
+GBR,United Kingdom,2030,Forecast,Naive_Drift,63.456,48.561,78.35,40.684,86.227,11.97,False
+GBR,United Kingdom,1990,Observed,Observed_US_CPI_Deflated,78.99172965411626,,,,,,True
+GBR,United Kingdom,1991,Observed,Observed_US_CPI_Deflated,81.87412220053211,,,,,,True
+GBR,United Kingdom,1992,Observed,Observed_US_CPI_Deflated,77.01308470071008,,,,,,True
+GBR,United Kingdom,1993,Observed,Observed_US_CPI_Deflated,62.53344978892303,,,,,,True
+GBR,United Kingdom,1994,Observed,Observed_US_CPI_Deflated,61.67321216988194,,,,,,True
+GBR,United Kingdom,1995,Observed,Observed_US_CPI_Deflated,59.5629186879569,,,,,,True
+GBR,United Kingdom,1996,Observed,Observed_US_CPI_Deflated,58.2775233359698,,,,,,True
+GBR,United Kingdom,1997,Observed,Observed_US_CPI_Deflated,58.90102174965574,,,,,,True
+GBR,United Kingdom,1998,Observed,Observed_US_CPI_Deflated,59.93770010819742,,,,,,True
+GBR,United Kingdom,1999,Observed,Observed_US_CPI_Deflated,57.99734584894099,,,,,,True
+GBR,United Kingdom,2000,Observed,Observed_US_CPI_Deflated,54.152894394266134,,,,,,True
+GBR,United Kingdom,2001,Observed,Observed_US_CPI_Deflated,52.89054872272579,,,,,,True
+GBR,United Kingdom,2002,Observed,Observed_US_CPI_Deflated,58.300932375934735,,,,,,True
+GBR,United Kingdom,2003,Observed,Observed_US_CPI_Deflated,67.44032514288722,,,,,,True
+GBR,United Kingdom,2004,Observed,Observed_US_CPI_Deflated,75.60465751203317,,,,,,True
+GBR,United Kingdom,2005,Observed,Observed_US_CPI_Deflated,74.8263347091671,,,,,,True
+GBR,United Kingdom,2006,Observed,Observed_US_CPI_Deflated,75.50246386381126,,,,,,True
+GBR,United Kingdom,2007,Observed,Observed_US_CPI_Deflated,83.95982107167316,,,,,,True
+GBR,United Kingdom,2008,Observed,Observed_US_CPI_Deflated,80.26934745141739,,,,,,True
+GBR,United Kingdom,2009,Observed,Observed_US_CPI_Deflated,70.71777017184056,,,,,,True
+GBR,United Kingdom,2010,Observed,Observed_US_CPI_Deflated,69.54255766012449,,,,,,True
+GBR,United Kingdom,2011,Observed,Observed_US_CPI_Deflated,70.14392324840415,,,,,,True
+GBR,United Kingdom,2012,Observed,Observed_US_CPI_Deflated,67.5686554237696,,,,,,True
+GBR,United Kingdom,2013,Observed,Observed_US_CPI_Deflated,64.95027245172696,,,,,,True
+GBR,United Kingdom,2014,Observed,Observed_US_CPI_Deflated,67.07494345970409,,,,,,True
+GBR,United Kingdom,2015,Observed,Observed_US_CPI_Deflated,59.9902057193245,,,,,,True
+GBR,United Kingdom,2016,Observed,Observed_US_CPI_Deflated,52.662978791653174,,,,,,True
+GBR,United Kingdom,2017,Observed,Observed_US_CPI_Deflated,50.35363599144046,,,,,,True
+GBR,United Kingdom,2018,Observed,Observed_US_CPI_Deflated,52.70008056712766,,,,,,True
+GBR,United Kingdom,2019,Observed,Observed_US_CPI_Deflated,52.44316205537337,,,,,,True
+GBR,United Kingdom,2020,Observed,Observed_US_CPI_Deflated,53.420275267766655,,,,,,True
+GBR,United Kingdom,2021,Observed,Observed_US_CPI_Deflated,56.98541896358179,,,,,,True
+GBR,United Kingdom,2022,Observed,Observed_US_CPI_Deflated,51.84544822197334,,,,,,True
+GBR,United Kingdom,2023,Observed,Observed_US_CPI_Deflated,57.25811239700857,,,,,,True
+GBR,United Kingdom,2024,Observed,Observed_US_CPI_Deflated,67.86208718586367,,,,,,True
+GBR,United Kingdom,2025,Observed,Observed_US_CPI_Deflated,65.3976716733575,,,,,,True
+IND,India,2026,Forecast,ARIMA_Log,69.565,67.97,71.159,67.127,72.002,2.98,False
+IND,India,2027,Forecast,ARIMA_Log,70.762,68.507,73.016,67.315,74.209,2.98,False
+IND,India,2028,Forecast,ARIMA_Log,71.508,68.747,74.27,67.286,75.73,2.98,False
+IND,India,2029,Forecast,ARIMA_Log,71.971,68.783,75.16,67.096,76.846,2.98,False
+IND,India,2030,Forecast,ARIMA_Log,72.257,68.692,75.822,66.807,77.708,2.98,False
+IND,India,2026,Forecast,Holt_Damped,69.322,67.728,70.916,66.884,71.759,3.23,False
+IND,India,2027,Forecast,Holt_Damped,70.651,68.396,72.905,67.203,74.098,3.23,False
+IND,India,2028,Forecast,Holt_Damped,71.714,68.952,74.475,67.492,75.935,3.23,False
+IND,India,2029,Forecast,Holt_Damped,72.564,69.375,75.753,67.689,77.439,3.23,False
+IND,India,2030,Forecast,Holt_Damped,73.244,69.679,76.809,67.794,78.695,3.23,False
+IND,India,2026,Forecast,Naive_Drift,69.048,67.454,70.642,66.611,71.486,8.1,True
+IND,India,2027,Forecast,Naive_Drift,70.435,68.18,72.69,66.988,73.882,8.1,True
+IND,India,2028,Forecast,Naive_Drift,71.822,69.061,74.584,67.6,76.044,8.1,True
+IND,India,2029,Forecast,Naive_Drift,73.209,70.021,76.398,68.334,78.084,8.1,True
+IND,India,2030,Forecast,Naive_Drift,74.596,71.031,78.161,69.146,80.047,8.1,True
+IND,India,1990,Observed,Observed_US_CPI_Deflated,19.114406770318357,,,,,,True
+IND,India,1991,Observed,Observed_US_CPI_Deflated,15.005858595930587,,,,,,True
+IND,India,1992,Observed,Observed_US_CPI_Deflated,13.653853847501033,,,,,,True
+IND,India,1993,Observed,Observed_US_CPI_Deflated,13.541827992172006,,,,,,True
+IND,India,1994,Observed,Observed_US_CPI_Deflated,14.20031445396667,,,,,,True
+IND,India,1995,Observed,Observed_US_CPI_Deflated,15.172091938203973,,,,,,True
+IND,India,1996,Observed,Observed_US_CPI_Deflated,14.967011909088372,,,,,,True
+IND,India,1997,Observed,Observed_US_CPI_Deflated,16.92891039190882,,,,,,True
+IND,India,1998,Observed,Observed_US_CPI_Deflated,17.3327789847598,,,,,,True
+IND,India,1999,Observed,Observed_US_CPI_Deflated,19.77178164736936,,,,,,True
+IND,India,2000,Observed,Observed_US_CPI_Deflated,19.665410933732915,,,,,,True
+IND,India,2001,Observed,Observed_US_CPI_Deflated,19.544053728984363,,,,,,True
+IND,India,2002,Observed,Observed_US_CPI_Deflated,19.435284964393382,,,,,,True
+IND,India,2003,Observed,Observed_US_CPI_Deflated,21.045159749385746,,,,,,True
+IND,India,2004,Observed,Observed_US_CPI_Deflated,25.3960168839028,,,,,,True
+IND,India,2005,Observed,Observed_US_CPI_Deflated,28.001862475366014,,,,,,True
+IND,India,2006,Observed,Observed_US_CPI_Deflated,28.160956267325876,,,,,,True
+IND,India,2007,Observed,Observed_US_CPI_Deflated,32.29856074061366,,,,,,True
+IND,India,2008,Observed,Observed_US_CPI_Deflated,36.330856932888956,,,,,,True
+IND,India,2009,Observed,Observed_US_CPI_Deflated,42.779608494442954,,,,,,True
+IND,India,2010,Observed,Observed_US_CPI_Deflated,50.09834266123387,,,,,,True
+IND,India,2011,Observed,Observed_US_CPI_Deflated,52.298842804058815,,,,,,True
+IND,India,2012,Observed,Observed_US_CPI_Deflated,48.74350723897224,,,,,,True
+IND,India,2013,Observed,Observed_US_CPI_Deflated,48.229665418029676,,,,,,True
+IND,India,2014,Observed,Observed_US_CPI_Deflated,50.974494211088974,,,,,,True
+IND,India,2015,Observed,Observed_US_CPI_Deflated,51.29548375394361,,,,,,True
+IND,India,2016,Observed,Observed_US_CPI_Deflated,55.93199399797962,,,,,,True
+IND,India,2017,Observed,Observed_US_CPI_Deflated,62.502865111112854,,,,,,True
+IND,India,2018,Observed,Observed_US_CPI_Deflated,62.51202626384901,,,,,,True
+IND,India,2019,Observed,Observed_US_CPI_Deflated,66.21908453903342,,,,,,True
+IND,India,2020,Observed,Observed_US_CPI_Deflated,66.68373838960609,,,,,,True
+IND,India,2021,Observed,Observed_US_CPI_Deflated,66.69886923177175,,,,,,True
+IND,India,2022,Observed,Observed_US_CPI_Deflated,64.69933929563419,,,,,,True
+IND,India,2023,Observed,Observed_US_CPI_Deflated,63.98894585347563,,,,,,True
+IND,India,2024,Observed,Observed_US_CPI_Deflated,64.67544169187425,,,,,,True
+IND,India,2025,Observed,Observed_US_CPI_Deflated,67.66108911673933,,,,,,True
+ISR,Israel,2026,Forecast,ARIMA_Log,35.486,28.279,42.694,24.467,46.505,24.32,False
+ISR,Israel,2027,Forecast,ARIMA_Log,35.486,25.293,45.679,19.903,51.07,24.32,False
+ISR,Israel,2028,Forecast,ARIMA_Log,35.486,23.003,47.97,16.401,54.572,24.32,False
+ISR,Israel,2029,Forecast,ARIMA_Log,35.486,21.071,49.901,13.448,57.525,24.32,False
+ISR,Israel,2030,Forecast,ARIMA_Log,35.486,19.37,51.603,10.847,60.126,24.32,False
+ISR,Israel,2026,Forecast,Holt_Damped,37.213,30.434,43.993,26.849,47.578,22.1,True
+ISR,Israel,2027,Forecast,Holt_Damped,38.936,29.349,48.523,24.278,53.594,22.1,True
+ISR,Israel,2028,Forecast,Holt_Damped,40.65,28.908,52.392,22.698,58.602,22.1,True
+ISR,Israel,2029,Forecast,Holt_Damped,42.355,28.797,55.914,21.626,63.085,22.1,True
+ISR,Israel,2030,Forecast,Holt_Damped,44.052,28.893,59.211,20.876,67.228,22.1,True
+ISR,Israel,2026,Forecast,Naive_Drift,36.162,29.206,43.118,25.527,46.797,22.69,False
+ISR,Israel,2027,Forecast,Naive_Drift,36.837,27.0,46.675,21.798,51.877,22.69,False
+ISR,Israel,2028,Forecast,Naive_Drift,37.513,25.465,49.561,19.093,55.933,22.69,False
+ISR,Israel,2029,Forecast,Naive_Drift,38.188,24.276,52.1,16.919,59.458,22.69,False
+ISR,Israel,2030,Forecast,Naive_Drift,38.864,23.31,54.418,15.084,62.644,22.69,False
+ISR,Israel,1990,Observed,Observed_US_CPI_Deflated,11.843323017139026,,,,,,True
+ISR,Israel,1991,Observed,Observed_US_CPI_Deflated,16.250493288190356,,,,,,True
+ISR,Israel,1992,Observed,Observed_US_CPI_Deflated,12.35346746146769,,,,,,True
+ISR,Israel,1993,Observed,Observed_US_CPI_Deflated,12.720256029588619,,,,,,True
+ISR,Israel,1994,Observed,Observed_US_CPI_Deflated,12.428001414090659,,,,,,True
+ISR,Israel,1995,Observed,Observed_US_CPI_Deflated,12.180883538285338,,,,,,True
+ISR,Israel,1996,Observed,Observed_US_CPI_Deflated,12.658292733881611,,,,,,True
+ISR,Israel,1997,Observed,Observed_US_CPI_Deflated,12.487391192427646,,,,,,True
+ISR,Israel,1998,Observed,Observed_US_CPI_Deflated,11.601417553201069,,,,,,True
+ISR,Israel,1999,Observed,Observed_US_CPI_Deflated,10.731703784288769,,,,,,True
+ISR,Israel,2000,Observed,Observed_US_CPI_Deflated,11.296737369514593,,,,,,True
+ISR,Israel,2001,Observed,Observed_US_CPI_Deflated,11.219401485805088,,,,,,True
+ISR,Israel,2002,Observed,Observed_US_CPI_Deflated,10.4334628094159,,,,,,True
+ISR,Israel,2003,Observed,Observed_US_CPI_Deflated,10.480417355880784,,,,,,True
+ISR,Israel,2004,Observed,Observed_US_CPI_Deflated,10.751846464105382,,,,,,True
+ISR,Israel,2005,Observed,Observed_US_CPI_Deflated,10.695671553996577,,,,,,True
+ISR,Israel,2006,Observed,Observed_US_CPI_Deflated,10.84941510771477,,,,,,True
+ISR,Israel,2007,Observed,Observed_US_CPI_Deflated,12.836770495017735,,,,,,True
+ISR,Israel,2008,Observed,Observed_US_CPI_Deflated,15.019385284349065,,,,,,True
+ISR,Israel,2009,Observed,Observed_US_CPI_Deflated,13.929522604279088,,,,,,True
+ISR,Israel,2010,Observed,Observed_US_CPI_Deflated,14.860414278083597,,,,,,True
+ISR,Israel,2011,Observed,Observed_US_CPI_Deflated,15.3283100553051,,,,,,True
+ISR,Israel,2012,Observed,Observed_US_CPI_Deflated,14.434417945291203,,,,,,True
+ISR,Israel,2013,Observed,Observed_US_CPI_Deflated,16.01127619843257,,,,,,True
+ISR,Israel,2014,Observed,Observed_US_CPI_Deflated,17.174173695810072,,,,,,True
+ISR,Israel,2015,Observed,Observed_US_CPI_Deflated,15.975541957892,,,,,,True
+ISR,Israel,2016,Observed,Observed_US_CPI_Deflated,16.389633686973855,,,,,,True
+ISR,Israel,2017,Observed,Observed_US_CPI_Deflated,18.116771914412883,,,,,,True
+ISR,Israel,2018,Observed,Observed_US_CPI_Deflated,18.18191420614732,,,,,,True
+ISR,Israel,2019,Observed,Observed_US_CPI_Deflated,18.353548621664654,,,,,,True
+ISR,Israel,2020,Observed,Observed_US_CPI_Deflated,19.277303701561085,,,,,,True
+ISR,Israel,2021,Observed,Observed_US_CPI_Deflated,20.64001630365714,,,,,,True
+ISR,Israel,2022,Observed,Observed_US_CPI_Deflated,18.443201340557,,,,,,True
+ISR,Israel,2023,Observed,Observed_US_CPI_Deflated,21.082446034454513,,,,,,True
+ISR,Israel,2024,Observed,Observed_US_CPI_Deflated,34.69734092232585,,,,,,True
+ISR,Israel,2025,Observed,Observed_US_CPI_Deflated,35.4862958343123,,,,,,True
+ITA,Italy,2026,Forecast,ARIMA_Log,35.385,32.287,38.483,30.649,40.121,10.98,True
+ITA,Italy,2027,Forecast,ARIMA_Log,35.385,31.004,39.766,28.687,42.083,10.98,True
+ITA,Italy,2028,Forecast,ARIMA_Log,35.385,30.02,40.751,27.182,43.588,10.98,True
+ITA,Italy,2029,Forecast,ARIMA_Log,35.385,29.19,41.581,25.913,44.857,10.98,True
+ITA,Italy,2030,Forecast,ARIMA_Log,35.385,28.458,42.312,24.795,45.975,10.98,True
+ITA,Italy,2026,Forecast,Holt_Damped,35.384,32.286,38.483,30.647,40.122,10.98,False
+ITA,Italy,2027,Forecast,Holt_Damped,35.384,31.002,39.766,28.684,42.084,10.98,False
+ITA,Italy,2028,Forecast,Holt_Damped,35.383,30.016,40.751,27.178,43.589,10.98,False
+ITA,Italy,2029,Forecast,Holt_Damped,35.383,29.186,41.58,25.908,44.858,10.98,False
+ITA,Italy,2030,Forecast,Holt_Damped,35.383,28.454,42.312,24.789,45.976,10.98,False
+ITA,Italy,2026,Forecast,Naive_Drift,35.321,32.02,38.623,30.274,40.369,10.41,False
+ITA,Italy,2027,Forecast,Naive_Drift,35.258,30.589,39.927,28.12,42.396,10.41,False
+ITA,Italy,2028,Forecast,Naive_Drift,35.194,29.476,40.912,26.452,43.936,10.41,False
+ITA,Italy,2029,Forecast,Naive_Drift,35.131,28.528,41.733,25.036,45.225,10.41,False
+ITA,Italy,2030,Forecast,Naive_Drift,35.067,27.685,42.449,23.781,46.353,10.41,False
+ITA,Italy,1990,Observed,Observed_US_CPI_Deflated,37.61305249637608,,,,,,True
+ITA,Italy,1991,Observed,Observed_US_CPI_Deflated,37.56602431830817,,,,,,True
+ITA,Italy,1992,Observed,Observed_US_CPI_Deflated,37.460606483277914,,,,,,True
+ITA,Italy,1993,Observed,Observed_US_CPI_Deflated,29.93020415694934,,,,,,True
+ITA,Italy,1994,Observed,Observed_US_CPI_Deflated,28.882508781778533,,,,,,True
+ITA,Italy,1995,Observed,Observed_US_CPI_Deflated,26.730871626979237,,,,,,True
+ITA,Italy,1996,Observed,Observed_US_CPI_Deflated,31.420624905460965,,,,,,True
+ITA,Italy,1997,Observed,Observed_US_CPI_Deflated,29.762260755704975,,,,,,True
+ITA,Italy,1998,Observed,Observed_US_CPI_Deflated,30.280100621771616,,,,,,True
+ITA,Italy,1999,Observed,Observed_US_CPI_Deflated,29.903992600460114,,,,,,True
+ITA,Italy,2000,Observed,Observed_US_CPI_Deflated,27.361177695869642,,,,,,True
+ITA,Italy,2001,Observed,Observed_US_CPI_Deflated,26.128154597495193,,,,,,True
+ITA,Italy,2002,Observed,Observed_US_CPI_Deflated,28.475060650922675,,,,,,True
+ITA,Italy,2003,Observed,Observed_US_CPI_Deflated,34.56105764080407,,,,,,True
+ITA,Italy,2004,Observed,Observed_US_CPI_Deflated,37.972591222783,,,,,,True
+ITA,Italy,2005,Observed,Observed_US_CPI_Deflated,36.09128288499828,,,,,,True
+ITA,Italy,2006,Observed,Observed_US_CPI_Deflated,34.84037884064526,,,,,,True
+ITA,Italy,2007,Observed,Observed_US_CPI_Deflated,36.55971681060667,,,,,,True
+ITA,Italy,2008,Observed,Observed_US_CPI_Deflated,40.5555153780357,,,,,,True
+ITA,Italy,2009,Observed,Observed_US_CPI_Deflated,37.622838951161135,,,,,,True
+ITA,Italy,2010,Observed,Observed_US_CPI_Deflated,34.80526142361297,,,,,,True
+ITA,Italy,2011,Observed,Observed_US_CPI_Deflated,35.645201263333796,,,,,,True
+ITA,Italy,2012,Observed,Observed_US_CPI_Deflated,30.743868671408247,,,,,,True
+ITA,Italy,2013,Observed,Observed_US_CPI_Deflated,30.47953663547108,,,,,,True
+ITA,Italy,2014,Observed,Observed_US_CPI_Deflated,27.178636105485072,,,,,,True
+ITA,Italy,2015,Observed,Observed_US_CPI_Deflated,21.7483642009538,,,,,,True
+ITA,Italy,2016,Observed,Observed_US_CPI_Deflated,24.14018667612564,,,,,,True
+ITA,Italy,2017,Observed,Observed_US_CPI_Deflated,24.31513904186329,,,,,,True
+ITA,Italy,2018,Observed,Observed_US_CPI_Deflated,26.150662045400665,,,,,,True
+ITA,Italy,2019,Observed,Observed_US_CPI_Deflated,23.368603716012558,,,,,,True
+ITA,Italy,2020,Observed,Observed_US_CPI_Deflated,28.980257202605664,,,,,,True
+ITA,Italy,2021,Observed,Observed_US_CPI_Deflated,30.6481908020149,,,,,,True
+ITA,Italy,2022,Observed,Observed_US_CPI_Deflated,27.264224246873674,,,,,,True
+ITA,Italy,2023,Observed,Observed_US_CPI_Deflated,27.62059443623907,,,,,,True
+ITA,Italy,2024,Observed,Observed_US_CPI_Deflated,28.598359020624304,,,,,,True
+ITA,Italy,2025,Observed,Observed_US_CPI_Deflated,35.38513950371234,,,,,,True
+JPN,Japan,2026,Forecast,ARIMA_Log,45.686,41.902,49.47,39.9,51.471,19.07,True
+JPN,Japan,2027,Forecast,ARIMA_Log,45.686,40.334,51.037,37.504,53.867,19.07,True
+JPN,Japan,2028,Forecast,ARIMA_Log,45.686,39.131,52.24,35.665,55.706,19.07,True
+JPN,Japan,2029,Forecast,ARIMA_Log,45.686,38.118,53.254,34.115,57.256,19.07,True
+JPN,Japan,2030,Forecast,ARIMA_Log,45.686,37.224,54.147,32.749,58.622,19.07,True
+JPN,Japan,2026,Forecast,Holt_Damped,45.687,41.906,49.469,39.906,51.469,19.18,False
+JPN,Japan,2027,Forecast,Holt_Damped,45.688,40.341,51.036,37.512,53.865,19.18,False
+JPN,Japan,2028,Forecast,Holt_Damped,45.689,39.14,52.239,35.676,55.703,19.18,False
+JPN,Japan,2029,Forecast,Holt_Damped,45.69,38.127,53.253,34.127,57.253,19.18,False
+JPN,Japan,2030,Forecast,Holt_Damped,45.691,37.235,54.147,32.763,58.619,19.18,False
+JPN,Japan,2026,Forecast,Naive_Drift,45.498,41.535,49.461,39.439,51.557,18.12,False
+JPN,Japan,2027,Forecast,Naive_Drift,45.311,39.706,50.915,36.742,53.879,18.12,False
+JPN,Japan,2028,Forecast,Naive_Drift,45.123,38.259,51.987,34.629,55.618,18.12,False
+JPN,Japan,2029,Forecast,Naive_Drift,44.936,37.01,52.862,32.819,57.054,18.12,False
+JPN,Japan,2030,Forecast,Naive_Drift,44.749,35.887,53.61,31.201,58.296,18.12,False
+JPN,Japan,1990,Observed,Observed_US_CPI_Deflated,52.2446328700342,,,,,,True
+JPN,Japan,1991,Observed,Observed_US_CPI_Deflated,57.05709516596502,,,,,,True
+JPN,Japan,1992,Observed,Observed_US_CPI_Deflated,60.80820244139136,,,,,,True
+JPN,Japan,1993,Observed,Observed_US_CPI_Deflated,67.85060906720497,,,,,,True
+JPN,Japan,1994,Observed,Observed_US_CPI_Deflated,72.41326127636093,,,,,,True
+JPN,Japan,1995,Observed,Observed_US_CPI_Deflated,77.71037453094131,,,,,,True
+JPN,Japan,1996,Observed,Observed_US_CPI_Deflated,66.55985087644655,,,,,,True
+JPN,Japan,1997,Observed,Observed_US_CPI_Deflated,60.00092212468914,,,,,,True
+JPN,Japan,1998,Observed,Observed_US_CPI_Deflated,55.03313386563947,,,,,,True
+JPN,Japan,1999,Observed,Observed_US_CPI_Deflated,61.35890760882938,,,,,,True
+JPN,Japan,2000,Observed,Observed_US_CPI_Deflated,62.63975819702293,,,,,,True
+JPN,Japan,2001,Observed,Observed_US_CPI_Deflated,54.557592921338895,,,,,,True
+JPN,Japan,2002,Observed,Observed_US_CPI_Deflated,51.82908969724043,,,,,,True
+JPN,Japan,2003,Observed,Observed_US_CPI_Deflated,54.74036493546611,,,,,,True
+JPN,Japan,2004,Observed,Observed_US_CPI_Deflated,56.8938795095761,,,,,,True
+JPN,Japan,2005,Observed,Observed_US_CPI_Deflated,53.765727175372525,,,,,,True
+JPN,Japan,2006,Observed,Observed_US_CPI_Deflated,48.85455371647966,,,,,,True
+JPN,Japan,2007,Observed,Observed_US_CPI_Deflated,46.33065435128702,,,,,,True
+JPN,Japan,2008,Observed,Observed_US_CPI_Deflated,51.03728998701641,,,,,,True
+JPN,Japan,2009,Observed,Observed_US_CPI_Deflated,56.85787254827027,,,,,,True
+JPN,Japan,2010,Observed,Observed_US_CPI_Deflated,59.408136767610664,,,,,,True
+JPN,Japan,2011,Observed,Observed_US_CPI_Deflated,64.02476656841188,,,,,,True
+JPN,Japan,2012,Observed,Observed_US_CPI_Deflated,61.95178451878226,,,,,,True
+JPN,Japan,2013,Observed,Observed_US_CPI_Deflated,49.87830900445352,,,,,,True
+JPN,Japan,2014,Observed,Observed_US_CPI_Deflated,46.959106851435976,,,,,,True
+JPN,Japan,2015,Observed,Observed_US_CPI_Deflated,42.1061033057928,,,,,,True
+JPN,Japan,2016,Observed,Observed_US_CPI_Deflated,45.9305726005881,,,,,,True
+JPN,Japan,2017,Observed,Observed_US_CPI_Deflated,43.541370447753465,,,,,,True
+JPN,Japan,2018,Observed,Observed_US_CPI_Deflated,45.7959371900534,,,,,,True
+JPN,Japan,2019,Observed,Observed_US_CPI_Deflated,47.07972676267563,,,,,,True
+JPN,Japan,2020,Observed,Observed_US_CPI_Deflated,47.060747004453404,,,,,,True
+JPN,Japan,2021,Observed,Observed_US_CPI_Deflated,46.89830137785726,,,,,,True
+JPN,Japan,2022,Observed,Observed_US_CPI_Deflated,34.94181156668353,,,,,,True
+JPN,Japan,2023,Observed,Observed_US_CPI_Deflated,37.41260302276181,,,,,,True
+JPN,Japan,2024,Observed,Observed_US_CPI_Deflated,40.98648815163626,,,,,,True
+JPN,Japan,2025,Observed,Observed_US_CPI_Deflated,45.68564806572422,,,,,,True
+KOR,"Korea, Rep.",2026,Forecast,ARIMA_Log,35.111,34.185,36.037,33.696,36.527,23.82,False
+KOR,"Korea, Rep.",2027,Forecast,ARIMA_Log,35.111,33.802,36.421,33.109,37.113,23.82,False
+KOR,"Korea, Rep.",2028,Forecast,ARIMA_Log,35.111,33.508,36.715,32.659,37.563,23.82,False
+KOR,"Korea, Rep.",2029,Forecast,ARIMA_Log,35.111,33.26,36.963,32.28,37.942,23.82,False
+KOR,"Korea, Rep.",2030,Forecast,ARIMA_Log,35.111,33.041,37.181,31.946,38.276,23.82,False
+KOR,"Korea, Rep.",2026,Forecast,Holt_Damped,35.436,33.747,37.125,32.854,38.019,27.41,False
+KOR,"Korea, Rep.",2027,Forecast,Holt_Damped,35.755,33.366,38.143,32.103,39.406,27.41,False
+KOR,"Korea, Rep.",2028,Forecast,Holt_Damped,36.066,33.141,38.991,31.593,40.538,27.41,False
+KOR,"Korea, Rep.",2029,Forecast,Holt_Damped,36.371,32.993,39.749,31.206,41.535,27.41,False
+KOR,"Korea, Rep.",2030,Forecast,Holt_Damped,36.669,32.892,40.446,30.895,42.443,27.41,False
+KOR,"Korea, Rep.",2026,Forecast,Naive_Drift,35.59,33.806,37.375,32.862,38.319,28.02,True
+KOR,"Korea, Rep.",2027,Forecast,Naive_Drift,36.069,33.546,38.593,32.211,39.928,28.02,True
+KOR,"Korea, Rep.",2028,Forecast,Naive_Drift,36.549,33.458,39.64,31.823,41.274,28.02,True
+KOR,"Korea, Rep.",2029,Forecast,Naive_Drift,37.028,33.459,40.597,31.571,42.485,28.02,True
+KOR,"Korea, Rep.",2030,Forecast,Naive_Drift,37.507,33.516,41.497,31.406,43.608,28.02,True
+KOR,"Korea, Rep.",1990,Observed,Observed_US_CPI_Deflated,18.34105215838034,,,,,,True
+KOR,"Korea, Rep.",1991,Observed,Observed_US_CPI_Deflated,19.06785190967702,,,,,,True
+KOR,"Korea, Rep.",1992,Observed,Observed_US_CPI_Deflated,19.61900297505983,,,,,,True
+KOR,"Korea, Rep.",1993,Observed,Observed_US_CPI_Deflated,20.308001922498015,,,,,,True
+KOR,"Korea, Rep.",1994,Observed,Observed_US_CPI_Deflated,21.617782514989056,,,,,,True
+KOR,"Korea, Rep.",1995,Observed,Observed_US_CPI_Deflated,25.01875394944819,,,,,,True
+KOR,"Korea, Rep.",1996,Observed,Observed_US_CPI_Deflated,24.79523503715985,,,,,,True
+KOR,"Korea, Rep.",1997,Observed,Observed_US_CPI_Deflated,21.92509557366165,,,,,,True
+KOR,"Korea, Rep.",1998,Observed,Observed_US_CPI_Deflated,15.206055230788126,,,,,,True
+KOR,"Korea, Rep.",1999,Observed,Observed_US_CPI_Deflated,17.210054902851716,,,,,,True
+KOR,"Korea, Rep.",2000,Observed,Observed_US_CPI_Deflated,18.995917442137614,,,,,,True
+KOR,"Korea, Rep.",2001,Observed,Observed_US_CPI_Deflated,17.32363699709715,,,,,,True
+KOR,"Korea, Rep.",2002,Observed,Observed_US_CPI_Deflated,18.58147832963176,,,,,,True
+KOR,"Korea, Rep.",2003,Observed,Observed_US_CPI_Deflated,20.417773608026074,,,,,,True
+KOR,"Korea, Rep.",2004,Observed,Observed_US_CPI_Deflated,22.373498153326285,,,,,,True
+KOR,"Korea, Rep.",2005,Observed,Observed_US_CPI_Deflated,26.894036378500935,,,,,,True
+KOR,"Korea, Rep.",2006,Observed,Observed_US_CPI_Deflated,29.60158748790901,,,,,,True
+KOR,"Korea, Rep.",2007,Observed,Observed_US_CPI_Deflated,31.694258037282165,,,,,,True
+KOR,"Korea, Rep.",2008,Observed,Observed_US_CPI_Deflated,28.70196361538386,,,,,,True
+KOR,"Korea, Rep.",2009,Observed,Observed_US_CPI_Deflated,27.150792944056953,,,,,,True
+KOR,"Korea, Rep.",2010,Observed,Observed_US_CPI_Deflated,30.62521663969074,,,,,,True
+KOR,"Korea, Rep.",2011,Observed,Observed_US_CPI_Deflated,32.65576978523777,,,,,,True
+KOR,"Korea, Rep.",2012,Observed,Observed_US_CPI_Deflated,32.98480465827981,,,,,,True
+KOR,"Korea, Rep.",2013,Observed,Observed_US_CPI_Deflated,34.909187923726634,,,,,,True
+KOR,"Korea, Rep.",2014,Observed,Observed_US_CPI_Deflated,37.59684617040625,,,,,,True
+KOR,"Korea, Rep.",2015,Observed,Observed_US_CPI_Deflated,36.5707693225744,,,,,,True
+KOR,"Korea, Rep.",2016,Observed,Observed_US_CPI_Deflated,36.42574238158394,,,,,,True
+KOR,"Korea, Rep.",2017,Observed,Observed_US_CPI_Deflated,37.87587038736656,,,,,,True
+KOR,"Korea, Rep.",2018,Observed,Observed_US_CPI_Deflated,40.65327787498786,,,,,,True
+KOR,"Korea, Rep.",2019,Observed,Observed_US_CPI_Deflated,40.88667143964795,,,,,,True
+KOR,"Korea, Rep.",2020,Observed,Observed_US_CPI_Deflated,42.23363319132047,,,,,,True
+KOR,"Korea, Rep.",2021,Observed,Observed_US_CPI_Deflated,44.49925733537399,,,,,,True
+KOR,"Korea, Rep.",2022,Observed,Observed_US_CPI_Deflated,37.5506861288321,,,,,,True
+KOR,"Korea, Rep.",2023,Observed,Observed_US_CPI_Deflated,37.183443708894096,,,,,,True
+KOR,"Korea, Rep.",2024,Observed,Observed_US_CPI_Deflated,35.96907042011206,,,,,,True
+KOR,"Korea, Rep.",2025,Observed,Observed_US_CPI_Deflated,35.11119469142808,,,,,,True
+NLD,Netherlands,2026,Forecast,ARIMA_Log,21.985,18.214,25.756,16.22,27.75,21.7,True
+NLD,Netherlands,2027,Forecast,ARIMA_Log,21.985,16.652,27.318,13.832,30.138,21.7,True
+NLD,Netherlands,2028,Forecast,ARIMA_Log,21.985,15.453,28.516,11.999,31.971,21.7,True
+NLD,Netherlands,2029,Forecast,ARIMA_Log,21.985,14.443,29.527,10.454,33.515,21.7,True
+NLD,Netherlands,2030,Forecast,ARIMA_Log,21.985,13.553,30.417,9.093,34.876,21.7,True
+NLD,Netherlands,2026,Forecast,Holt_Damped,23.614,19.842,27.385,17.848,29.38,21.71,False
+NLD,Netherlands,2027,Forecast,Holt_Damped,25.486,20.152,30.82,17.331,33.64,21.71,False
+NLD,Netherlands,2028,Forecast,Holt_Damped,26.984,20.451,33.516,16.996,36.971,21.71,False
+NLD,Netherlands,2029,Forecast,Holt_Damped,28.182,20.639,35.725,16.649,39.714,21.71,False
+NLD,Netherlands,2030,Forecast,Holt_Damped,29.14,20.707,37.574,16.247,42.034,21.71,False
+NLD,Netherlands,2026,Forecast,Naive_Drift,21.497,17.697,25.297,15.687,27.307,22.0,False
+NLD,Netherlands,2027,Forecast,Naive_Drift,21.72,16.346,27.094,13.504,29.936,22.0,False
+NLD,Netherlands,2028,Forecast,Naive_Drift,21.943,15.362,28.525,11.881,32.006,22.0,False
+NLD,Netherlands,2029,Forecast,Naive_Drift,22.167,14.567,29.767,10.547,33.786,22.0,False
+NLD,Netherlands,2030,Forecast,Naive_Drift,22.39,13.893,30.887,9.399,35.381,22.0,False
+NLD,Netherlands,1990,Observed,Observed_US_CPI_Deflated,13.461579321072696,,,,,,True
+NLD,Netherlands,1991,Observed,Observed_US_CPI_Deflated,12.610689099652172,,,,,,True
+NLD,Netherlands,1992,Observed,Observed_US_CPI_Deflated,13.352051782819974,,,,,,True
+NLD,Netherlands,1993,Observed,Observed_US_CPI_Deflated,11.57512923032784,,,,,,True
+NLD,Netherlands,1994,Observed,Observed_US_CPI_Deflated,11.412912303492787,,,,,,True
+NLD,Netherlands,1995,Observed,Observed_US_CPI_Deflated,12.46114670309725,,,,,,True
+NLD,Netherlands,1996,Observed,Observed_US_CPI_Deflated,11.830457211358654,,,,,,True
+NLD,Netherlands,1997,Observed,Observed_US_CPI_Deflated,10.098588017326872,,,,,,True
+NLD,Netherlands,1998,Observed,Observed_US_CPI_Deflated,9.939788251257342,,,,,,True
+NLD,Netherlands,1999,Observed,Observed_US_CPI_Deflated,9.997803627035797,,,,,,True
+NLD,Netherlands,2000,Observed,Observed_US_CPI_Deflated,8.219627925028332,,,,,,True
+NLD,Netherlands,2001,Observed,Observed_US_CPI_Deflated,8.299689177938378,,,,,,True
+NLD,Netherlands,2002,Observed,Observed_US_CPI_Deflated,8.865528112988414,,,,,,True
+NLD,Netherlands,2003,Observed,Observed_US_CPI_Deflated,10.766537396130895,,,,,,True
+NLD,Netherlands,2004,Observed,Observed_US_CPI_Deflated,11.766711024238656,,,,,,True
+NLD,Netherlands,2005,Observed,Observed_US_CPI_Deflated,11.611027494725992,,,,,,True
+NLD,Netherlands,2006,Observed,Observed_US_CPI_Deflated,12.013314947569365,,,,,,True
+NLD,Netherlands,2007,Observed,Observed_US_CPI_Deflated,13.12343445951052,,,,,,True
+NLD,Netherlands,2008,Observed,Observed_US_CPI_Deflated,13.6229238916047,,,,,,True
+NLD,Netherlands,2009,Observed,Observed_US_CPI_Deflated,13.403029327078762,,,,,,True
+NLD,Netherlands,2010,Observed,Observed_US_CPI_Deflated,12.196228787039066,,,,,,True
+NLD,Netherlands,2011,Observed,Observed_US_CPI_Deflated,12.273356205217572,,,,,,True
+NLD,Netherlands,2012,Observed,Observed_US_CPI_Deflated,10.699826294957452,,,,,,True
+NLD,Netherlands,2013,Observed,Observed_US_CPI_Deflated,10.404480983072917,,,,,,True
+NLD,Netherlands,2014,Observed,Observed_US_CPI_Deflated,10.344860148746502,,,,,,True
+NLD,Netherlands,2015,Observed,Observed_US_CPI_Deflated,8.667849617389379,,,,,,True
+NLD,Netherlands,2016,Observed,Observed_US_CPI_Deflated,9.001677282812974,,,,,,True
+NLD,Netherlands,2017,Observed,Observed_US_CPI_Deflated,9.263989860992615,,,,,,True
+NLD,Netherlands,2018,Observed,Observed_US_CPI_Deflated,10.4912587565697,,,,,,True
+NLD,Netherlands,2019,Observed,Observed_US_CPI_Deflated,11.12568237358933,,,,,,True
+NLD,Netherlands,2020,Observed,Observed_US_CPI_Deflated,11.983785532545426,,,,,,True
+NLD,Netherlands,2021,Observed,Observed_US_CPI_Deflated,12.59190196745468,,,,,,True
+NLD,Netherlands,2022,Observed,Observed_US_CPI_Deflated,11.040719467914343,,,,,,True
+NLD,Netherlands,2023,Observed,Observed_US_CPI_Deflated,12.932302419851958,,,,,,True
+NLD,Netherlands,2024,Observed,Observed_US_CPI_Deflated,17.81468207505721,,,,,,True
+NLD,Netherlands,2025,Observed,Observed_US_CPI_Deflated,21.27383367745579,,,,,,True
+POL,Poland,2026,Forecast,ARIMA_Log,40.809,33.94,47.678,30.307,51.311,34.53,False
+POL,Poland,2027,Forecast,ARIMA_Log,47.954,38.239,57.668,33.102,62.805,34.53,False
+POL,Poland,2028,Forecast,ARIMA_Log,55.806,43.908,67.703,37.616,73.995,34.53,False
+POL,Poland,2029,Forecast,ARIMA_Log,64.361,50.623,78.099,43.357,85.364,34.53,False
+POL,Poland,2030,Forecast,ARIMA_Log,73.605,58.245,88.965,50.122,97.088,34.53,False
+POL,Poland,2026,Forecast,Holt_Damped,41.733,34.566,48.9,30.776,52.69,36.24,False
+POL,Poland,2027,Forecast,Holt_Damped,49.525,39.39,59.66,34.03,65.02,36.24,False
+POL,Poland,2028,Forecast,Holt_Damped,57.278,44.865,69.691,38.3,76.256,36.24,False
+POL,Poland,2029,Forecast,Holt_Damped,64.992,50.659,79.326,43.078,86.906,36.24,False
+POL,Poland,2030,Forecast,Holt_Damped,72.668,56.643,88.693,48.168,97.168,36.24,False
+POL,Poland,2026,Forecast,Naive_Drift,35.27,28.14,42.401,24.369,46.172,36.0,True
+POL,Poland,2027,Forecast,Naive_Drift,36.172,26.088,46.257,20.755,51.59,36.0,True
+POL,Poland,2028,Forecast,Naive_Drift,37.075,24.724,49.425,18.192,55.957,36.0,True
+POL,Poland,2029,Forecast,Naive_Drift,37.977,23.716,52.238,16.173,59.78,36.0,True
+POL,Poland,2030,Forecast,Naive_Drift,38.879,22.934,54.823,14.502,63.256,36.0,True
+POL,Poland,1990,Observed,Observed_US_CPI_Deflated,2.7949294529390474,,,,,,True
+POL,Poland,1991,Observed,Observed_US_CPI_Deflated,2.996822738423201,,,,,,True
+POL,Poland,1992,Observed,Observed_US_CPI_Deflated,3.1788854055911298,,,,,,True
+POL,Poland,1993,Observed,Observed_US_CPI_Deflated,3.483888885713252,,,,,,True
+POL,Poland,1994,Observed,Observed_US_CPI_Deflated,3.6009045437284857,,,,,,True
+POL,Poland,1995,Observed,Observed_US_CPI_Deflated,4.22969598646061,,,,,,True
+POL,Poland,1996,Observed,Observed_US_CPI_Deflated,4.659370077490754,,,,,,True
+POL,Poland,1997,Observed,Observed_US_CPI_Deflated,4.713677312989641,,,,,,True
+POL,Poland,1998,Observed,Observed_US_CPI_Deflated,5.076008633917998,,,,,,True
+POL,Poland,1999,Observed,Observed_US_CPI_Deflated,4.591015877035848,,,,,,True
+POL,Poland,2000,Observed,Observed_US_CPI_Deflated,4.330318087554525,,,,,,True
+POL,Poland,2001,Observed,Observed_US_CPI_Deflated,4.859891153487001,,,,,,True
+POL,Poland,2002,Observed,Observed_US_CPI_Deflated,4.975773435777275,,,,,,True
+POL,Poland,2003,Observed,Observed_US_CPI_Deflated,5.347311934205021,,,,,,True
+POL,Poland,2004,Observed,Observed_US_CPI_Deflated,5.9963787868753045,,,,,,True
+POL,Poland,2005,Observed,Observed_US_CPI_Deflated,7.156210066809129,,,,,,True
+POL,Poland,2006,Observed,Observed_US_CPI_Deflated,7.782631181288869,,,,,,True
+POL,Poland,2007,Observed,Observed_US_CPI_Deflated,9.818402652108585,,,,,,True
+POL,Poland,2008,Observed,Observed_US_CPI_Deflated,10.292364513242843,,,,,,True
+POL,Poland,2009,Observed,Observed_US_CPI_Deflated,8.73200338777625,,,,,,True
+POL,Poland,2010,Observed,Observed_US_CPI_Deflated,9.554538886904014,,,,,,True
+POL,Poland,2011,Observed,Observed_US_CPI_Deflated,9.963120356305772,,,,,,True
+POL,Poland,2012,Observed,Observed_US_CPI_Deflated,9.277395502938283,,,,,,True
+POL,Poland,2013,Observed,Observed_US_CPI_Deflated,9.437366467016762,,,,,,True
+POL,Poland,2014,Observed,Observed_US_CPI_Deflated,10.357425734226583,,,,,,True
+POL,Poland,2015,Observed,Observed_US_CPI_Deflated,10.2127857806075,,,,,,True
+POL,Poland,2016,Observed,Observed_US_CPI_Deflated,9.047658205514207,,,,,,True
+POL,Poland,2017,Observed,Observed_US_CPI_Deflated,9.647099377918481,,,,,,True
+POL,Poland,2018,Observed,Observed_US_CPI_Deflated,11.363831728782415,,,,,,True
+POL,Poland,2019,Observed,Observed_US_CPI_Deflated,10.914354155702076,,,,,,True
+POL,Poland,2020,Observed,Observed_US_CPI_Deflated,12.557480348683853,,,,,,True
+POL,Poland,2021,Observed,Observed_US_CPI_Deflated,13.365428117325306,,,,,,True
+POL,Poland,2022,Observed,Observed_US_CPI_Deflated,12.419827346584556,,,,,,True
+POL,Poland,2023,Observed,Observed_US_CPI_Deflated,20.58177536703231,,,,,,True
+POL,Poland,2024,Observed,Observed_US_CPI_Deflated,26.036945395135803,,,,,,True
+POL,Poland,2025,Observed,Observed_US_CPI_Deflated,34.3682839930837,,,,,,True
+RUS,Russian Federation,2026,Forecast,ARIMA_Log,142.921,121.455,164.388,110.102,175.741,39.96,False
+RUS,Russian Federation,2027,Forecast,ARIMA_Log,142.921,112.563,173.279,96.508,189.335,39.96,False
+RUS,Russian Federation,2028,Forecast,ARIMA_Log,142.921,105.74,180.102,86.077,199.766,39.96,False
+RUS,Russian Federation,2029,Forecast,ARIMA_Log,142.921,99.988,185.854,77.283,208.56,39.96,False
+RUS,Russian Federation,2030,Forecast,ARIMA_Log,142.921,94.921,190.922,69.535,216.307,39.96,False
+RUS,Russian Federation,2026,Forecast,Holt_Damped,158.489,136.68,180.299,125.146,191.833,43.95,False
+RUS,Russian Federation,2027,Forecast,Holt_Damped,177.212,146.369,208.055,130.058,224.367,43.95,False
+RUS,Russian Federation,2028,Forecast,Holt_Damped,193.315,155.54,231.09,135.563,251.068,43.95,False
+RUS,Russian Federation,2029,Forecast,Holt_Damped,207.164,163.546,250.783,140.478,273.851,43.95,False
+RUS,Russian Federation,2030,Forecast,Holt_Damped,219.076,170.309,267.843,144.517,293.634,43.95,False
+RUS,Russian Federation,2026,Forecast,Naive_Drift,143.93,124.046,163.814,113.53,174.33,39.28,True
+RUS,Russian Federation,2027,Forecast,Naive_Drift,147.905,119.785,176.026,104.913,190.898,39.28,True
+RUS,Russian Federation,2028,Forecast,Naive_Drift,151.881,117.44,186.321,99.226,204.535,39.28,True
+RUS,Russian Federation,2029,Forecast,Naive_Drift,155.856,116.088,195.624,95.056,216.656,39.28,True
+RUS,Russian Federation,2030,Forecast,Naive_Drift,159.831,115.369,204.294,91.854,227.808,39.28,True
+RUS,Russian Federation,1993,Observed,Observed_US_CPI_Deflated,12.743084115317949,,,,,,True
+RUS,Russian Federation,1994,Observed,Observed_US_CPI_Deflated,21.663524470508253,,,,,,True
+RUS,Russian Federation,1995,Observed,Observed_US_CPI_Deflated,19.818327412362255,,,,,,True
+RUS,Russian Federation,1996,Observed,Observed_US_CPI_Deflated,23.915280728528256,,,,,,True
+RUS,Russian Federation,1997,Observed,Observed_US_CPI_Deflated,25.954510552283054,,,,,,True
+RUS,Russian Federation,1998,Observed,Observed_US_CPI_Deflated,11.567772726039344,,,,,,True
+RUS,Russian Federation,1999,Observed,Observed_US_CPI_Deflated,9.20469049190664,,,,,,True
+RUS,Russian Federation,2000,Observed,Observed_US_CPI_Deflated,12.701749486272048,,,,,,True
+RUS,Russian Federation,2001,Observed,Observed_US_CPI_Deflated,15.638773431573544,,,,,,True
+RUS,Russian Federation,2002,Observed,Observed_US_CPI_Deflated,18.373445921066924,,,,,,True
+RUS,Russian Federation,2003,Observed,Observed_US_CPI_Deflated,21.869434473752115,,,,,,True
+RUS,Russian Federation,2004,Observed,Observed_US_CPI_Deflated,26.295540059663782,,,,,,True
+RUS,Russian Federation,2005,Observed,Observed_US_CPI_Deflated,33.17770006816392,,,,,,True
+RUS,Russian Federation,2006,Observed,Observed_US_CPI_Deflated,40.58352798629764,,,,,,True
+RUS,Russian Federation,2007,Observed,Observed_US_CPI_Deflated,49.76566818748929,,,,,,True
+RUS,Russian Federation,2008,Observed,Observed_US_CPI_Deflated,61.85024448184673,,,,,,True
+RUS,Russian Federation,2009,Observed,Observed_US_CPI_Deflated,56.93184731304027,,,,,,True
+RUS,Russian Federation,2010,Observed,Observed_US_CPI_Deflated,63.826375336301574,,,,,,True
+RUS,Russian Federation,2011,Observed,Observed_US_CPI_Deflated,74.00884186203528,,,,,,True
+RUS,Russian Federation,2012,Observed,Observed_US_CPI_Deflated,84.10341634417678,,,,,,True
+RUS,Russian Federation,2013,Observed,Observed_US_CPI_Deflated,89.8926882216293,,,,,,True
+RUS,Russian Federation,2014,Observed,Observed_US_CPI_Deflated,84.79697769088138,,,,,,True
+RUS,Russian Federation,2015,Observed,Observed_US_CPI_Deflated,66.4218221799206,,,,,,True
+RUS,Russian Federation,2016,Observed,Observed_US_CPI_Deflated,68.40455154708894,,,,,,True
+RUS,Russian Federation,2017,Observed,Observed_US_CPI_Deflated,64.67662194750545,,,,,,True
+RUS,Russian Federation,2018,Observed,Observed_US_CPI_Deflated,58.19043967661161,,,,,,True
+RUS,Russian Federation,2019,Observed,Observed_US_CPI_Deflated,60.391690975194514,,,,,,True
+RUS,Russian Federation,2020,Observed,Observed_US_CPI_Deflated,56.67263289300151,,,,,,True
+RUS,Russian Federation,2021,Observed,Observed_US_CPI_Deflated,57.65852962963778,,,,,,True
+RUS,Russian Federation,2022,Observed,Observed_US_CPI_Deflated,84.55409074195252,,,,,,True
+RUS,Russian Federation,2023,Observed,Observed_US_CPI_Deflated,84.94578610804622,,,,,,True
+RUS,Russian Federation,2024,Observed,Observed_US_CPI_Deflated,112.88506379199355,,,,,,True
+RUS,Russian Federation,2025,Observed,Observed_US_CPI_Deflated,139.95454303995857,,,,,,True
+SAU,Saudi Arabia,2026,Forecast,ARIMA_Log,61.138,59.702,62.573,58.943,63.332,7.72,True
+SAU,Saudi Arabia,2027,Forecast,ARIMA_Log,61.138,59.108,63.167,58.034,64.241,7.72,True
+SAU,Saudi Arabia,2028,Forecast,ARIMA_Log,61.138,58.652,63.624,57.337,64.938,7.72,True
+SAU,Saudi Arabia,2029,Forecast,ARIMA_Log,61.138,58.267,64.008,56.749,65.526,7.72,True
+SAU,Saudi Arabia,2030,Forecast,ARIMA_Log,61.138,57.928,64.347,56.231,66.044,7.72,True
+SAU,Saudi Arabia,2026,Forecast,Holt_Damped,61.949,60.514,63.384,59.755,64.143,4.61,False
+SAU,Saudi Arabia,2027,Forecast,Holt_Damped,62.756,60.726,64.786,59.653,65.86,4.61,False
+SAU,Saudi Arabia,2028,Forecast,Holt_Damped,63.56,61.074,66.046,59.759,67.36,4.61,False
+SAU,Saudi Arabia,2029,Forecast,Holt_Damped,64.359,61.488,67.229,59.97,68.748,4.61,False
+SAU,Saudi Arabia,2030,Forecast,Holt_Damped,65.154,61.945,68.364,60.247,70.061,4.61,False
+SAU,Saudi Arabia,2026,Forecast,Naive_Drift,62.037,60.601,63.472,59.842,64.231,4.31,False
+SAU,Saudi Arabia,2027,Forecast,Naive_Drift,62.936,60.906,64.966,59.832,66.039,4.31,False
+SAU,Saudi Arabia,2028,Forecast,Naive_Drift,63.835,61.349,66.321,60.034,67.636,4.31,False
+SAU,Saudi Arabia,2029,Forecast,Naive_Drift,64.734,61.863,67.605,60.345,69.123,4.31,False
+SAU,Saudi Arabia,2030,Forecast,Naive_Drift,65.633,62.424,68.842,60.726,70.54,4.31,False
+SAU,Saudi Arabia,1990,Observed,Observed_US_CPI_Deflated,29.66916494368259,,,,,,True
+SAU,Saudi Arabia,1991,Observed,Observed_US_CPI_Deflated,28.463735981888206,,,,,,True
+SAU,Saudi Arabia,1992,Observed,Observed_US_CPI_Deflated,25.9459151291127,,,,,,True
+SAU,Saudi Arabia,1993,Observed,Observed_US_CPI_Deflated,26.991963567810668,,,,,,True
+SAU,Saudi Arabia,1994,Observed,Observed_US_CPI_Deflated,22.833796967223112,,,,,,True
+SAU,Saudi Arabia,1995,Observed,Observed_US_CPI_Deflated,20.53169159706876,,,,,,True
+SAU,Saudi Arabia,1996,Observed,Observed_US_CPI_Deflated,20.15815607268083,,,,,,True
+SAU,Saudi Arabia,1997,Observed,Observed_US_CPI_Deflated,26.765620309417464,,,,,,True
+SAU,Saudi Arabia,1998,Observed,Observed_US_CPI_Deflated,30.333135405347264,,,,,,True
+SAU,Saudi Arabia,1999,Observed,Observed_US_CPI_Deflated,26.06724562509371,,,,,,True
+SAU,Saudi Arabia,2000,Observed,Observed_US_CPI_Deflated,27.47892330158723,,,,,,True
+SAU,Saudi Arabia,2001,Observed,Observed_US_CPI_Deflated,28.14576874999992,,,,,,True
+SAU,Saudi Arabia,2002,Observed,Observed_US_CPI_Deflated,24.379468696224183,,,,,,True
+SAU,Saudi Arabia,2003,Observed,Observed_US_CPI_Deflated,24.154754103374795,,,,,,True
+SAU,Saudi Arabia,2004,Observed,Observed_US_CPI_Deflated,26.239055555280938,,,,,,True
+SAU,Saudi Arabia,2005,Observed,Observed_US_CPI_Deflated,30.81721261204726,,,,,,True
+SAU,Saudi Arabia,2006,Observed,Observed_US_CPI_Deflated,34.77863556998175,,,,,,True
+SAU,Saudi Arabia,2007,Observed,Observed_US_CPI_Deflated,40.54586466160364,,,,,,True
+SAU,Saudi Arabia,2008,Observed,Observed_US_CPI_Deflated,42.07793680921783,,,,,,True
+SAU,Saudi Arabia,2009,Observed,Observed_US_CPI_Deflated,45.59133362729952,,,,,,True
+SAU,Saudi Arabia,2010,Observed,Observed_US_CPI_Deflated,49.178872154413035,,,,,,True
+SAU,Saudi Arabia,2011,Observed,Observed_US_CPI_Deflated,51.136742419394636,,,,,,True
+SAU,Saudi Arabia,2012,Observed,Observed_US_CPI_Deflated,58.32451947398432,,,,,,True
+SAU,Saudi Arabia,2013,Observed,Observed_US_CPI_Deflated,68.18800747634097,,,,,,True
+SAU,Saudi Arabia,2014,Observed,Observed_US_CPI_Deflated,80.8582061217235,,,,,,True
+SAU,Saudi Arabia,2015,Observed,Observed_US_CPI_Deflated,87.1858666666667,,,,,,True
+SAU,Saudi Arabia,2016,Observed,Observed_US_CPI_Deflated,62.87952250425872,,,,,,True
+SAU,Saudi Arabia,2017,Observed,Observed_US_CPI_Deflated,68.07288333755469,,,,,,True
+SAU,Saudi Arabia,2018,Observed,Observed_US_CPI_Deflated,70.42570436567183,,,,,,True
+SAU,Saudi Arabia,2019,Observed,Observed_US_CPI_Deflated,60.5969635746272,,,,,,True
+SAU,Saudi Arabia,2020,Observed,Observed_US_CPI_Deflated,59.12201737611801,,,,,,True
+SAU,Saudi Arabia,2021,Observed,Observed_US_CPI_Deflated,55.27631888553385,,,,,,True
+SAU,Saudi Arabia,2022,Observed,Observed_US_CPI_Deflated,57.43708607891131,,,,,,True
+SAU,Saudi Arabia,2023,Observed,Observed_US_CPI_Deflated,60.49100831387205,,,,,,True
+SAU,Saudi Arabia,2024,Observed,Observed_US_CPI_Deflated,60.696242894630856,,,,,,True
+SAU,Saudi Arabia,2025,Observed,Observed_US_CPI_Deflated,61.13754279163067,,,,,,True
+TUR,Turkiye,2026,Forecast,ARIMA_Log,22.04,18.527,25.553,16.668,27.412,22.32,True
+TUR,Turkiye,2027,Forecast,ARIMA_Log,22.04,17.071,27.009,14.443,29.637,22.32,True
+TUR,Turkiye,2028,Forecast,ARIMA_Log,22.04,15.954,28.125,12.736,31.344,22.32,True
+TUR,Turkiye,2029,Forecast,ARIMA_Log,22.04,15.013,29.067,11.297,32.783,22.32,True
+TUR,Turkiye,2030,Forecast,ARIMA_Log,22.04,14.184,29.896,10.029,34.051,22.32,True
+TUR,Turkiye,2026,Forecast,Holt_Damped,22.358,18.89,25.825,17.057,27.658,20.89,False
+TUR,Turkiye,2027,Forecast,Holt_Damped,22.674,17.77,27.577,15.177,30.17,20.89,False
+TUR,Turkiye,2028,Forecast,Holt_Damped,22.988,16.983,28.993,13.807,32.169,20.89,False
+TUR,Turkiye,2029,Forecast,Holt_Damped,23.301,16.367,30.235,12.699,33.902,20.89,False
+TUR,Turkiye,2030,Forecast,Holt_Damped,23.612,15.859,31.365,11.759,35.465,20.89,False
+TUR,Turkiye,2026,Forecast,Naive_Drift,22.394,19.005,25.783,17.213,27.576,21.15,False
+TUR,Turkiye,2027,Forecast,Naive_Drift,22.748,17.955,27.541,15.421,30.076,21.15,False
+TUR,Turkiye,2028,Forecast,Naive_Drift,23.103,17.232,28.973,14.128,32.077,21.15,False
+TUR,Turkiye,2029,Forecast,Naive_Drift,23.457,16.678,30.235,13.094,33.82,21.15,False
+TUR,Turkiye,2030,Forecast,Naive_Drift,23.811,16.233,31.39,12.225,35.397,21.15,False
+TUR,Turkiye,1990,Observed,Observed_US_CPI_Deflated,9.642273130361728,,,,,,True
+TUR,Turkiye,1991,Observed,Observed_US_CPI_Deflated,9.86877097096633,,,,,,True
+TUR,Turkiye,1992,Observed,Observed_US_CPI_Deflated,10.401745021095339,,,,,,True
+TUR,Turkiye,1993,Observed,Observed_US_CPI_Deflated,11.608301456478006,,,,,,True
+TUR,Turkiye,1994,Observed,Observed_US_CPI_Deflated,8.463971758087688,,,,,,True
+TUR,Turkiye,1995,Observed,Observed_US_CPI_Deflated,10.275353150598136,,,,,,True
+TUR,Turkiye,1996,Observed,Observed_US_CPI_Deflated,11.351566618304737,,,,,,True
+TUR,Turkiye,1997,Observed,Observed_US_CPI_Deflated,11.50555425849609,,,,,,True
+TUR,Turkiye,1998,Observed,Observed_US_CPI_Deflated,12.767799343469628,,,,,,True
+TUR,Turkiye,1999,Observed,Observed_US_CPI_Deflated,14.160246997072417,,,,,,True
+TUR,Turkiye,2000,Observed,Observed_US_CPI_Deflated,13.755423635818111,,,,,,True
+TUR,Turkiye,2001,Observed,Observed_US_CPI_Deflated,9.659224983919676,,,,,,True
+TUR,Turkiye,2002,Observed,Observed_US_CPI_Deflated,11.925466287933391,,,,,,True
+TUR,Turkiye,2003,Observed,Observed_US_CPI_Deflated,13.24233266110344,,,,,,True
+TUR,Turkiye,2004,Observed,Observed_US_CPI_Deflated,13.70374515079241,,,,,,True
+TUR,Turkiye,2005,Observed,Observed_US_CPI_Deflated,14.662373847720565,,,,,,True
+TUR,Turkiye,2006,Observed,Observed_US_CPI_Deflated,15.327389728875135,,,,,,True
+TUR,Turkiye,2007,Observed,Observed_US_CPI_Deflated,17.132787300940855,,,,,,True
+TUR,Turkiye,2008,Observed,Observed_US_CPI_Deflated,18.504919321219464,,,,,,True
+TUR,Turkiye,2009,Observed,Observed_US_CPI_Deflated,17.729029919391756,,,,,,True
+TUR,Turkiye,2010,Observed,Observed_US_CPI_Deflated,19.185299402663926,,,,,,True
+TUR,Turkiye,2011,Observed,Observed_US_CPI_Deflated,17.919619823051015,,,,,,True
+TUR,Turkiye,2012,Observed,Observed_US_CPI_Deflated,18.26640214709872,,,,,,True
+TUR,Turkiye,2013,Observed,Observed_US_CPI_Deflated,18.748798517395294,,,,,,True
+TUR,Turkiye,2014,Observed,Observed_US_CPI_Deflated,17.597389014622753,,,,,,True
+TUR,Turkiye,2015,Observed,Observed_US_CPI_Deflated,15.66875,,,,,,True
+TUR,Turkiye,2016,Observed,Observed_US_CPI_Deflated,17.60916927490719,,,,,,True
+TUR,Turkiye,2017,Observed,Observed_US_CPI_Deflated,17.02772708326649,,,,,,True
+TUR,Turkiye,2018,Observed,Observed_US_CPI_Deflated,18.54400474559762,,,,,,True
+TUR,Turkiye,2019,Observed,Observed_US_CPI_Deflated,18.977484242002202,,,,,,True
+TUR,Turkiye,2020,Observed,Observed_US_CPI_Deflated,14.48361096990159,,,,,,True
+TUR,Turkiye,2021,Observed,Observed_US_CPI_Deflated,13.330710419365653,,,,,,True
+TUR,Turkiye,2022,Observed,Observed_US_CPI_Deflated,12.186567191885917,,,,,,True
+TUR,Turkiye,2023,Observed,Observed_US_CPI_Deflated,14.960729009963636,,,,,,True
+TUR,Turkiye,2024,Observed,Observed_US_CPI_Deflated,18.898681756266605,,,,,,True
+TUR,Turkiye,2025,Observed,Observed_US_CPI_Deflated,22.039967220134734,,,,,,True
+UKR,Ukraine,2026,Forecast,ARIMA_Log,61.819,52.419,71.22,47.447,76.192,87.49,True
+UKR,Ukraine,2027,Forecast,ARIMA_Log,61.819,48.525,75.114,41.494,82.145,87.49,True
+UKR,Ukraine,2028,Forecast,ARIMA_Log,61.819,45.537,78.102,36.926,86.713,87.49,True
+UKR,Ukraine,2029,Forecast,ARIMA_Log,61.819,43.018,80.621,33.074,90.564,87.49,True
+UKR,Ukraine,2030,Forecast,ARIMA_Log,61.819,40.799,82.84,29.682,93.957,87.49,True
+UKR,Ukraine,2026,Forecast,Holt_Damped,70.017,60.748,79.286,55.846,84.189,86.44,False
+UKR,Ukraine,2027,Forecast,Holt_Damped,78.174,65.066,91.283,58.133,98.215,86.44,False
+UKR,Ukraine,2028,Forecast,Holt_Damped,86.29,70.236,102.345,61.745,110.836,86.44,False
+UKR,Ukraine,2029,Forecast,Holt_Damped,94.366,75.828,112.904,66.024,122.708,86.44,False
+UKR,Ukraine,2030,Forecast,Holt_Damped,102.401,81.675,123.128,70.714,134.089,86.44,False
+UKR,Ukraine,2026,Forecast,Naive_Drift,63.743,54.54,72.947,49.672,77.815,86.13,False
+UKR,Ukraine,2027,Forecast,Naive_Drift,65.668,52.651,78.684,45.768,85.567,86.13,False
+UKR,Ukraine,2028,Forecast,Naive_Drift,67.592,51.65,83.533,43.219,91.964,86.13,False
+UKR,Ukraine,2029,Forecast,Naive_Drift,69.516,51.108,87.923,41.373,97.658,86.13,False
+UKR,Ukraine,2030,Forecast,Naive_Drift,71.44,50.859,92.02,39.975,102.904,86.13,False
+UKR,Ukraine,1993,Observed,Observed_US_CPI_Deflated,0.24977454403833654,,,,,,True
+UKR,Ukraine,1994,Observed,Observed_US_CPI_Deflated,1.4695848433642795,,,,,,True
+UKR,Ukraine,1995,Observed,Observed_US_CPI_Deflated,1.628182251326845,,,,,,True
+UKR,Ukraine,1996,Observed,Observed_US_CPI_Deflated,2.2136271643506995,,,,,,True
+UKR,Ukraine,1997,Observed,Observed_US_CPI_Deflated,3.0544464492220236,,,,,,True
+UKR,Ukraine,1998,Observed,Observed_US_CPI_Deflated,2.04313009094827,,,,,,True
+UKR,Ukraine,1999,Observed,Observed_US_CPI_Deflated,1.34005603315212,,,,,,True
+UKR,Ukraine,2000,Observed,Observed_US_CPI_Deflated,1.5645828648406537,,,,,,True
+UKR,Ukraine,2001,Observed,Observed_US_CPI_Deflated,1.4571394298826699,,,,,,True
+UKR,Ukraine,2002,Observed,Observed_US_CPI_Deflated,1.5500559160671137,,,,,,True
+UKR,Ukraine,2003,Observed,Observed_US_CPI_Deflated,1.8398550123523087,,,,,,True
+UKR,Ukraine,2004,Observed,Observed_US_CPI_Deflated,2.114436114137276,,,,,,True
+UKR,Ukraine,2005,Observed,Observed_US_CPI_Deflated,2.9194416999495836,,,,,,True
+UKR,Ukraine,2006,Observed,Observed_US_CPI_Deflated,3.511283057711896,,,,,,True
+UKR,Ukraine,2007,Observed,Observed_US_CPI_Deflated,4.682259589809989,,,,,,True
+UKR,Ukraine,2008,Observed,Observed_US_CPI_Deflated,5.296259879904594,,,,,,True
+UKR,Ukraine,2009,Observed,Observed_US_CPI_Deflated,3.81427851393686,,,,,,True
+UKR,Ukraine,2010,Observed,Observed_US_CPI_Deflated,4.053760465106211,,,,,,True
+UKR,Ukraine,2011,Observed,Observed_US_CPI_Deflated,3.882475190554601,,,,,,True
+UKR,Ukraine,2012,Observed,Observed_US_CPI_Deflated,4.270666887017074,,,,,,True
+UKR,Ukraine,2013,Observed,Observed_US_CPI_Deflated,4.462865300175195,,,,,,True
+UKR,Ukraine,2014,Observed,Observed_US_CPI_Deflated,3.966250853604341,,,,,,True
+UKR,Ukraine,2015,Observed,Observed_US_CPI_Deflated,3.50273374423874,,,,,,True
+UKR,Ukraine,2016,Observed,Observed_US_CPI_Deflated,3.382200813502008,,,,,,True
+UKR,Ukraine,2017,Observed,Observed_US_CPI_Deflated,3.5152963663720542,,,,,,True
+UKR,Ukraine,2018,Observed,Observed_US_CPI_Deflated,4.491126585899612,,,,,,True
+UKR,Ukraine,2019,Observed,Observed_US_CPI_Deflated,5.803448854260828,,,,,,True
+UKR,Ukraine,2020,Observed,Observed_US_CPI_Deflated,6.266245435316195,,,,,,True
+UKR,Ukraine,2021,Observed,Observed_US_CPI_Deflated,5.985534046180459,,,,,,True
+UKR,Ukraine,2022,Observed,Observed_US_CPI_Deflated,33.64104251020416,,,,,,True
+UKR,Ukraine,2023,Observed,Observed_US_CPI_Deflated,50.792061562147865,,,,,,True
+UKR,Ukraine,2024,Observed,Observed_US_CPI_Deflated,48.937546141423596,,,,,,True
+UKR,Ukraine,2025,Observed,Observed_US_CPI_Deflated,61.81940318988852,,,,,,True
+USA,United States,2026,Forecast,ARIMA_Log,671.776,647.75,695.802,635.043,708.508,2.96,False
+USA,United States,2027,Forecast,ARIMA_Log,656.098,622.12,690.076,604.151,708.045,2.96,False
+USA,United States,2028,Forecast,ARIMA_Log,647.693,606.079,689.307,584.07,711.315,2.96,False
+USA,United States,2029,Forecast,ARIMA_Log,643.149,595.097,691.201,569.684,716.614,2.96,False
+USA,United States,2030,Forecast,ARIMA_Log,640.682,586.958,694.405,558.546,722.818,2.96,False
+USA,United States,2026,Forecast,Holt_Damped,677.293,652.421,702.165,639.267,715.319,3.49,True
+USA,United States,2027,Forecast,Holt_Damped,657.954,622.78,693.128,604.177,711.731,3.49,True
+USA,United States,2028,Forecast,Holt_Damped,642.483,599.404,685.563,576.621,708.346,3.49,True
+USA,United States,2029,Forecast,Holt_Damped,630.106,580.362,679.85,554.055,706.158,3.49,True
+USA,United States,2030,Forecast,Holt_Damped,620.205,564.59,675.821,535.177,705.233,3.49,True
+USA,United States,2026,Forecast,Naive_Drift,704.657,682.249,727.064,670.398,738.915,2.51,False
+USA,United States,2027,Forecast,Naive_Drift,707.847,676.158,739.537,659.399,756.296,2.51,False
+USA,United States,2028,Forecast,Naive_Drift,711.038,672.227,749.849,651.701,770.375,2.51,False
+USA,United States,2029,Forecast,Naive_Drift,714.229,669.413,759.044,645.712,782.745,2.51,False
+USA,United States,2030,Forecast,Naive_Drift,717.419,667.314,767.525,640.815,794.023,2.51,False
+USA,United States,1990,Observed,Observed_US_CPI_Deflated,589.7915015985233,,,,,,True
+USA,United States,1991,Observed,Observed_US_CPI_Deflated,521.0042561640045,,,,,,True
+USA,United States,1992,Observed,Observed_US_CPI_Deflated,549.0332889521288,,,,,,True
+USA,United States,1993,Observed,Observed_US_CPI_Deflated,519.6508271036582,,,,,,True
+USA,United States,1994,Observed,Observed_US_CPI_Deflated,492.6371761038942,,,,,,True
+USA,United States,1995,Observed,Observed_US_CPI_Deflated,460.16983701239644,,,,,,True
+USA,United States,1996,Observed,Observed_US_CPI_Deflated,435.1391380827291,,,,,,True
+USA,United States,1997,Observed,Observed_US_CPI_Deflated,432.88812313673566,,,,,,True
+USA,United States,1998,Observed,Observed_US_CPI_Deflated,423.1134113115802,,,,,,True
+USA,United States,1999,Observed,Observed_US_CPI_Deflated,424.15462618377296,,,,,,True
+USA,United States,2000,Observed,Observed_US_CPI_Deflated,440.5685267454398,,,,,,True
+USA,United States,2001,Observed,Observed_US_CPI_Deflated,444.14667018623413,,,,,,True
+USA,United States,2002,Observed,Observed_US_CPI_Deflated,498.6918568896111,,,,,,True
+USA,United States,2003,Observed,Observed_US_CPI_Deflated,567.5936917079594,,,,,,True
+USA,United States,2004,Observed,Observed_US_CPI_Deflated,618.6317822597971,,,,,,True
+USA,United States,2005,Observed,Observed_US_CPI_Deflated,647.1252850061849,,,,,,True
+USA,United States,2006,Observed,Observed_US_CPI_Deflated,656.450184093255,,,,,,True
+USA,United States,2007,Observed,Observed_US_CPI_Deflated,673.9667995027523,,,,,,True
+USA,United States,2008,Observed,Observed_US_CPI_Deflated,722.9936338500453,,,,,,True
+USA,United States,2009,Observed,Observed_US_CPI_Deflated,779.8856588327387,,,,,,True
+USA,United States,2010,Observed,Observed_US_CPI_Deflated,802.1798628560125,,,,,,True
+USA,United States,2011,Observed,Observed_US_CPI_Deflated,792.6811837096665,,,,,,True
+USA,United States,2012,Observed,Observed_US_CPI_Deflated,748.6518631700094,,,,,,True
+USA,United States,2013,Observed,Observed_US_CPI_Deflated,691.0664298738825,,,,,,True
+USA,United States,2014,Observed,Observed_US_CPI_Deflated,648.5574535351245,,,,,,True
+USA,United States,2015,Observed,Observed_US_CPI_Deflated,633.829639,,,,,,True
+USA,United States,2016,Observed,Observed_US_CPI_Deflated,631.8846918482216,,,,,,True
+USA,United States,2017,Observed,Observed_US_CPI_Deflated,625.3740986916622,,,,,,True
+USA,United States,2018,Observed,Observed_US_CPI_Deflated,644.1961853705037,,,,,,True
+USA,United States,2019,Observed,Observed_US_CPI_Deflated,680.801823858814,,,,,,True
+USA,United States,2020,Observed,Observed_US_CPI_Deflated,712.8493392636993,,,,,,True
+USA,United States,2021,Observed,Observed_US_CPI_Deflated,705.208840888699,,,,,,True
+USA,United States,2022,Observed,Observed_US_CPI_Deflated,697.0622106436484,,,,,,True
+USA,United States,2023,Observed,Observed_US_CPI_Deflated,712.5366851552839,,,,,,True
+USA,United States,2024,Observed,Observed_US_CPI_Deflated,759.283069741619,,,,,,True
+USA,United States,2025,Observed,Observed_US_CPI_Deflated,701.465986586847,,,,,,True
+WLD,Global Aggregate,2026,Forecast,ARIMA_Log,2137.907,2033.478,2242.336,1978.25,2297.564,5.37,False
+WLD,Global Aggregate,2027,Forecast,ARIMA_Log,2170.817,2023.133,2318.502,1945.028,2396.606,5.37,False
+WLD,Global Aggregate,2028,Forecast,ARIMA_Log,2191.367,2010.491,2372.243,1914.833,2467.901,5.37,False
+WLD,Global Aggregate,2029,Forecast,ARIMA_Log,2204.138,1995.281,2412.996,1884.824,2523.453,5.37,False
+WLD,Global Aggregate,2030,Forecast,ARIMA_Log,2212.052,1978.542,2445.562,1855.048,2569.056,5.37,False
+WLD,Global Aggregate,2026,Forecast,Holt_Damped,2155.31,2060.576,2250.043,2010.475,2300.144,4.85,False
+WLD,Global Aggregate,2027,Forecast,Holt_Damped,2211.074,2077.1,2345.048,2006.247,2415.902,4.85,False
+WLD,Global Aggregate,2028,Forecast,Holt_Damped,2255.686,2091.602,2419.77,2004.825,2506.547,4.85,False
+WLD,Global Aggregate,2029,Forecast,Holt_Damped,2291.375,2101.908,2480.843,2001.705,2581.045,4.85,False
+WLD,Global Aggregate,2030,Forecast,Holt_Damped,2319.927,2108.095,2531.758,1996.066,2643.787,4.85,False
+WLD,Global Aggregate,2026,Forecast,Naive_Drift,2108.714,2011.626,2205.802,1960.28,2257.148,5.15,True
+WLD,Global Aggregate,2027,Forecast,Naive_Drift,2131.824,1994.521,2269.127,1921.907,2341.741,5.15,True
+WLD,Global Aggregate,2028,Forecast,Naive_Drift,2154.934,1986.773,2323.095,1897.839,2412.029,5.15,True
+WLD,Global Aggregate,2029,Forecast,Naive_Drift,2178.044,1983.868,2372.22,1881.176,2474.912,5.15,True
+WLD,Global Aggregate,2030,Forecast,Naive_Drift,2201.154,1984.059,2418.25,1869.246,2533.063,5.15,True
+WLD,Global Aggregate,1990,Observed,Observed_US_CPI_Deflated,1276.7498619895387,,,,,,True
+WLD,Global Aggregate,1991,Observed,Observed_US_CPI_Deflated,1197.8450775238798,,,,,,True
+WLD,Global Aggregate,1992,Observed,Observed_US_CPI_Deflated,1213.9623034482788,,,,,,True
+WLD,Global Aggregate,1993,Observed,Observed_US_CPI_Deflated,1125.1431627007166,,,,,,True
+WLD,Global Aggregate,1994,Observed,Observed_US_CPI_Deflated,1112.0331247040722,,,,,,True
+WLD,Global Aggregate,1995,Observed,Observed_US_CPI_Deflated,1111.1034705419388,,,,,,True
+WLD,Global Aggregate,1996,Observed,Observed_US_CPI_Deflated,1076.1690171428845,,,,,,True
+WLD,Global Aggregate,1997,Observed,Observed_US_CPI_Deflated,1052.702105613313,,,,,,True
+WLD,Global Aggregate,1998,Observed,Observed_US_CPI_Deflated,1013.7395652830635,,,,,,True
+WLD,Global Aggregate,1999,Observed,Observed_US_CPI_Deflated,1010.8944379930151,,,,,,True
+WLD,Global Aggregate,2000,Observed,Observed_US_CPI_Deflated,1009.5303479651196,,,,,,True
+WLD,Global Aggregate,2001,Observed,Observed_US_CPI_Deflated,999.49840760551,,,,,,True
+WLD,Global Aggregate,2002,Observed,Observed_US_CPI_Deflated,1064.603036716672,,,,,,True
+WLD,Global Aggregate,2003,Observed,Observed_US_CPI_Deflated,1217.1746511703063,,,,,,True
+WLD,Global Aggregate,2004,Observed,Observed_US_CPI_Deflated,1339.6012010453621,,,,,,True
+WLD,Global Aggregate,2005,Observed,Observed_US_CPI_Deflated,1403.4851186395779,,,,,,True
+WLD,Global Aggregate,2006,Observed,Observed_US_CPI_Deflated,1408.4352995058396,,,,,,True
+WLD,Global Aggregate,2007,Observed,Observed_US_CPI_Deflated,1518.8888265298508,,,,,,True
+WLD,Global Aggregate,2008,Observed,Observed_US_CPI_Deflated,1651.7344139370298,,,,,,True
+WLD,Global Aggregate,2009,Observed,Observed_US_CPI_Deflated,1718.229296199451,,,,,,True
+WLD,Global Aggregate,2010,Observed,Observed_US_CPI_Deflated,1782.2690787547263,,,,,,True
+WLD,Global Aggregate,2011,Observed,Observed_US_CPI_Deflated,1833.4076383448294,,,,,,True
+WLD,Global Aggregate,2012,Observed,Observed_US_CPI_Deflated,1805.4497039978644,,,,,,True
+WLD,Global Aggregate,2013,Observed,Observed_US_CPI_Deflated,1777.3781213952502,,,,,,True
+WLD,Global Aggregate,2014,Observed,Observed_US_CPI_Deflated,1749.5241917068236,,,,,,True
+WLD,Global Aggregate,2015,Observed,Observed_US_CPI_Deflated,1642.5740390030478,,,,,,True
+WLD,Global Aggregate,2016,Observed,Observed_US_CPI_Deflated,1616.470898747453,,,,,,True
+WLD,Global Aggregate,2017,Observed,Observed_US_CPI_Deflated,1648.5059967972713,,,,,,True
+WLD,Global Aggregate,2018,Observed,Observed_US_CPI_Deflated,1693.1466200449263,,,,,,True
+WLD,Global Aggregate,2019,Observed,Observed_US_CPI_Deflated,1716.0292857130146,,,,,,True
+WLD,Global Aggregate,2020,Observed,Observed_US_CPI_Deflated,1765.4785615438082,,,,,,True
+WLD,Global Aggregate,2021,Observed,Observed_US_CPI_Deflated,1804.1032817591931,,,,,,True
+WLD,Global Aggregate,2022,Observed,Observed_US_CPI_Deflated,1776.9524832366617,,,,,,True
+WLD,Global Aggregate,2023,Observed,Observed_US_CPI_Deflated,1846.550090575007,,,,,,True
+WLD,Global Aggregate,2024,Observed,Observed_US_CPI_Deflated,2003.5056779840475,,,,,,True
+WLD,Global Aggregate,2025,Observed,Observed_US_CPI_Deflated,2085.6038350995314,,,,,,True

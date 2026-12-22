@@ -1,0 +1,830 @@
+{
+  "total": 65,
+  "passed": 65,
+  "failed": 0,
+  "results": [
+    {
+      "id": "Q01",
+      "title": "Q01: Global nominal & real (US-CPI deflated 2015 USD) military expenditure trend (1990-2025)",
+      "status": "PASS",
+      "rows": 36,
+      "cols": [
+        "year",
+        "reporting_countries",
+        "nominal_bn",
+        "real_2015_bn",
+        "global_pct_gdp"
+      ]
+    },
+    {
+      "id": "Q02",
+      "title": "Q02: Top 20 countries by military expenditure (current USD, latest year 2025)",
+      "status": "PASS",
+      "rows": 20,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "region_name",
+        "spend_bn",
+        "global_share_pct",
+        "annual_spend_rank"
+      ]
+    },
+    {
+      "id": "Q03",
+      "title": "Q03: Top 15 economies by defence share of GDP (2025)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "region_name",
+        "pct_gdp",
+        "spend_bn"
+      ]
+    },
+    {
+      "id": "Q04",
+      "title": "Q04: Top 15 economies by defence share of general government expenditure (2025)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "pct_gov_exp",
+        "pct_gdp"
+      ]
+    },
+    {
+      "id": "Q05",
+      "title": "Q05: Top 15 economies by military expenditure per capita (USD, 2025)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "per_capita_usd",
+        "gdp_pc_usd"
+      ]
+    },
+    {
+      "id": "Q06",
+      "title": "Q06: Regional expenditure totals and global share (2025)",
+      "status": "PASS",
+      "rows": 7,
+      "cols": [
+        "region_name",
+        "country_count",
+        "spend_bn",
+        "share_pct",
+        "wtd_pct_gdp"
+      ]
+    },
+    {
+      "id": "Q07",
+      "title": "Q07: Regional real expenditure shift 2000 vs 2015 vs 2025 (conditional aggregation)",
+      "status": "PASS",
+      "rows": 7,
+      "cols": [
+        "region_name",
+        "yr_2000_bn",
+        "yr_2015_bn",
+        "yr_2025_bn"
+      ]
+    },
+    {
+      "id": "Q08",
+      "title": "Q08: 30-year global expenditure CAGR (1995-2025) using FIRST_VALUE/LAST_VALUE",
+      "status": "PASS",
+      "rows": 1,
+      "cols": [
+        "nominal_cagr_pct",
+        "real_cagr_pct"
+      ]
+    },
+    {
+      "id": "Q09",
+      "title": "Q09: Country 10-year real defence spending CAGR (2015-2025)",
+      "status": "PASS",
+      "rows": 20,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "spend_2015_bn",
+        "spend_2025_bn",
+        "cagr_10y_real_pct"
+      ]
+    },
+    {
+      "id": "Q10",
+      "title": "Q10: YoY global spending growth using LAG",
+      "status": "PASS",
+      "rows": 36,
+      "cols": [
+        "year",
+        "real_bn",
+        "prev_bn",
+        "yoy_real_pct"
+      ]
+    },
+    {
+      "id": "Q11",
+      "title": "Q11: 3-year and 5-year rolling average of India real defence expenditure",
+      "status": "PASS",
+      "rows": 36,
+      "cols": [
+        "year",
+        "real_bn",
+        "ma3_bn",
+        "ma5_bn"
+      ]
+    },
+    {
+      "id": "Q12",
+      "title": "Q12: Pareto cumulative share of global defence spending (2025)",
+      "status": "PASS",
+      "rows": 25,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "spend_bn",
+        "share_pct",
+        "cum_share_pct"
+      ]
+    },
+    {
+      "id": "Q13",
+      "title": "Q13: Global Defence Spending Herfindahl-Hirschman Index (HHI) by year",
+      "status": "PASS",
+      "rows": 36,
+      "cols": [
+        "year",
+        "spending_hhi",
+        "top5_cr5_pct",
+        "top10_cr10_pct"
+      ]
+    },
+    {
+      "id": "Q14",
+      "title": "Q14: NATO vs BRICS+ vs G7 defence expenditure share over time",
+      "status": "PASS",
+      "rows": 36,
+      "cols": [
+        "year",
+        "nato_bn",
+        "brics_bn",
+        "g7_bn",
+        "nato_share_pct",
+        "brics_share_pct"
+      ]
+    },
+    {
+      "id": "Q15",
+      "title": "Q15: NATO members meeting vs below 2% of GDP guideline (2025)",
+      "status": "PASS",
+      "rows": 2,
+      "cols": [
+        "nato_status",
+        "member_count",
+        "avg_pct_gdp"
+      ]
+    },
+    {
+      "id": "Q16",
+      "title": "Q16: Countries with largest rank jump between 2015 and 2025",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "rk15",
+        "rk25",
+        "rank_gain",
+        "spend_2025_bn"
+      ]
+    },
+    {
+      "id": "Q17",
+      "title": "Q17: Era-by-era average annual global real defence spending",
+      "status": "PASS",
+      "rows": 4,
+      "cols": [
+        "era_label",
+        "years_in_era",
+        "avg_real_bn",
+        "avg_pct_gdp"
+      ]
+    },
+    {
+      "id": "Q18",
+      "title": "Q18: Peak defence spending year for top 15 countries",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "peak_year",
+        "peak_real_bn"
+      ]
+    },
+    {
+      "id": "Q19",
+      "title": "Q19: Nominal vs real growth gap (inflation erosion) for major economies (2020-2025 avg)",
+      "status": "PASS",
+      "rows": 12,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "avg_nom_yoy_pct",
+        "avg_real_yoy_pct",
+        "inflation_gap_pp"
+      ]
+    },
+    {
+      "id": "Q20",
+      "title": "Q20: FX depreciation vs USD military expenditure impact for India, Japan, Turkey, Brazil",
+      "status": "PASS",
+      "rows": 24,
+      "cols": [
+        "country_iso3",
+        "year",
+        "fx",
+        "fx_depr_pct",
+        "usd_yoy_pct"
+      ]
+    },
+    {
+      "id": "Q21",
+      "title": "Q21: Defence burden vs fiscal deficit quadrant (2024-2025 avg)",
+      "status": "PASS",
+      "rows": 20,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "avg_def_gdp",
+        "avg_fiscal_bal",
+        "avg_debt_gdp"
+      ]
+    },
+    {
+      "id": "Q22",
+      "title": "Q22: Economies with simultaneous high debt (>80% GDP) & high defence share (>2.5% GDP)",
+      "status": "PASS",
+      "rows": 2,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "year",
+        "debt_gdp",
+        "def_gdp",
+        "interest_rev_pct"
+      ]
+    },
+    {
+      "id": "Q23",
+      "title": "Q23: Quartile buckets of defence expenditure (% GDP) using NTILE(4)",
+      "status": "PASS",
+      "rows": 4,
+      "cols": [
+        "ntile_grp",
+        "countries",
+        "min_pct",
+        "max_pct",
+        "avg_pct"
+      ]
+    },
+    {
+      "id": "Q24",
+      "title": "Q24: Countries whose defence share of GDP expanded most from 2021 to 2025",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "pct_2021",
+        "pct_2025",
+        "pp_change"
+      ]
+    },
+    {
+      "id": "Q25",
+      "title": "Q25: Global Top 10 share stability across decades",
+      "status": "PASS",
+      "rows": 4,
+      "cols": [
+        "decade_label",
+        "avg_top10_share_pct"
+      ]
+    },
+    {
+      "id": "Q26",
+      "title": "Q26: India Union Budget historical trend (BE \u20b9 crore)",
+      "status": "PASS",
+      "rows": 13,
+      "cols": [
+        "fiscal_year",
+        "total_defence_inr_cr",
+        "capital_outlay_inr_cr",
+        "defence_pensions_inr_cr",
+        "cap_share_pct",
+        "pen_share_pct",
+        "yoy_pct",
+        "data_status"
+      ]
+    },
+    {
+      "id": "Q27",
+      "title": "Q27: India domestic capital procurement earmark share (FY24-25 to FY26-27)",
+      "status": "PASS",
+      "rows": 3,
+      "cols": [
+        "fiscal_year",
+        "capital_outlay_inr_cr",
+        "domestic_cap_earmark_inr_cr",
+        "domestic_share_pct",
+        "pct_of_union_budget"
+      ]
+    },
+    {
+      "id": "Q28",
+      "title": "Q28: India defence production & export trajectory (excl. policy target)",
+      "status": "PASS",
+      "rows": 13,
+      "cols": [
+        "fiscal_year",
+        "production_total_inr_cr",
+        "exports_inr_cr",
+        "exp_prod_ratio_pct",
+        "prod_yoy_pct",
+        "exp_yoy_pct"
+      ]
+    },
+    {
+      "id": "Q29",
+      "title": "Q29: India defence exports CAGR (FY2013-14 to FY2025-26)",
+      "status": "PASS",
+      "rows": 1,
+      "cols": [
+        "fy13_14_cr",
+        "fy25_26_cr",
+        "multiple_growth",
+        "cagr_pct"
+      ]
+    },
+    {
+      "id": "Q30",
+      "title": "Q30: India gap to official FY2028-29 production & export targets",
+      "status": "PASS",
+      "rows": 2,
+      "cols": [
+        "fiscal_year",
+        "data_status",
+        "production_total_inr_cr",
+        "exports_inr_cr"
+      ]
+    },
+    {
+      "id": "Q31",
+      "title": "Q31: India DPSU vs private sector production & export split",
+      "status": "PASS",
+      "rows": 2,
+      "cols": [
+        "fiscal_year",
+        "dpsu_psu_share_pct",
+        "private_share_pct",
+        "export_dpsu_inr_cr",
+        "export_private_inr_cr",
+        "pvt_export_share_pct"
+      ]
+    },
+    {
+      "id": "Q32",
+      "title": "Q32: India vs China vs Pakistan defence spending comparison (2015-2025)",
+      "status": "PASS",
+      "rows": 11,
+      "cols": [
+        "year",
+        "ind_bn",
+        "chn_bn",
+        "pak_bn",
+        "chn_ind_ratio"
+      ]
+    },
+    {
+      "id": "Q33",
+      "title": "Q33: South Asia regional defence spending breakdown (2025)",
+      "status": "PASS",
+      "rows": 4,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "spend_bn",
+        "pct_gdp",
+        "pct_gov_exp"
+      ]
+    },
+    {
+      "id": "Q34",
+      "title": "Q34: SIPRI Top 100 global aggregate arms revenues & real growth (2019-2025)",
+      "status": "PASS",
+      "rows": 7,
+      "cols": [
+        "year",
+        "arms_revenue_usd_bn",
+        "real_yoy_growth_pct",
+        "notes"
+      ]
+    },
+    {
+      "id": "Q35",
+      "title": "Q35: Cited SIPRI Top 100 defence contractors (2024 vs 2025 press release subset)",
+      "status": "PASS",
+      "rows": 10,
+      "cols": [
+        "company_name",
+        "country_iso3",
+        "year",
+        "sipri_rank",
+        "arms_revenue_usd_bn",
+        "data_status"
+      ]
+    },
+    {
+      "id": "Q36",
+      "title": "Q36: Indian DPSUs vs top global primes revenue ratio (2025 subset)",
+      "status": "PASS",
+      "rows": 1,
+      "cols": [
+        "lmt",
+        "ind_sub",
+        "ind_subset_pct_of_lmt"
+      ]
+    },
+    {
+      "id": "Q37",
+      "title": "Q37: SIPRI Top 100 aggregate revenue as % of global military expenditure (2019-2025)",
+      "status": "PASS",
+      "rows": 7,
+      "cols": [
+        "year",
+        "top100_bn",
+        "global_milex_bn",
+        "top100_to_milex_pct"
+      ]
+    },
+    {
+      "id": "Q38",
+      "title": "Q38: Top 15 arms importing countries (SIPRI TIV, cumulative 2015-2025)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "cum_tiv_imports_m",
+        "avg_annual_tiv_m"
+      ]
+    },
+    {
+      "id": "Q39",
+      "title": "Q39: Top 15 arms exporting countries (SIPRI TIV, cumulative 2015-2025)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "cum_tiv_exports_m",
+        "export_share_pct"
+      ]
+    },
+    {
+      "id": "Q40",
+      "title": "Q40: Arms import dependency ratio (SIPRI TIV imports / milex USD * 100, 2021-2025 avg)",
+      "status": "PASS",
+      "rows": 20,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "avg_tiv_per_milex_pct",
+        "tiv_5y_m"
+      ]
+    },
+    {
+      "id": "Q41",
+      "title": "Q41: India arms imports vs exports TIV trend (2000-2025)",
+      "status": "PASS",
+      "rows": 26,
+      "cols": [
+        "year",
+        "imports_tiv_m",
+        "exports_tiv_m",
+        "net_tiv_m"
+      ]
+    },
+    {
+      "id": "Q42",
+      "title": "Q42: Global arms export concentration (Top 5 share & HHI, 2015-2025)",
+      "status": "PASS",
+      "rows": 11,
+      "cols": [
+        "year",
+        "export_hhi",
+        "top5_share_pct"
+      ]
+    },
+    {
+      "id": "Q43",
+      "title": "Q43: UN Comtrade HS-93 customs value preview (strictly separate from SIPRI TIV)",
+      "status": "PASS",
+      "rows": 14,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "year",
+        "hs93_imp_m_usd",
+        "hs93_exp_m_usd",
+        "hs93_partner_count",
+        "top_partner_pct"
+      ]
+    },
+    {
+      "id": "Q44",
+      "title": "Q44: Global Geopolitical Risk (GPR) historical peaks & threats vs acts split",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "year",
+        "gpr_mean",
+        "gpr_max",
+        "threats",
+        "acts",
+        "yoy_pct"
+      ]
+    },
+    {
+      "id": "Q45",
+      "title": "Q45: Top 15 countries by 2022-2025 average GPR index",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "avg_gpr_22_25",
+        "avg_3y_trend_pct"
+      ]
+    },
+    {
+      "id": "Q46",
+      "title": "Q46: Correlation between Global GPR and Global Real Military Expenditure Growth",
+      "status": "PASS",
+      "rows": 1,
+      "cols": [
+        "corr_same_yr",
+        "corr_lag1_yr"
+      ]
+    },
+    {
+      "id": "Q47",
+      "title": "Q47: Country-level correlation between Political Stability (WGI) and Defence % GDP (2024)",
+      "status": "PASS",
+      "rows": 1,
+      "cols": [
+        "corr_pv_def_gdp",
+        "n_countries"
+      ]
+    },
+    {
+      "id": "Q48",
+      "title": "Q48: Governance profile (WGI all 6 dimensions) for G7 & BRICS+ (2024)",
+      "status": "PASS",
+      "rows": 16,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "pv",
+        "ge",
+        "rl",
+        "cc",
+        "rq",
+        "va",
+        "composite"
+      ]
+    },
+    {
+      "id": "Q49",
+      "title": "Q49: Top 15 countries with sharpest 5-year drop in WGI Political Stability (2019 vs 2024)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "pv_2019",
+        "pv_2024",
+        "delta_pv"
+      ]
+    },
+    {
+      "id": "Q50",
+      "title": "Q50: Energy import dependency vs defence % GDP (2023-2024 avg, focus economies)",
+      "status": "PASS",
+      "rows": 20,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "net_energy_imp_pct",
+        "def_pct_gdp",
+        "reserves_bn"
+      ]
+    },
+    {
+      "id": "Q51",
+      "title": "Q51: Strategic critical minerals with 100% US Net Import Reliance (USGS MCS 2026)",
+      "status": "PASS",
+      "rows": 24,
+      "cols": [
+        "commodity",
+        "net_import_reliance_pct",
+        "end_use_note"
+      ]
+    },
+    {
+      "id": "Q52",
+      "title": "Q52: Top foreign supplier countries across critical minerals (USGS Fig 3)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_name",
+        "minerals_supplied",
+        "avg_import_share_pct"
+      ]
+    },
+    {
+      "id": "Q53",
+      "title": "Q53: Single-supplier concentration alerts (>=50% share of US critical mineral imports)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "commodity",
+        "dominant_supplier",
+        "supplier_share_pct",
+        "net_import_reliance_pct"
+      ]
+    },
+    {
+      "id": "Q54",
+      "title": "Q54: Global mine production count by mineral (strategic critical minerals)",
+      "status": "PASS",
+      "rows": 20,
+      "cols": [
+        "commodity",
+        "producing_entities",
+        "latest_year"
+      ]
+    },
+    {
+      "id": "Q55",
+      "title": "Q55: 2026-2030 Forecast comparison across models (selected best model per country)",
+      "status": "PASS",
+      "rows": 21,
+      "cols": [
+        "entity_id",
+        "entity_name",
+        "model_name",
+        "mape_pct",
+        "fc_2026_bn",
+        "fc_2030_bn",
+        "width_95_bn"
+      ]
+    },
+    {
+      "id": "Q56",
+      "title": "Q56: Forecast model win counts (which algorithm won chronological backtest most often?)",
+      "status": "PASS",
+      "rows": 3,
+      "cols": [
+        "model_name",
+        "entities_won",
+        "avg_mape_pct"
+      ]
+    },
+    {
+      "id": "Q57",
+      "title": "Q57: India defence industrial scenario trajectory vs official FY2028-29 targets",
+      "status": "PASS",
+      "rows": 10,
+      "cols": [
+        "metric_name",
+        "year",
+        "base_cr",
+        "cons_cr",
+        "opt_cr"
+      ]
+    },
+    {
+      "id": "Q58",
+      "title": "Q58: Stress-test scenario comparison for India in Year 5 (2030)",
+      "status": "PASS",
+      "rows": 6,
+      "cols": [
+        "scenario_label",
+        "gdp_tn",
+        "milex_nom_bn",
+        "milex_real_bn",
+        "real_growth_pct",
+        "def_gdp_pct",
+        "imp_impact_bn",
+        "affordability_index"
+      ]
+    },
+    {
+      "id": "Q59",
+      "title": "Q59: Top 10 economies most sensitive to Recession vs Baseline affordability (Year 5)",
+      "status": "PASS",
+      "rows": 10,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "base_idx",
+        "rec_idx",
+        "drop_pts",
+        "def_gdp_rec"
+      ]
+    },
+    {
+      "id": "Q60",
+      "title": "Q60: Currency depreciation import-cost impact across top 15 spenders (Year 5)",
+      "status": "PASS",
+      "rows": 15,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "fx_import_impact_bn",
+        "real_growth_pct",
+        "affordability_index"
+      ]
+    },
+    {
+      "id": "Q61",
+      "title": "Q61: Data coverage summary by year (1990-2025)",
+      "status": "PASS",
+      "rows": 36,
+      "cols": [
+        "year",
+        "milex_countries",
+        "pct_gdp_count",
+        "pct_gov_count",
+        "debt_count"
+      ]
+    },
+    {
+      "id": "Q62",
+      "title": "Q62: Missing data audit for key fiscal & governance indicators among Top 25 spenders (2025)",
+      "status": "PASS",
+      "rows": 25,
+      "cols": [
+        "country_iso3",
+        "country_name",
+        "spend_bn",
+        "debt_status",
+        "fiscal_status",
+        "gpr_status",
+        "wgi_status"
+      ]
+    },
+    {
+      "id": "Q63",
+      "title": "Q63: Regional missing-observation rate for military expenditure (% of country-years)",
+      "status": "PASS",
+      "rows": 7,
+      "cols": [
+        "region_name",
+        "total_country_years",
+        "missing_milex",
+        "missing_pct"
+      ]
+    },
+    {
+      "id": "Q64",
+      "title": "Q64: Automated data quality check log summary",
+      "status": "PASS",
+      "rows": 2,
+      "cols": [
+        "status",
+        "check_count"
+      ]
+    },
+    {
+      "id": "Q65",
+      "title": "Q65: Independent scenario reconciliation \u2014 verify Fisher real growth equation vs stored column",
+      "status": "PASS",
+      "rows": 30,
+      "cols": [
+        "scenario_id",
+        "year",
+        "nom_bn",
+        "real_bn",
+        "stored_real_g",
+        "recomputed_yoy_real_g"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+entity_id,entity_name,n_years,best_model,val_cv_mape_pct,best_mape_pct,best_rmse_bn,holt_mape_pct,arima_mape_pct,drift_mape_pct,selection_protocol
+WLD,Global Aggregate,36,Naive_Drift,3.79,5.15,131.91,4.85,5.37,5.15,rolling_origin_cv_pre2022_untouched_test_2022_2025
+USA,United States,36,Holt_Damped,4.73,3.49,36.38,3.49,2.96,2.51,rolling_origin_cv_pre2022_untouched_test_2022_2025
+CHN,China,36,Holt_Damped,4.28,17.86,43.62,17.86,19.01,13.39,rolling_origin_cv_pre2022_untouched_test_2022_2025
+RUS,Russian Federation,33,Naive_Drift,12.4,39.28,48.78,43.95,39.96,39.28,rolling_origin_cv_pre2022_untouched_test_2022_2025
+DEU,Germany,36,Holt_Damped,7.52,20.27,18.98,20.27,20.47,22.22,rolling_origin_cv_pre2022_untouched_test_2022_2025
+IND,India,36,Naive_Drift,4.98,8.1,5.4,3.23,2.98,8.1,rolling_origin_cv_pre2022_untouched_test_2022_2025
+GBR,United Kingdom,36,ARIMA_Log,5.08,9.82,6.77,9.67,9.82,11.97,rolling_origin_cv_pre2022_untouched_test_2022_2025
+UKR,Ukraine,33,ARIMA_Log,15.08,87.49,44.14,86.44,87.49,86.13,rolling_origin_cv_pre2022_untouched_test_2022_2025
+SAU,Saudi Arabia,36,ARIMA_Log,24.45,7.72,4.89,4.61,7.72,4.31,rolling_origin_cv_pre2022_untouched_test_2022_2025
+FRA,France,36,Holt_Damped,4.22,9.03,4.66,9.03,10.06,7.23,rolling_origin_cv_pre2022_untouched_test_2022_2025
+JPN,Japan,36,ARIMA_Log,14.32,19.07,8.18,19.18,19.07,18.12,rolling_origin_cv_pre2022_untouched_test_2022_2025
+ISR,Israel,36,Holt_Damped,5.11,22.1,9.6,22.1,24.32,22.69,rolling_origin_cv_pre2022_untouched_test_2022_2025
+ITA,Italy,36,ARIMA_Log,14.33,10.98,3.44,10.98,10.98,10.41,rolling_origin_cv_pre2022_untouched_test_2022_2025
+KOR,"Korea, Rep.",36,Naive_Drift,3.2,28.02,10.33,27.41,23.82,28.02,rolling_origin_cv_pre2022_untouched_test_2022_2025
+POL,Poland,36,Naive_Drift,6.31,36.0,11.89,36.24,34.53,36.0,rolling_origin_cv_pre2022_untouched_test_2022_2025
+ESP,Spain,36,Naive_Drift,10.11,16.72,6.45,15.71,15.72,16.72,rolling_origin_cv_pre2022_untouched_test_2022_2025
+CAN,Canada,36,Holt_Damped,8.13,7.01,2.52,7.01,10.35,9.33,rolling_origin_cv_pre2022_untouched_test_2022_2025
+AUS,Australia,36,ARIMA_Log,7.83,16.84,4.36,16.63,16.84,15.99,rolling_origin_cv_pre2022_untouched_test_2022_2025
+TUR,Turkiye,36,ARIMA_Log,13.62,22.32,5.26,20.89,22.32,21.15,rolling_origin_cv_pre2022_untouched_test_2022_2025
+NLD,Netherlands,36,ARIMA_Log,10.23,21.7,5.13,21.71,21.7,22.0,rolling_origin_cv_pre2022_untouched_test_2022_2025
+DZA,Algeria,36,ARIMA_Log,8.77,40.13,7.53,38.54,40.13,38.08,rolling_origin_cv_pre2022_untouched_test_2022_2025

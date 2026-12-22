@@ -1,0 +1,200 @@
+{
+  "hyper_extracts": [
+    {
+      "extract": "aegis_anomalies",
+      "size_kb": 640.0,
+      "hyper_table": "\"Extract\".\"aegis_anomalies\"",
+      "hyper_rows": 4515,
+      "hyper_cols": 19,
+      "csv_rows": 4515,
+      "csv_cols": 19,
+      "parity": true
+    },
+    {
+      "extract": "aegis_arms_trade",
+      "size_kb": 192.0,
+      "hyper_table": "\"Extract\".\"aegis_arms_trade\"",
+      "hyper_rows": 4121,
+      "hyper_cols": 14,
+      "csv_rows": 4121,
+      "csv_cols": 14,
+      "parity": true
+    },
+    {
+      "extract": "aegis_clusters",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_clusters\"",
+      "hyper_rows": 151,
+      "hyper_cols": 19,
+      "csv_rows": 151,
+      "csv_cols": 19,
+      "parity": true
+    },
+    {
+      "extract": "aegis_country_year_master",
+      "size_kb": 3136.0,
+      "hyper_table": "\"Extract\".\"aegis_country_year_master\"",
+      "hyper_rows": 5923,
+      "hyper_cols": 65,
+      "csv_rows": 5923,
+      "csv_cols": 65,
+      "parity": true
+    },
+    {
+      "extract": "aegis_critical_minerals",
+      "size_kb": 128.0,
+      "hyper_table": "\"Extract\".\"aegis_critical_minerals\"",
+      "hyper_rows": 1891,
+      "hyper_cols": 11,
+      "csv_rows": 1891,
+      "csv_cols": 11,
+      "parity": true
+    },
+    {
+      "extract": "aegis_data_quality",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_data_quality\"",
+      "hyper_rows": 28,
+      "hyper_cols": 7,
+      "csv_rows": 28,
+      "csv_cols": 7,
+      "parity": true
+    },
+    {
+      "extract": "aegis_forecast_backtest",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_forecast_backtest\"",
+      "hyper_rows": 21,
+      "hyper_cols": 11,
+      "csv_rows": 21,
+      "csv_cols": 11,
+      "parity": true
+    },
+    {
+      "extract": "aegis_forecast_timeline",
+      "size_kb": 128.0,
+      "hyper_table": "\"Extract\".\"aegis_forecast_timeline\"",
+      "hyper_rows": 1065,
+      "hyper_cols": 12,
+      "csv_rows": 1065,
+      "csv_cols": 12,
+      "parity": true
+    },
+    {
+      "extract": "aegis_global_summary",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_global_summary\"",
+      "hyper_rows": 36,
+      "hyper_cols": 12,
+      "csv_rows": 36,
+      "csv_cols": 12,
+      "parity": true
+    },
+    {
+      "extract": "aegis_gpr_panel",
+      "size_kb": 192.0,
+      "hyper_table": "\"Extract\".\"aegis_gpr_panel\"",
+      "hyper_rows": 1665,
+      "hyper_cols": 12,
+      "csv_rows": 1665,
+      "csv_cols": 12,
+      "parity": true
+    },
+    {
+      "extract": "aegis_india_budget",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_india_budget\"",
+      "hyper_rows": 13,
+      "hyper_cols": 19,
+      "csv_rows": 13,
+      "csv_cols": 19,
+      "parity": true
+    },
+    {
+      "extract": "aegis_india_industrial_fc",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_india_industrial_fc\"",
+      "hyper_rows": 10,
+      "hyper_cols": 14,
+      "csv_rows": 10,
+      "csv_cols": 14,
+      "parity": true
+    },
+    {
+      "extract": "aegis_india_production",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_india_production\"",
+      "hyper_rows": 14,
+      "hyper_cols": 15,
+      "csv_rows": 14,
+      "csv_cols": 15,
+      "parity": true
+    },
+    {
+      "extract": "aegis_india_strategic",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_india_strategic\"",
+      "hyper_rows": 13,
+      "hyper_cols": 23,
+      "csv_rows": 13,
+      "csv_cols": 23,
+      "parity": true
+    },
+    {
+      "extract": "aegis_industry_revenue",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_industry_revenue\"",
+      "hyper_rows": 17,
+      "hyper_cols": 13,
+      "csv_rows": 17,
+      "csv_cols": 13,
+      "parity": true
+    },
+    {
+      "extract": "aegis_regional_summary",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_regional_summary\"",
+      "hyper_rows": 252,
+      "hyper_cols": 9,
+      "csv_rows": 252,
+      "csv_cols": 9,
+      "parity": true
+    },
+    {
+      "extract": "aegis_regression_coefs",
+      "size_kb": 64.0,
+      "hyper_table": "\"Extract\".\"aegis_regression_coefs\"",
+      "hyper_rows": 12,
+      "hyper_cols": 7,
+      "csv_rows": 12,
+      "csv_cols": 7,
+      "parity": true
+    },
+    {
+      "extract": "aegis_risk_scores",
+      "size_kb": 128.0,
+      "hyper_table": "\"Extract\".\"aegis_risk_scores\"",
+      "hyper_rows": 155,
+      "hyper_cols": 41,
+      "csv_rows": 155,
+      "csv_cols": 41,
+      "parity": true
+    },
+    {
+      "extract": "aegis_stress_scenarios",
+      "size_kb": 128.0,
+      "hyper_table": "\"Extract\".\"aegis_stress_scenarios\"",
+      "hyper_rows": 900,
+      "hyper_cols": 16,
+      "csv_rows": 900,
+      "csv_cols": 16,
+      "parity": true
+    }
+  ],
+  "calc_issues_count": 0,
+  "calc_issues": [],
+  "unused_datasources": [],
+  "abs_paths_in_twb": 0,
+  "nav_zones": 36,
+  "param_zones": 0
+}

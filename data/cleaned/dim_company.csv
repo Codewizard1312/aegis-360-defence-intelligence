@@ -1,0 +1,8 @@
+company_id,company_name,country_iso3,industry_id,is_aggregate,ownership_type
+CMP_bae_systems,BAE Systems,GBR,IND_07,False,Publicly Listed / Private
+CMP_bharat_electronics_limited_bel,Bharat Electronics Limited (BEL),IND,IND_04,False,PSU/State-Owned
+CMP_hindustan_aeronautics_limited_ha,Hindustan Aeronautics Limited (HAL),IND,IND_01,False,PSU/State-Owned
+CMP_lockheed_martin,Lockheed Martin,USA,IND_03,False,Publicly Listed / Private
+CMP_northrop_grumman,Northrop Grumman,USA,IND_02,False,Publicly Listed / Private
+CMP_rtx,RTX,USA,IND_06,False,Publicly Listed / Private
+CMP_sipri_top_100_total_aggregate,SIPRI Top 100 Total (Aggregate),WLD,IND_05,True,Aggregate

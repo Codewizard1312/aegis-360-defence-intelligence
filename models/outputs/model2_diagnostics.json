@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "label": "Model_2A_Broad_Macro",
+      "n_obs": 3556,
+      "r_squared": 0.889,
+      "adj_r_squared": 0.8889,
+      "breusch_pagan_p": 0.0,
+      "jarque_bera_p": 0.0,
+      "durbin_watson": 0.185,
+      "note": "Correlation / association only; NOT causal identification."
+    },
+    {
+      "label": "Model_2B_Fiscal_GPR",
+      "n_obs": 401,
+      "r_squared": 0.9187,
+      "adj_r_squared": 0.9174,
+      "breusch_pagan_p": 0.0,
+      "jarque_bera_p": 0.277683,
+      "durbin_watson": 0.308,
+      "note": "Correlation / association only; NOT causal identification."
+    }
+  ],
+  "generated_at": "2026-12-22T20:39:17Z"
+}

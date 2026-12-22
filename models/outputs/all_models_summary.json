@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-12-22T20:39:19Z",
+  "model1": {
+    "entities_modeled": 21,
+    "validation_design": "3-fold rolling-origin CV (<=2021) for selection; untouched 2022-2025 final test set",
+    "summary": [
+      {
+        "entity_id": "WLD",
+        "entity_name": "Global Aggregate",
+        "n_years": 36,
+        "best_model": "Naive_Drift",
+        "val_cv_mape_pct": 3.79,
+        "best_mape_pct": 5.15,
+        "best_rmse_bn": 131.91,
+        "holt_mape_pct": 4.85,
+        "arima_mape_pct": 5.37,
+        "drift_mape_pct": 5.15,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "USA",
+        "entity_name": "United States",
+        "n_years": 36,
+        "best_model": "Holt_Damped",
+        "val_cv_mape_pct": 4.73,
+        "best_mape_pct": 3.49,
+        "best_rmse_bn": 36.38,
+        "holt_mape_pct": 3.49,
+        "arima_mape_pct": 2.96,
+        "drift_mape_pct": 2.51,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "CHN",
+        "entity_name": "China",
+        "n_years": 36,
+        "best_model": "Holt_Damped",
+        "val_cv_mape_pct": 4.28,
+        "best_mape_pct": 17.86,
+        "best_rmse_bn": 43.62,
+        "holt_mape_pct": 17.86,
+        "arima_mape_pct": 19.01,
+        "drift_mape_pct": 13.39,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "RUS",
+        "entity_name": "Russian Federation",
+        "n_years": 33,
+        "best_model": "Naive_Drift",
+        "val_cv_mape_pct": 12.4,
+        "best_mape_pct": 39.28,
+        "best_rmse_bn": 48.78,
+        "holt_mape_pct": 43.95,
+        "arima_mape_pct": 39.96,
+        "drift_mape_pct": 39.28,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "DEU",
+        "entity_name": "Germany",
+        "n_years": 36,
+        "best_model": "Holt_Damped",
+        "val_cv_mape_pct": 7.52,
+        "best_mape_pct": 20.27,
+        "best_rmse_bn": 18.98,
+        "holt_mape_pct": 20.27,
+        "arima_mape_pct": 20.47,
+        "drift_mape_pct": 22.22,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "IND",
+        "entity_name": "India",
+        "n_years": 36,
+        "best_model": "Naive_Drift",
+        "val_cv_mape_pct": 4.98,
+        "best_mape_pct": 8.1,
+        "best_rmse_bn": 5.4,
+        "holt_mape_pct": 3.23,
+        "arima_mape_pct": 2.98,
+        "drift_mape_pct": 8.1,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "GBR",
+        "entity_name": "United Kingdom",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 5.08,
+        "best_mape_pct": 9.82,
+        "best_rmse_bn": 6.77,
+        "holt_mape_pct": 9.67,
+        "arima_mape_pct": 9.82,
+        "drift_mape_pct": 11.97,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "UKR",
+        "entity_name": "Ukraine",
+        "n_years": 33,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 15.08,
+        "best_mape_pct": 87.49,
+        "best_rmse_bn": 44.14,
+        "holt_mape_pct": 86.44,
+        "arima_mape_pct": 87.49,
+        "drift_mape_pct": 86.13,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "SAU",
+        "entity_name": "Saudi Arabia",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 24.45,
+        "best_mape_pct": 7.72,
+        "best_rmse_bn": 4.89,
+        "holt_mape_pct": 4.61,
+        "arima_mape_pct": 7.72,
+        "drift_mape_pct": 4.31,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "FRA",
+        "entity_name": "France",
+        "n_years": 36,
+        "best_model": "Holt_Damped",
+        "val_cv_mape_pct": 4.22,
+        "best_mape_pct": 9.03,
+        "best_rmse_bn": 4.66,
+        "holt_mape_pct": 9.03,
+        "arima_mape_pct": 10.06,
+        "drift_mape_pct": 7.23,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "JPN",
+        "entity_name": "Japan",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 14.32,
+        "best_mape_pct": 19.07,
+        "best_rmse_bn": 8.18,
+        "holt_mape_pct": 19.18,
+        "arima_mape_pct": 19.07,
+        "drift_mape_pct": 18.12,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "ISR",
+        "entity_name": "Israel",
+        "n_years": 36,
+        "best_model": "Holt_Damped",
+        "val_cv_mape_pct": 5.11,
+        "best_mape_pct": 22.1,
+        "best_rmse_bn": 9.6,
+        "holt_mape_pct": 22.1,
+        "arima_mape_pct": 24.32,
+        "drift_mape_pct": 22.69,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "ITA",
+        "entity_name": "Italy",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 14.33,
+        "best_mape_pct": 10.98,
+        "best_rmse_bn": 3.44,
+        "holt_mape_pct": 10.98,
+        "arima_mape_pct": 10.98,
+        "drift_mape_pct": 10.41,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "KOR",
+        "entity_name": "Korea, Rep.",
+        "n_years": 36,
+        "best_model": "Naive_Drift",
+        "val_cv_mape_pct": 3.2,
+        "best_mape_pct": 28.02,
+        "best_rmse_bn": 10.33,
+        "holt_mape_pct": 27.41,
+        "arima_mape_pct": 23.82,
+        "drift_mape_pct": 28.02,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "POL",
+        "entity_name": "Poland",
+        "n_years": 36,
+        "best_model": "Naive_Drift",
+        "val_cv_mape_pct": 6.31,
+        "best_mape_pct": 36.0,
+        "best_rmse_bn": 11.89,
+        "holt_mape_pct": 36.24,
+        "arima_mape_pct": 34.53,
+        "drift_mape_pct": 36.0,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "ESP",
+        "entity_name": "Spain",
+        "n_years": 36,
+        "best_model": "Naive_Drift",
+        "val_cv_mape_pct": 10.11,
+        "best_mape_pct": 16.72,
+        "best_rmse_bn": 6.45,
+        "holt_mape_pct": 15.71,
+        "arima_mape_pct": 15.72,
+        "drift_mape_pct": 16.72,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "CAN",
+        "entity_name": "Canada",
+        "n_years": 36,
+        "best_model": "Holt_Damped",
+        "val_cv_mape_pct": 8.13,
+        "best_mape_pct": 7.01,
+        "best_rmse_bn": 2.52,
+        "holt_mape_pct": 7.01,
+        "arima_mape_pct": 10.35,
+        "drift_mape_pct": 9.33,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "AUS",
+        "entity_name": "Australia",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 7.83,
+        "best_mape_pct": 16.84,
+        "best_rmse_bn": 4.36,
+        "holt_mape_pct": 16.63,
+        "arima_mape_pct": 16.84,
+        "drift_mape_pct": 15.99,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "TUR",
+        "entity_name": "Turkiye",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 13.62,
+        "best_mape_pct": 22.32,
+        "best_rmse_bn": 5.26,
+        "holt_mape_pct": 20.89,
+        "arima_mape_pct": 22.32,
+        "drift_mape_pct": 21.15,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "NLD",
+        "entity_name": "Netherlands",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 10.23,
+        "best_mape_pct": 21.7,
+        "best_rmse_bn": 5.13,
+        "holt_mape_pct": 21.71,
+        "arima_mape_pct": 21.7,
+        "drift_mape_pct": 22.0,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      },
+      {
+        "entity_id": "DZA",
+        "entity_name": "Algeria",
+        "n_years": 36,
+        "best_model": "ARIMA_Log",
+        "val_cv_mape_pct": 8.77,
+        "best_mape_pct": 40.13,
+        "best_rmse_bn": 7.53,
+        "holt_mape_pct": 38.54,
+        "arima_mape_pct": 40.13,
+        "drift_mape_pct": 38.08,
+        "selection_protocol": "rolling_origin_cv_pre2022_untouched_test_2022_2025"
+      }
+    ]
+  },
+  "model2": {
+    "models": [
+      {
+        "label": "Model_2A_Broad_Macro",
+        "n_obs": 3556,
+        "r_squared": 0.889,
+        "adj_r_squared": 0.8889,
+        "breusch_pagan_p": 0.0,
+        "jarque_bera_p": 0.0,
+        "durbin_watson": 0.185,
+        "note": "Correlation / association only; NOT causal identification."
+      },
+      {
+        "label": "Model_2B_Fiscal_GPR",
+        "n_obs": 401,
+        "r_squared": 0.9187,
+        "adj_r_squared": 0.9174,
+        "breusch_pagan_p": 0.0,
+        "jarque_bera_p": 0.277683,
+        "durbin_watson": 0.308,
+        "note": "Correlation / association only; NOT causal identification."
+      }
+    ],
+    "generated_at": "2026-12-22T20:39:17Z"
+  },
+  "model3": {
+    "best_k": 5,
+    "silhouette_by_k": {
+      "3": 0.2896,
+      "4": 0.3144,
+      "5": 0.3277,
+      "6": 0.3
+    },
+    "stability_mean_ari": 0.8044,
+    "n_countries": 151
+  },
+  "model4": {
+    "total_obs": 4515,
+    "zscore_flags": 144,
+    "iforest_flags": 136,
+    "consensus_anomalies": 48,
+    "threshold_sensitivity_consensus": {
+      "z_abs_gte_2.5": 71,
+      "z_abs_gte_3.0": 62,
+      "z_abs_gte_3.5": 48,
+      "z_abs_gte_4.0": 42
+    }
+  },
+  "model5": {
+    "production_total_inr_cr": {
+      "n_obs": 7,
+      "r_squared_log": 0.9834,
+      "historical_cagr_pct": 14.48,
+      "damped_trend_rate_pct": 15.03,
+      "official_2028_29_target_cr": 300000.0,
+      "method_note": "Small-N transparent trend scenarios (NOT complex ARIMA/ML)."
+    },
+    "exports_inr_cr": {
+      "n_obs": 13,
+      "r_squared_log": 0.9188,
+      "historical_cagr_pct": 39.86,
+      "damped_trend_rate_pct": 22.0,
+      "official_2028_29_target_cr": 50000.0,
+      "method_note": "Small-N transparent trend scenarios (NOT complex ARIMA/ML)."
+    }
+  }
+}

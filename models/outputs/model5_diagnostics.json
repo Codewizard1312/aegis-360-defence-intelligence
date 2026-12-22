@@ -1,0 +1,18 @@
+{
+  "production_total_inr_cr": {
+    "n_obs": 7,
+    "r_squared_log": 0.9834,
+    "historical_cagr_pct": 14.48,
+    "damped_trend_rate_pct": 15.03,
+    "official_2028_29_target_cr": 300000.0,
+    "method_note": "Small-N transparent trend scenarios (NOT complex ARIMA/ML)."
+  },
+  "exports_inr_cr": {
+    "n_obs": 13,
+    "r_squared_log": 0.9188,
+    "historical_cagr_pct": 39.86,
+    "damped_trend_rate_pct": 22.0,
+    "official_2028_29_target_cr": 50000.0,
+    "method_note": "Small-N transparent trend scenarios (NOT complex ARIMA/ML)."
+  }
+}

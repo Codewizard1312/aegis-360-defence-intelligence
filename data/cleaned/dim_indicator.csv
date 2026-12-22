@@ -1,0 +1,21 @@
+indicator_code,indicator_name,domain,unit,source_id,measurement_type,methodology_note
+MS.MIL.XPND.CD,Military expenditure (current USD),Defence Spending,USD,SIPRI_WB_WDI,observed,SIPRI definition.
+MS.MIL.XPND.GD.ZS,Military expenditure (% of GDP),Defence Spending,% GDP,SIPRI_WB_WDI,observed,Nominal ratio.
+MS.MIL.XPND.ZS,Military expenditure (% of govt exp),Fiscal Burden,% Govt Exp,SIPRI_WB_WDI,observed,General govt share.
+MS.MIL.XPND.CN,Military expenditure (current LCU),Defence Spending,LCU,SIPRI_WB_WDI,observed,Local currency.
+MILEX_CONST_2015_USD,Military expenditure (constant 2015 USD),Defence Spending,2015 USD,SIPRI_WB_WDI,derived,US CPI deflated (2015=100).
+MS.MIL.MPRT.KD,Arms imports (SIPRI TIV),Defence Trade,1990 USD TIV,SIPRI_WB_WDI,observed,"Volume index, NOT sale price."
+MS.MIL.XPRT.KD,Arms exports (SIPRI TIV),Defence Trade,1990 USD TIV,SIPRI_WB_WDI,observed,"Volume index, NOT sale price."
+NY.GDP.MKTP.CD,GDP (current USD),Macroeconomics,USD,WB_WDI,observed,Official FX.
+NY.GDP.MKTP.KD,GDP (constant 2015 USD),Macroeconomics,2015 USD,WB_WDI,observed,Real GDP.
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),Macroeconomics,%,WB_WDI,observed,Real growth.
+FP.CPI.TOTL.ZG,CPI inflation (annual %),Macroeconomics,%,WB_WDI,observed,Annual avg CPI.
+GC.DOD.TOTL.GD.ZS,Central govt debt (% of GDP),Fiscal Burden,% GDP,WB_WDI,observed,Central govt stock.
+GC.NLD.TOTL.GD.ZS,Fiscal balance (% of GDP),Fiscal Burden,% GDP,WB_WDI,observed,Negative = deficit.
+GC.XPN.INTP.RV.ZS,Interest payments (% of revenue),Fiscal Burden,% Rev,WB_WDI,observed,Debt service.
+EG.IMP.CONS.ZS,Net energy imports (% energy use),Resources,% Energy,WB_WDI,observed,Negative = exporter.
+PA.NUS.FCRF,Official exchange rate (LCU/USD),Macroeconomics,LCU/USD,WB_WDI,observed,Period avg.
+GOV_WGI_PV.EST,Political stability estimate,Governance,-2.5 to +2.5,WB_WGI,observed,Higher = stabler.
+GPR,Global Geopolitical Risk Index,Geopolitical Risk,Index,GPR_CI,observed,1985-2019=100.
+GPRC,Country Geopolitical Risk Index,Geopolitical Risk,Share %,GPR_CI,observed,44 countries.
+HS93_IMPORTS_USD,HS-93 Arms & Ammo Imports,Defence Trade,USD,UN_COMTRADE,observed,Customs value.

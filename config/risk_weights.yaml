@@ -1,0 +1,130 @@
+# AEGIS 360 Economic & Geopolitical Risk Composite Weights
+# Note: Composite scores are analytical research indicators ONLY,
+# NOT official government ratings or military readiness assessments.
+
+normalization:
+  method: minmax_percentile_hybrid  # Winsorized 5th-95th pct then scaled 0-100
+  winsor_lower_q: 0.05
+  winsor_upper_q: 0.95
+  min_observed_pillars: 4
+  higher_score_means: higher_risk
+
+pillars:
+  fiscal_vulnerability:
+    label: "Fiscal Vulnerability (Deficit & Defence Budget Share)"
+    default_weight: 0.16
+    direction: higher_is_riskier
+    indicators:
+      - code: def_pct_gov_exp
+        weight: 0.50
+        direction: higher_is_riskier
+      - code: fiscal_deficit_pct_gdp
+        weight: 0.50
+        direction: higher_is_riskier
+
+  public_debt_exposure:
+    label: "Public Debt Exposure (% of GDP)"
+    default_weight: 0.14
+    direction: higher_is_riskier
+    indicators:
+      - code: public_debt_pct_gdp
+        weight: 1.00
+        direction: higher_is_riskier
+
+  inflation_exposure:
+    label: "Inflation Exposure (CPI Annual %)"
+    default_weight: 0.12
+    direction: higher_is_riskier
+    indicators:
+      - code: cpi_inflation_pct
+        weight: 1.00
+        direction: higher_is_riskier
+
+  growth_volatility:
+    label: "Economic Growth Volatility (5Y GDP Growth Std Dev)"
+    default_weight: 0.10
+    direction: higher_is_riskier
+    indicators:
+      - code: gdp_growth_vol_5y
+        weight: 1.00
+        direction: higher_is_riskier
+
+  energy_dependency:
+    label: "Energy Import Dependency (% of Energy Use)"
+    default_weight: 0.12
+    direction: higher_is_riskier
+    indicators:
+      - code: energy_imports_net_pct
+        weight: 1.00
+        direction: higher_is_riskier
+
+  import_concentration:
+    label: "External Arms & Trade Exposure (Arms Imports % / Trade Openness)"
+    default_weight: 0.10
+    direction: higher_is_riskier
+    indicators:
+      - code: arms_import_tiv_per_gdp_bn
+        weight: 0.65
+        direction: higher_is_riskier
+      - code: arms_import_hhi
+        weight: 0.35
+        direction: higher_is_riskier
+
+  political_stability:
+    label: "Political Instability (Inverted WGI PV.EST)"
+    default_weight: 0.12
+    direction: higher_is_riskier
+    indicators:
+      - code: wgi_political_stability
+        weight: 1.00
+        direction: lower_is_riskier
+
+  geopolitical_risk:
+    label: "Geopolitical Risk Trend (Caldara-Iacoviello GPR)"
+    default_weight: 0.14
+    direction: higher_is_riskier
+    indicators:
+      - code: gpr_country_index
+        weight: 0.70
+        direction: higher_is_riskier
+      - code: gpr_trend_3y_pct
+        weight: 0.30
+        direction: higher_is_riskier
+
+weighting_schemes:
+  balanced:
+    fiscal_vulnerability: 0.16
+    public_debt_exposure: 0.14
+    inflation_exposure: 0.12
+    growth_volatility: 0.10
+    energy_dependency: 0.12
+    import_concentration: 0.10
+    political_stability: 0.12
+    geopolitical_risk: 0.14
+  equal_weight:
+    fiscal_vulnerability: 0.125
+    public_debt_exposure: 0.125
+    inflation_exposure: 0.125
+    growth_volatility: 0.125
+    energy_dependency: 0.125
+    import_concentration: 0.125
+    political_stability: 0.125
+    geopolitical_risk: 0.125
+  macro_fiscal_heavy:
+    fiscal_vulnerability: 0.24
+    public_debt_exposure: 0.22
+    inflation_exposure: 0.16
+    growth_volatility: 0.12
+    energy_dependency: 0.08
+    import_concentration: 0.04
+    political_stability: 0.06
+    geopolitical_risk: 0.08
+  geopolitical_heavy:
+    fiscal_vulnerability: 0.08
+    public_debt_exposure: 0.06
+    inflation_exposure: 0.06
+    growth_volatility: 0.06
+    energy_dependency: 0.14
+    import_concentration: 0.16
+    political_stability: 0.20
+    geopolitical_risk: 0.24

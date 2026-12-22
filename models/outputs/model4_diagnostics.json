@@ -1,0 +1,12 @@
+{
+  "total_obs": 4515,
+  "zscore_flags": 144,
+  "iforest_flags": 136,
+  "consensus_anomalies": 48,
+  "threshold_sensitivity_consensus": {
+    "z_abs_gte_2.5": 71,
+    "z_abs_gte_3.0": 62,
+    "z_abs_gte_3.5": 48,
+    "z_abs_gte_4.0": 42
+  }
+}

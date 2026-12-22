@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets & env
+.env
+*.key
+*.pem
+
+# Large generated / raw caches (keep manifests & scripts committed)
+data/raw/**/*.xls
+data/raw/**/*.xlsx
+data/raw/**/*.zip
+data/raw/**/*.pdf
+data/interim/*.parquet
+data/warehouse/*.duckdb
+data/warehouse/*.duckdb.wal
+tableau/extracts/*.hyper
+
+# Keep curated CSV marts/metadata tracked if small; ignore huge temp files
+*.tmp
+*.bak
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+# Local pre-audit backups & Hyper logs
+backups/
+hyperd*.log

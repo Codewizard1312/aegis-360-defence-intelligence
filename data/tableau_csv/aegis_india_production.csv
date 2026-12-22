@@ -1,0 +1,15 @@
+fiscal_year,calendar_year,production_total_inr_cr,dpsu_psu_share_pct,private_share_pct,exports_inr_cr,export_dpsu_inr_cr,export_private_inr_cr,export_to_prod_ratio_pct,production_yoy_pct,exports_yoy_pct,data_status,source_url,notes,source_id
+2013-14,2013,,,,686.0,,,,,,observed_official,https://pib.gov.in/,Exports baseline cited in PIB FY25-26 release (₹686 cr).,INDIA_MOD_PIB
+2014-15,2014,,,,1941.0,,,,,182.94460641399417,observed_official,https://ddpdashboard.gov.in/,Total national production not compiled on unified basis pre-FY19-20.,INDIA_MOD_PIB
+2015-16,2015,,,,2059.0,,,,,6.079340546110257,observed_official,https://ddpdashboard.gov.in/,,INDIA_MOD_PIB
+2016-17,2016,,,,1521.0,,,,,-26.129188926663428,observed_official,https://ddpdashboard.gov.in/,,INDIA_MOD_PIB
+2017-18,2017,,,,4682.0,,,,,207.82380013149245,observed_official,https://ddpdashboard.gov.in/,,INDIA_MOD_PIB
+2018-19,2018,,,,10746.0,,,,,129.51730029901753,observed_official,https://ddpdashboard.gov.in/,,INDIA_MOD_PIB
+2019-20,2019,79071.0,,,9116.0,,,11.528879108649189,,-15.16843476642472,observed_official,https://pib.gov.in/,First year of unified DPSU + private production tracking.,INDIA_MOD_PIB
+2020-21,2020,84643.0,,,8435.0,,,9.965384024668312,7.046831328805747,-7.470381746379995,observed_official,https://pib.gov.in/,,INDIA_MOD_PIB
+2021-22,2021,95000.0,,,12815.0,,,13.489473684210527,12.236097491818576,51.92649673977474,observed_approx,https://pib.gov.in/,"Production rounded to ~₹95,000 cr in official press summaries.",INDIA_MOD_PIB
+2022-23,2022,108684.0,,,15920.0,,,14.64797026241213,14.404210526315797,24.229418650019507,observed_official,https://pib.gov.in/,"Initially ₹1,06,800 cr, revised to ₹1,08,684 cr.",INDIA_MOD_PIB
+2023-24,2023,126887.0,,,21083.0,,,16.615571335124955,16.748555445143708,32.430904522613055,observed_official,https://pib.gov.in/,Record FY23-24 production & exports.,INDIA_MOD_PIB
+2024-25,2024,154000.0,77.0,23.0,23622.0,,,15.338961038961038,21.367831219904332,12.042878148271118,observed_official,https://pib.gov.in/,"Revised production ₹1.54 lakh cr (earlier ₹1,50,590 cr); 100+ export destinations.",INDIA_MOD_PIB
+2025-26,2025,178000.0,76.0,24.0,38424.0,21071.0,17353.0,21.586516853932583,15.58441558441559,62.66192532385064,observed_official,https://pib.gov.in/,"Record ₹1.78 lakh cr production & ₹38,424 cr exports (+62.66% YoY) to 80+ countries.",INDIA_MOD_PIB
+2028-29,2028,300000.0,,,50000.0,,,16.666666666666664,,,policy_target,https://pib.gov.in/,Official Government of India target by 2029 (NOT observed actual).,INDIA_MOD_PIB

@@ -1,0 +1,13 @@
+model,term,coef,robust_se_hc3,t_stat,p_value,vif
+Model_2A_Broad_Macro,const,-6.01083,0.14663,-40.994,0.0,
+Model_2A_Broad_Macro,log_gdp,1.0747,0.00577,186.22,0.0,1.034
+Model_2A_Broad_Macro,gdp_growth_pct,-0.00847,0.00339,-2.497,0.01251,1.016
+Model_2A_Broad_Macro,cpi_inflation_pct,-0.01219,0.00237,-5.144,0.0,1.081
+Model_2A_Broad_Macro,political_stability_est,-0.1236,0.01457,-8.481,0.0,1.119
+Model_2B_Fiscal_GPR,const,-2.56603,0.59336,-4.325,2e-05,
+Model_2B_Fiscal_GPR,log_gdp,0.93873,0.02238,41.937,0.0,2.261
+Model_2B_Fiscal_GPR,gdp_growth_pct,-0.00843,0.00714,-1.181,0.23778,1.052
+Model_2B_Fiscal_GPR,cpi_inflation_pct,-0.0008,0.00533,-0.15,0.88072,1.173
+Model_2B_Fiscal_GPR,public_debt_pct_gdp,-0.00131,0.0007,-1.859,0.06296,1.184
+Model_2B_Fiscal_GPR,log_gpr,1.14003,0.09435,12.083,0.0,2.245
+Model_2B_Fiscal_GPR,political_stability_est,-0.17835,0.03612,-4.938,0.0,1.263

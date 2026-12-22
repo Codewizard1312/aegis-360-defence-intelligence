@@ -1,0 +1,29 @@
+table_name,check_name,metric_value,metric_unit,status,details,checked_at
+dim_company,row_count,7.0,rows,PASS,Loaded 7 rows,2026-12-22T20:38:56Z
+dim_country,row_count,213.0,rows,PASS,Loaded 213 rows,2026-12-22T20:38:56Z
+dim_currency,row_count,10.0,rows,PASS,Loaded 10 rows,2026-12-22T20:38:56Z
+dim_date,row_count,46.0,rows,PASS,Loaded 46 rows,2026-12-22T20:38:56Z
+dim_indicator,row_count,20.0,rows,PASS,Loaded 20 rows,2026-12-22T20:38:56Z
+dim_industry,row_count,7.0,rows,PASS,Loaded 7 rows,2026-12-22T20:38:56Z
+dim_region,row_count,7.0,rows,PASS,Loaded 7 rows,2026-12-22T20:38:56Z
+dim_source,row_count,8.0,rows,PASS,Loaded 8 rows,2026-12-22T20:38:56Z
+fact_defence_expenditure,countries_with_milex_usd,166.0,countries,PASS,Distinct ISO3,2026-12-22T20:38:56Z
+fact_defence_expenditure,duplicate_pk_count,0.0,duplicates,PASS,"PK (country_iso3, year)",2026-12-22T20:38:56Z
+fact_defence_expenditure,latest_observed_year,2025.0,year,PASS,Latest SIPRI milex year,2026-12-22T20:38:56Z
+fact_defence_expenditure,negative_milex_count,0.0,rows,PASS,Non-negative check,2026-12-22T20:38:56Z
+fact_defence_expenditure,orphan_country_fk,0.0,rows,PASS,FK -> dim_country,2026-12-22T20:38:56Z
+fact_defence_expenditure,row_count,5923.0,rows,PASS,"Loaded 5,923 rows",2026-12-22T20:38:56Z
+fact_defence_trade,duplicate_pk_count,0.0,duplicates,PASS,"PK (country_iso3, year, source_system)",2026-12-22T20:38:56Z
+fact_defence_trade,row_count,4121.0,rows,PASS,"Loaded 4,121 rows",2026-12-22T20:38:56Z
+fact_geopolitical_risk,duplicate_pk_count,0.0,duplicates,PASS,"PK (country_iso3, year)",2026-12-22T20:38:56Z
+fact_geopolitical_risk,row_count,1665.0,rows,PASS,"Loaded 1,665 rows",2026-12-22T20:38:56Z
+fact_governance,duplicate_pk_count,0.0,duplicates,PASS,"PK (country_iso3, year)",2026-12-22T20:38:56Z
+fact_governance,row_count,5481.0,rows,PASS,"Loaded 5,481 rows",2026-12-22T20:38:56Z
+fact_india_budget,duplicate_pk_count,0.0,duplicates,PASS,"PK (fiscal_year, budget_stage)",2026-12-22T20:38:56Z
+fact_india_budget,row_count,13.0,rows,PASS,Loaded 13 rows,2026-12-22T20:38:56Z
+fact_india_production,row_count,14.0,rows,PASS,Loaded 14 rows,2026-12-22T20:38:56Z
+fact_industry_revenue,row_count,17.0,rows,PASS,Loaded 17 rows,2026-12-22T20:38:56Z
+fact_macroeconomics,duplicate_pk_count,0.0,duplicates,PASS,"PK (country_iso3, year)",2026-12-22T20:38:56Z
+fact_macroeconomics,public_debt_missing_pct,78.22,pct,INFO,Expected structural missingness disclosed,2026-12-22T20:38:56Z
+fact_macroeconomics,row_count,7632.0,rows,PASS,"Loaded 7,632 rows",2026-12-22T20:38:56Z
+fact_resource_economics,row_count,3399.0,rows,PASS,"Loaded 3,399 rows",2026-12-22T20:38:56Z

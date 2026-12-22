@@ -1,0 +1,11 @@
+{
+  "n_countries_total": 155,
+  "n_countries_scored": 155,
+  "avg_coverage_pct": 78.1,
+  "sensitivity_spearman": {
+    "balanced_vs_equal_weight_spearman": 0.9872,
+    "balanced_vs_macro_fiscal_heavy_spearman": 0.9454,
+    "balanced_vs_geopolitical_heavy_spearman": 0.9296
+  },
+  "generated_at": "2026-12-22T20:39:22Z"
+}

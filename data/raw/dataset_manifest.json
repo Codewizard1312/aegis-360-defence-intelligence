@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-22T20:20:37Z",
+  "datasets": [
+    {
+      "dataset_id": "data_gpr_export",
+      "path": "data/raw/gpr/data_gpr_export.xls",
+      "bytes": 2720256,
+      "sha256": "78b4329f756fc51aed4f06371e78212aa27e05b5ed2ed4751d1a80eed1bf9c7d",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "hs93_arms_trade_preview",
+      "path": "data/raw/un_comtrade/hs93_arms_trade_preview.csv",
+      "bytes": 69571,
+      "sha256": "1f3e0a0b0b8daf8122d38b801b29f717a757fffad0519c9edcb51ad8c1884b1e",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_Commodities_Data",
+      "path": "data/raw/usgs/MCS2026_Commodities_Data.csv",
+      "bytes": 3189010,
+      "sha256": "582a0aa231aea53d8a97dc8d1cd3dfa5f885cf3760353e3d029d7f0ae4fbaaf5",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_Fig2_Net_Import_Reliance",
+      "path": "data/raw/usgs/MCS2026_Fig2_Net_Import_Reliance.csv",
+      "bytes": 7584,
+      "sha256": "b13c361a68c648d54d36ac2fc521fb9b7167c06468e9d2ad301cbd60a99474f7",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_Fig3_Major_Import_Sources",
+      "path": "data/raw/usgs/MCS2026_Fig3_Major_Import_Sources.csv",
+      "bytes": 7095,
+      "sha256": "1b3bb8b7a2b95c087ad6648c62c245a29dfcbb1dc251c293816900be9190fd8d",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_T1_Mineral_Industry_Trends",
+      "path": "data/raw/usgs/MCS2026_T1_Mineral_Industry_Trends.csv",
+      "bytes": 783,
+      "sha256": "4f70807b8a2e98523fff8263f1e6d8e8b55b893c289c0c59caca4c673a4c3e5f",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_T4_Country_Export_Control",
+      "path": "data/raw/usgs/MCS2026_T4_Country_Export_Control.csv",
+      "bytes": 6549,
+      "sha256": "f305cee6ce51d56962ea2d4f893635e4cd62f2c52636dfc2fc72f09eb9c02bec",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_T6_Critical_Minerals_End_Use",
+      "path": "data/raw/usgs/MCS2026_T6_Critical_Minerals_End_Use.csv",
+      "bytes": 5098,
+      "sha256": "2aaa08d2dc73a027cf9ce0a8b23952fb2b256cc83a8b5266f46395ad203ea720",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "MCS2026_T7_Critical_Minerals_Salient",
+      "path": "data/raw/usgs/MCS2026_T7_Critical_Minerals_Salient.csv",
+      "bytes": 4721,
+      "sha256": "126a9800b5c2d07df159936ed1eef6f4026ece1aa48a6d634ea6954bcfd04b94",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "wgi_panel_1996_2025",
+      "path": "data/raw/wgi/wgi_panel_1996_2025.csv",
+      "bytes": 2030950,
+      "sha256": "3b0ae120f6454263f47856737eb5eab6491039ba5e866f8c20c11431788168e4",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "countries",
+      "path": "data/raw/world_bank/countries.json",
+      "bytes": 113954,
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    },
+    {
+      "dataset_id": "wdi_panel_1990_2025",
+      "path": "data/raw/world_bank/wdi_panel_1990_2025.csv",
+      "bytes": 9799629,
+      "sha256": "5fcd08003f8f19d2833e3e5219840b9e831552ce0bf493e047e4ff437f5c9df0",
+      "ingested_at": "2026-12-22T20:20:37Z"
+    }
+  ]
+}

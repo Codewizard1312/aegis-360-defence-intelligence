@@ -1,0 +1,11 @@
+currency_code,currency_name,symbol,is_reserve_anchor
+USD,US Dollar,$,True
+EUR,Euro,€,True
+GBP,British Pound Sterling,£,True
+INR,Indian Rupee,₹,False
+CNY,Chinese Yuan,¥,True
+JPY,Japanese Yen,¥,True
+RUB,Russian Ruble,₽,False
+KRW,South Korean Won,₩,False
+LCU,Local Currency Unit,,False
+TIV,SIPRI Trend-Indicator Value (1990 USD),TIV,False

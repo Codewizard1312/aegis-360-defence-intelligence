@@ -1,0 +1,31 @@
+name: AEGIS 360 CI Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install lightweight dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy scipy duckdb pyarrow pyyaml pytest
+      - name: Syntax check all Python modules
+        run: |
+          python -m compileall src tests
+      - name: Check SQL & JSON specs integrity
+        run: |
+          python -c "import json, pathlib; [json.loads(p.read_text(encoding='utf-8')) for p in pathlib.Path('tableau/specs').glob('*.json')]; print('Tableau JSON specs valid.')"
+          python -c "import pathlib; assert pathlib.Path('sql/ddl/01_schema.sql').exists(); assert pathlib.Path('sql/queries/03_advanced_analytics_65_queries.sql').exists(); print('SQL files present.')"
+      - name: Run full pytest suite when DuckDB warehouse is present
+        run: |
+          if [ -f "data/warehouse/aegis360.duckdb" ]; then pytest -v; else echo "Warehouse gitignored; skipping DB-dependent tests in CI."; fi

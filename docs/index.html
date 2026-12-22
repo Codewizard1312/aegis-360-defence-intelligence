@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEGIS 360 — Global Defence, Geopolitical Risk & Strategic Economic Intelligence</title>
+  <style>
+    :root { --bg: #0b1220; --panel: #162032; --border: #26354d; --text: #f1f5f9; --muted: #94a3b8; --cyan: #22d3ee; --amber: #f59e0b; --emerald: #10b981; --red: #ef4444; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    header { background: linear-gradient(135deg, #0b1220 0%, #10203a 100%); border-bottom: 1px solid var(--border); padding: 3rem 1.5rem 2.5rem; text-align: center; }
+    h1 { margin: 0; font-size: 2.4rem; letter-spacing: 0.04em; color: var(--cyan); }
+    .sub { color: var(--muted); max-width: 820px; margin: 0.75rem auto 1.25rem; font-size: 1.05rem; }
+    .badges span { display: inline-block; background: var(--panel); border: 1px solid var(--border); padding: 0.25rem 0.7rem; border-radius: 999px; font-size: 0.8rem; color: var(--text); margin: 0.2rem; }
+    main { max-width: 1200px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-bottom: 2.25rem; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+    .kpi-val { font-size: 1.7rem; font-weight: 700; color: var(--cyan); }
+    .kpi-lbl { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    h2 { color: var(--cyan); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-top: 2.5rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 1.25rem; }
+    .gallery img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; }
+    .embed-box { border: 1px dashed var(--cyan); background: rgba(34,211,238,0.05); border-radius: 10px; padding: 2rem; text-align: center; color: var(--muted); margin-top: 1rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.9rem; }
+    th, td { border: 1px solid var(--border); padding: 0.6rem 0.75rem; text-align: left; }
+    th { background: #1c2a42; color: var(--cyan); }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--border); padding: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AEGIS 360</h1>
+    <p class="sub">Global Defence, Geopolitical Risk &amp; Strategic Economic Intelligence Platform — Built with Tableau 2026.2, DuckDB, Python &amp; SQL using 100% real, public, non-sensitive data (1990–2025).</p>
+    <div class="badges">
+      <span>213 Economies</span><span>20-Table DuckDB Warehouse</span><span>65 SQL Queries</span><span>5 ML/Stat Models</span><span>19 Native .hyper Extracts</span><span>12 Tableau Dashboards</span><span>14/14 Pytest PASS</span>
+    </div>
+  </header>
+  <main>
+    <div class="kpi-grid">
+      <div class="card"><div class="kpi-lbl">Global Spend (2025)</div><div class="kpi-val">$2,837.6B</div><div>$2,085.6B real (2015 USD) • 2.46% GDP</div></div>
+      <div class="card"><div class="kpi-lbl">India Defence BE (FY26–27)</div><div class="kpi-val">₹7.85 L Cr</div><div>+15.19% YoY • Capital ₹2.19 L Cr</div></div>
+      <div class="card"><div class="kpi-lbl">India Exports (FY25–26)</div><div class="kpi-val">₹38,424 Cr</div><div>&gt;56× growth since FY 2013–14</div></div>
+      <div class="card"><div class="kpi-lbl">SIPRI Top 100 Total (2025)</div><div class="kpi-val">$766B</div><div>+7.7% real YoY across global primes</div></div>
+    </div>
+
+    <h2>Interactive Tableau Public Dashboard</h2>
+    <div class="embed-box">
+      <strong>Tableau Public Embed Placeholder</strong><br />
+      Publish <code>tableau/AEGIS_360.twbx</code> to Tableau Public (see <code>DEPLOYMENT_GUIDE.md</code>) and paste your Tableau Public <code>&lt;div class='tableauPlaceholder'&gt;</code> embed code here to activate the live interactive dashboard.
+    </div>
+
+    <h2>Analytical Preview Gallery (Verified Warehouse Outputs)</h2>
+    <div class="gallery">
+      <img src="screenshots/01_global_strategic_command.png" alt="Global Strategic Command Centre" />
+      <img src="screenshots/02_india_defence_intelligence.png" alt="Indian Defence Intelligence" />
+      <img src="screenshots/03_gpr_industry_trade.png" alt="Geopolitical Risk, Industry & Trade" />
+      <img src="screenshots/04_critical_minerals_usgs2026.png" alt="Critical Minerals USGS MCS 2026" />
+      <img src="screenshots/05_forecasting_and_clustering.png" alt="Forecasting and Clustering" />
+      <img src="screenshots/06_risk_and_stress_testing.png" alt="Risk and Stress Testing" />
+    </div>
+
+    <h2>Model Evaluation &amp; QA Summary</h2>
+    <table>
+      <thead><tr><th>Component</th><th>Key Metric / Verification</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Forecasting (2021–2025 holdout)</td><td>21 entities • ARIMA_Log 9 wins (12.75% MAPE), Holt_Damped 4 (5.41%), Drift 8 (24.46%)</td><td style="color:var(--emerald)">PASS</td></tr>
+        <tr><td>Macro Regression (OLS HC3)</td><td>Broad Macro N=3,556 (R²=0.889) • Fiscal+GPR N=401 (R²=0.919) • Non-causal</td><td style="color:var(--emerald)">PASS</td></tr>
+        <tr><td>Clustering (K-Means)</td><td>K=5 • Silhouette 0.3283 • 5-seed ARI stability 0.8266</td><td style="color:var(--emerald)">PASS</td></tr>
+        <tr><td>Anomaly Detection</td><td>48 consensus anomaly flags / 4,515 country-years (Mod-Z + IsoForest)</td><td style="color:var(--emerald)">PASS</td></tr>
+        <tr><td>Risk Composite (8 Pillars)</td><td>155/155 countries scored • Avg cov 78.1% • Spearman sensitivity 0.930–0.987</td><td style="color:var(--emerald)">PASS</td></tr>
+        <tr><td>SQL &amp; Pytest Verification</td><td>65/65 SQL queries • 14/14 Pytest • 27 PASS / 0 FAIL warehouse checks</td><td style="color:var(--emerald)">PASS</td></tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>
+    AEGIS 360 • Public Non-Sensitive Data Only • Observed vs Derived vs Forecast vs Hypothetical Clearly Disclosed • Zero Paid Infrastructure
+  </footer>
+</body>
+</html>

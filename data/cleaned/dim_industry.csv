@@ -1,0 +1,8 @@
+industry_id,industry_name,domain_group
+IND_01,Aerospace & Aircraft,Defence Prime / Systems
+IND_02,Aerospace & Strategic Systems,Defence Prime / Systems
+IND_03,Aerospace & Systems,Defence Prime / Systems
+IND_04,Defence Electronics,Defence Prime / Systems
+IND_05,Global Aggregate,Aggregate
+IND_06,"Missiles, Propulsion & Avionics",Defence Prime / Systems
+IND_07,Multi-Domain Systems,Defence Prime / Systems

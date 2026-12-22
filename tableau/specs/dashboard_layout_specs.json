@@ -1,0 +1,189 @@
+{
+  "theme": {
+    "canvas": "#0b1220",
+    "panel": "#162032",
+    "cyan": "#22d3ee",
+    "amber": "#f59e0b",
+    "red": "#ef4444",
+    "emerald": "#10b981"
+  },
+  "size": {
+    "width": 1600,
+    "height": 900
+  },
+  "parameters": [
+    {
+      "name": "[Param_Year]",
+      "caption": "Focus Year",
+      "datatype": "integer",
+      "default": "2025",
+      "domain": "range"
+    },
+    {
+      "name": "[Param_Metric]",
+      "caption": "Primary Metric",
+      "datatype": "string",
+      "default": "\"Spend (USD Bn)\"",
+      "domain": "list"
+    },
+    {
+      "name": "[Param_TopN]",
+      "caption": "Top-N Countries",
+      "datatype": "integer",
+      "default": "15",
+      "domain": "range"
+    },
+    {
+      "name": "[Param_Country_A]",
+      "caption": "Primary Country",
+      "datatype": "string",
+      "default": "\"India\"",
+      "domain": "any"
+    },
+    {
+      "name": "[Param_Country_B]",
+      "caption": "Benchmark Country",
+      "datatype": "string",
+      "default": "\"China\"",
+      "domain": "any"
+    },
+    {
+      "name": "[Param_Scenario]",
+      "caption": "Stress Scenario",
+      "datatype": "string",
+      "default": "\"Baseline Trajectory\"",
+      "domain": "list"
+    },
+    {
+      "name": "[Param_Sim_GDP_Growth]",
+      "caption": "Sim Nominal GDP Growth %",
+      "datatype": "real",
+      "default": "6.0",
+      "domain": "range"
+    },
+    {
+      "name": "[Param_Sim_Inflation]",
+      "caption": "Sim Inflation %",
+      "datatype": "real",
+      "default": "3.5",
+      "domain": "range"
+    },
+    {
+      "name": "[Param_Sim_Def_Growth]",
+      "caption": "Sim Defence Budget Growth %",
+      "datatype": "real",
+      "default": "5.5",
+      "domain": "range"
+    }
+  ],
+  "worksheets_count": 28,
+  "dashboards": [
+    {
+      "title": "01 Global Strategic Command Centre",
+      "purpose": "149 reporting economies in 2025 ($2,837.6B; WB/SIPRI WLD $2,856.0B incl. non-WB entities)",
+      "worksheets": [
+        "WS_01_Global_Map",
+        "WS_02_Global_Trend",
+        "WS_03_Top_Spenders",
+        "WS_04_Regional_Share"
+      ]
+    },
+    {
+      "title": "02 Defence Budget Intelligence",
+      "purpose": "Fiscal burden, % of GDP rankings, debt pressure & budget shares",
+      "worksheets": [
+        "WS_05_Pct_GDP_Rank",
+        "WS_06_Budget_Fiscal_Scatter",
+        "WS_03_Top_Spenders"
+      ]
+    },
+    {
+      "title": "03 Indian Defence Intelligence",
+      "purpose": "FY14-27 BE (note FY20-21 unified 4-demand basis break), production & exports",
+      "worksheets": [
+        "WS_07_India_Budget_Stack",
+        "WS_08_India_Prod_Exports",
+        "WS_09_India_Vs_Peers",
+        "WS_27_India_Cap_Vs_Exports"
+      ]
+    },
+    {
+      "title": "04 Global Defence Economics",
+      "purpose": "Nominal vs real purchasing power, inflation gap & non-causal OLS HC3 drivers",
+      "worksheets": [
+        "WS_02_Global_Trend",
+        "WS_10_Inflation_Gap",
+        "WS_06_Budget_Fiscal_Scatter",
+        "WS_28_Macro_Regression_Coefs"
+      ]
+    },
+    {
+      "title": "05 Geopolitical Risk Intelligence",
+      "purpose": "GPR index, threats/acts, research risk tiers & consensus anomaly flags",
+      "worksheets": [
+        "WS_11_GPR_Timeline",
+        "WS_12_Risk_Ranking",
+        "WS_01_Global_Map",
+        "WS_25_Anomaly_Flags"
+      ]
+    },
+    {
+      "title": "06 Defence Industrial Intelligence",
+      "purpose": "SIPRI Top 100 aggregate totals (2019-2025) & cited company subset",
+      "worksheets": [
+        "WS_13_Industry_Total",
+        "WS_14_Industry_Subset"
+      ]
+    },
+    {
+      "title": "07 Global Arms Trade Economics",
+      "purpose": "SIPRI TIV volume index (1990 USD) strictly separated from UN Comtrade HS-93",
+      "worksheets": [
+        "WS_15_Arms_Imports_TIV",
+        "WS_16_Arms_Exports_TIV"
+      ]
+    },
+    {
+      "title": "08 Strategic Resource Intelligence",
+      "purpose": "USGS MCS 2026 critical minerals import reliance & supplier concentration",
+      "worksheets": [
+        "WS_17_Critical_Minerals_NIR",
+        "WS_18_Mineral_Suppliers"
+      ]
+    },
+    {
+      "title": "09 Defence Expenditure Forecasting",
+      "purpose": "Rolling-origin CV (<=2021) + untouched 2022-2025 final test + India small-N scenarios",
+      "worksheets": [
+        "WS_19_Forecast_Bands",
+        "WS_20_Forecast_MAPE",
+        "WS_26_India_Industrial_FC"
+      ]
+    },
+    {
+      "title": "10 Economic Stress Testing",
+      "purpose": "HYPOTHETICAL scenarios using exact Fisher real-growth equation (no double-counting)",
+      "worksheets": [
+        "WS_21_Stress_Affordability",
+        "WS_22_Stress_Import_Shock"
+      ]
+    },
+    {
+      "title": "11 International Benchmarking",
+      "purpose": "K-Means economic clusters (K=5, ARI=0.83), peer comparison & GDP share",
+      "worksheets": [
+        "WS_23_Country_Clusters",
+        "WS_05_Pct_GDP_Rank",
+        "WS_09_India_Vs_Peers"
+      ]
+    },
+    {
+      "title": "12 Data Intelligence and Governance",
+      "purpose": "Automated integrity checks, coverage warnings & source provenance",
+      "worksheets": [
+        "WS_24_DQ_Matrix",
+        "WS_12_Risk_Ranking"
+      ]
+    }
+  ]
+}

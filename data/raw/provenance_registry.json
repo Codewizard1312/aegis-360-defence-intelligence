@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-22T20:20:37Z",
+  "sources": [
+    {
+      "dataset_id": "wb_countries",
+      "source_name": "World Bank Country API v2",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "license": "CC BY 4.0",
+      "method_notes": "Official country/ISO3/region/income metadata."
+    },
+    {
+      "dataset_id": "wb_wdi_panel",
+      "source_name": "World Bank WDI API v2 (incl. SIPRI milex & TIV)",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/",
+      "license": "CC BY 4.0 (SIPRI underlying series attribution)",
+      "method_notes": "26 macro, fiscal, energy, military expenditure & SIPRI TIV indicators 1990-2025."
+    },
+    {
+      "dataset_id": "wb_wgi_panel",
+      "source_name": "Worldwide Governance Indicators (World Bank Source 3)",
+      "url": "https://api.worldbank.org/v2/source/3/indicator?format=json",
+      "license": "CC BY 4.0",
+      "method_notes": "7 governance series (GOV_WGI_*.EST & PV.SC) 1996-2025."
+    },
+    {
+      "dataset_id": "gpr_index",
+      "source_name": "Caldara & Iacoviello GPR Index",
+      "url": "https://www.matteoiacoviello.com/gpr.htm",
+      "license": "Open academic/public use with citation (AER 2022)",
+      "method_notes": "Monthly global GPR/GPRT/GPRA & 44 country indices."
+    },
+    {
+      "dataset_id": "usgs_mcs2026",
+      "source_name": "USGS Mineral Commodity Summaries 2026 Data Release",
+      "url": "https://doi.org/10.5066/P1WKQ63T",
+      "license": "CC0 1.0 Public Domain",
+      "method_notes": "7 CSV tables covering world production, reserves, US NIR & critical minerals."
+    },
+    {
+      "dataset_id": "un_comtrade_hs93",
+      "source_name": "UN Comtrade Public Preview API (HS Chapter 93)",
+      "url": "https://comtradeplus.un.org/",
+      "license": "UN Comtrade Terms of Use",
+      "method_notes": "Customs merchandise value USD for HS-93 (Arms & ammunition); incompatible with SIPRI TIV."
+    },
+    {
+      "dataset_id": "india_mod_pib",
+      "source_name": "India Union Budget, MoD/DDP & PIB Official Releases",
+      "url": "https://pib.gov.in/",
+      "license": "Public Official Government Releases",
+      "method_notes": "BE allocations FY14-15 to FY26-27; prod/exports FY13-14 to FY25-26 + FY29 target."
+    },
+    {
+      "dataset_id": "sipri_arms_industry",
+      "source_name": "SIPRI Arms Industry Database (Public Press Releases)",
+      "url": "https://www.sipri.org/databases/arms-industry",
+      "license": "SIPRI Terms & Conditions (non-commercial attribution)",
+      "method_notes": "Top 100 aggregate totals 2019-2025 & cited company highlights."
+    }
+  ]
+}

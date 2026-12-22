@@ -1,0 +1,9 @@
+source_id,source_name,organization,url,license_summary,update_frequency,publication_date,coverage_notes
+SIPRI_WB_WDI,SIPRI Military Expenditure & Arms Transfers via WB WDI,SIPRI / World Bank,https://api.worldbank.org/v2/country/all/indicator/MS.MIL.XPND.CD,CC BY 4.0 (WB); SIPRI attribution,Annual,,"1990-2025; milex USD, % GDP, % govt exp, LCU, TIV imports/exports."
+WB_WDI,World Bank World Development Indicators,World Bank / IMF / IEA,https://data.worldbank.org/indicator,CC BY 4.0,Annual,,"1990-2025; GDP, CPI, debt, fiscal, FX, reserves, energy imports."
+WB_WGI,Worldwide Governance Indicators (Source 3),World Bank,https://www.govindicators.org,CC BY 4.0,Annual,,1996-2025; GOV_WGI_*.EST (-2.5 to +2.5) and PV.SC (0-100).
+GPR_CI,Caldara & Iacoviello Geopolitical Risk Index,Caldara & Iacoviello,https://www.matteoiacoviello.com/gpr.htm,Open academic/public with citation,Monthly,,"Global GPR, GPRT, GPRA & 44 countries."
+USGS_MCS2026,USGS Mineral Commodity Summaries 2026,USGS (NMIC),https://doi.org/10.5066/P1WKQ63T,CC0 1.0 Public Domain,Annual,2026,"World mine production, reserves, US NIR & critical minerals."
+UN_COMTRADE,UN Comtrade Public Preview (HS-93),UN Statistics Division,https://comtradeplus.un.org/,UN Comtrade Terms of Use,Annual,2024,HS-93 customs value USD; incompatible with SIPRI TIV.
+INDIA_MOD_PIB,"India Union Budget, MoD, DDP & PIB Releases",Government of India,https://pib.gov.in/,Public Official Releases,Annual,2026,BE FY14-15 to FY26-27; prod/exports FY13-14 to FY25-26 + FY29 target.
+SIPRI_ARMS_IND,SIPRI Arms Industry Top 100 Releases,SIPRI,https://www.sipri.org/databases/arms-industry,SIPRI Terms (attribution),Annual,2026,Aggregate 2019-2025 totals & cited company highlights.

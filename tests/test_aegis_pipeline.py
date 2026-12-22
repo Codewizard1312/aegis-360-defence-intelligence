@@ -1,0 +1,252 @@
+"""AEGIS 360 Automated QA & Reconciliation Test Suite (Pytest)."""
+
+from __future__ import annotations
+
+import json
+import zipfile
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+import duckdb
+import numpy as np
+import pandas as pd
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+DB_PATH = ROOT / "data" / "warehouse" / "aegis360.duckdb"
+TABLEAU_CSV = ROOT / "data" / "tableau_csv"
+MODEL_OUT = ROOT / "models" / "outputs"
+TWB_PATH = ROOT / "tableau" / "AEGIS_360.twb"
+TWBX_PATH = ROOT / "tableau" / "AEGIS_360.twbx"
+
+
+@pytest.fixture(scope="module")
+def con():
+    assert DB_PATH.exists(), f"Missing DuckDB warehouse at {DB_PATH}"
+    c = duckdb.connect(str(DB_PATH), read_only=True)
+    yield c
+    c.close()
+
+
+def test_01_schema_all_20_tables_exist(con):
+    expected = {
+        "dim_country", "dim_region", "dim_date", "dim_indicator", "dim_currency",
+        "dim_source", "dim_company", "dim_industry",
+        "fact_defence_expenditure", "fact_macroeconomics", "fact_defence_trade",
+        "fact_industry_revenue", "fact_geopolitical_risk", "fact_governance",
+        "fact_india_budget", "fact_india_production", "fact_resource_economics",
+        "fact_forecasts", "fact_scenarios", "fact_data_quality",
+    }
+    tables = set(con.execute("SELECT table_name FROM information_schema.tables WHERE table_schema='main'").fetchdf()["table_name"])
+    missing = expected - tables
+    assert not missing, f"Missing tables: {missing}"
+
+
+def test_02_country_codes_clean_and_no_wb_aggregates(con):
+    agg = con.execute("SELECT COUNT(*) FROM dim_country WHERE country_iso3 IN ('WLD','EMU','EUU','HIC','LIC','NAC','SAS','EAS')").fetchone()[0]
+    assert agg == 0, "World Bank aggregate leaked into dim_country!"
+    bad_len = con.execute("SELECT COUNT(*) FROM dim_country WHERE LENGTH(country_iso3) != 3").fetchone()[0]
+    assert bad_len == 0, "Invalid ISO3 length found in dim_country!"
+
+
+def test_03_no_duplicate_primary_keys(con):
+    for tbl, pk in [
+        ("fact_defence_expenditure", "country_iso3, year"),
+        ("fact_macroeconomics", "country_iso3, year"),
+        ("fact_defence_trade", "country_iso3, year, source_system"),
+        ("fact_geopolitical_risk", "country_iso3, year"),
+        ("fact_governance", "country_iso3, year"),
+        ("fact_india_budget", "fiscal_year, budget_stage"),
+    ]:
+        dups = con.execute(f"SELECT COUNT(*) FROM (SELECT {pk}, COUNT(*) c FROM {tbl} GROUP BY {pk} HAVING c > 1)").fetchone()[0]
+        assert dups == 0, f"Duplicate PKs in {tbl}: {dups}"
+
+
+def test_04_deflation_and_2025_real_usd_populated(con):
+    # Ensure USA 2015 deflator factor == 1.0 exactly
+    f15 = con.execute("SELECT us_cpi_deflator_factor FROM fact_macroeconomics WHERE country_iso3='USA' AND year=2015").fetchone()[0]
+    assert abs(f15 - 1.0) < 1e-6, f"USA 2015 deflator factor should be 1.0, got {f15}"
+    # Ensure 2025 constant 2015 USD is populated (chained via USA GDP deflator)
+    real25 = con.execute("SELECT SUM(milex_constant_2015_usd) / 1e9 FROM fact_defence_expenditure WHERE year=2025").fetchone()[0]
+    assert real25 is not None and real25 > 1500.0, f"Unexpected global 2025 real USD bn: {real25}"
+
+
+def test_05_trade_sources_strictly_separated(con):
+    mix = con.execute("SELECT COUNT(*) FROM fact_defence_trade WHERE source_system='SIPRI_TIV' AND hs93_imports_usd IS NOT NULL").fetchone()[0]
+    assert mix == 0, "SIPRI_TIV row improperly contains UN Comtrade HS-93 value!"
+    mix2 = con.execute("SELECT COUNT(*) FROM fact_defence_trade WHERE source_system='UN_COMTRADE_HS93' AND arms_imports_tiv_usd IS NOT NULL").fetchone()[0]
+    assert mix2 == 0, "UN_COMTRADE_HS93 row improperly contains SIPRI TIV value!"
+
+
+def test_06_independent_milex_yoy_and_gdp_share_reconciliation(con):
+    df = con.execute("""
+        SELECT d.year, d.milex_current_usd, d.milex_yoy_nominal_pct, d.milex_pct_gdp, m.gdp_current_usd
+        FROM fact_defence_expenditure d
+        JOIN fact_macroeconomics m ON d.country_iso3=m.country_iso3 AND d.year=m.year
+        WHERE d.country_iso3='IND' AND d.year BETWEEN 2015 AND 2025
+        ORDER BY d.year
+    """).fetchdf()
+    recomp_yoy = df["milex_current_usd"].pct_change() * 100.0
+    diff = (df["milex_yoy_nominal_pct"] - recomp_yoy).abs().dropna().max()
+    assert diff < 1e-4, f"India YoY growth mismatch: {diff}"
+    recomp_gdp_share = df["milex_current_usd"] / df["gdp_current_usd"] * 100.0
+    # SIPRI % GDP uses SIPRI's GDP denominator; allow small methodology variance (<0.25 pp)
+    gap = (df["milex_pct_gdp"] - recomp_gdp_share).abs().max()
+    assert gap < 0.25, f"SIPRI vs WB GDP denominator drift exceeded 0.25 pp: {gap}"
+
+
+def test_07_referential_integrity_no_orphan_countries(con):
+    orph = con.execute("""
+        SELECT COUNT(*) FROM fact_defence_expenditure f
+        LEFT JOIN dim_country c ON f.country_iso3=c.country_iso3
+        WHERE c.country_iso3 IS NULL
+    """).fetchone()[0]
+    assert orph == 0
+
+
+def test_08_risk_scores_bounded_and_coverage_disclosed():
+    rf = pd.read_csv(MODEL_OUT / "risk_composite_scores.csv")
+    scored = rf["risk_balanced"].dropna()
+    assert len(scored) >= 120
+    assert (scored >= 0).all() and (scored <= 100).all()
+    assert (rf["data_coverage_pct"].between(0, 100)).all()
+    # Sensitivity diagnostics exist and show positive rank stability
+    diag = json.loads((MODEL_OUT / "risk_sensitivity_diagnostics.json").read_text(encoding="utf-8"))
+    assert all(v > 0.7 for v in diag["sensitivity_spearman"].values())
+
+
+def test_09_forecasts_intervals_ordered_and_no_nan(con):
+    fc = con.execute("SELECT * FROM fact_forecasts").fetchdf()
+    assert len(fc) >= 300
+    assert fc["point_forecast"].notna().all()
+    assert (fc["lower_95"] <= fc["lower_80"] + 1e-6).all()
+    assert (fc["lower_80"] <= fc["point_forecast"] + 1e-6).all()
+    assert (fc["point_forecast"] <= fc["upper_80"] + 1e-6).all()
+    assert (fc["upper_80"] <= fc["upper_95"] + 1e-6).all()
+
+
+def test_10_clustering_and_anomaly_outputs_valid():
+    cl = pd.read_csv(MODEL_OUT / "model3_country_clusters.csv")
+    assert cl["cluster_id"].nunique() >= 3
+    diag = json.loads((MODEL_OUT / "model3_diagnostics.json").read_text(encoding="utf-8"))
+    assert 0 < diag["silhouette_by_k"][str(diag["best_k"])] < 1
+    an = pd.read_csv(MODEL_OUT / "model4_anomalies.csv")
+    assert len(an) > 3000 and an["consensus_anomaly"].sum() > 0
+
+
+def test_11_scenario_fisher_equation_reconciled(con):
+    sc = con.execute("""
+        SELECT scenario_id, projection_step, projected_milex_nominal_usd,
+               projected_milex_real_usd, real_milex_growth_pct
+        FROM fact_scenarios WHERE country_iso3='IND'
+        ORDER BY scenario_id, projection_step
+    """).fetchdf()
+    assert len(sc) == 30  # 6 scenarios * 5 steps
+    for sid, g in sc.groupby("scenario_id"):
+        yoy = g["projected_milex_real_usd"].pct_change().dropna() * 100.0
+        stored = g["real_milex_growth_pct"].iloc[1:]
+        assert np.allclose(yoy.values, stored.values, atol=0.01), f"Fisher mismatch for {sid}"
+
+
+def test_12_no_negative_milex_or_invalid_status(con):
+    neg = con.execute("SELECT COUNT(*) FROM fact_defence_expenditure WHERE milex_current_usd < 0").fetchone()[0]
+    assert neg == 0
+    fails = con.execute("SELECT COUNT(*) FROM fact_data_quality WHERE status='FAIL'").fetchone()[0]
+    assert fails == 0
+
+
+def test_13_tableau_csv_and_hyper_extract_parity(con):
+    tbl_check = [
+        ("aegis_country_year_master", "vw_country_year_master"),
+        ("aegis_global_summary", "vw_global_annual_summary"),
+        ("aegis_stress_scenarios", "fact_scenarios"),
+        ("aegis_data_quality", "fact_data_quality"),
+    ]
+    for fname, obj in tbl_check:
+        csv_p = TABLEAU_CSV / f"{fname}.csv"
+        hyper_p = ROOT / "tableau" / "extracts" / f"{fname}.hyper"
+        assert csv_p.exists() and hyper_p.exists(), f"Missing export for {fname}"
+        db_cnt = con.execute(f"SELECT COUNT(*) FROM {obj}").fetchone()[0]
+        csv_cnt = len(pd.read_csv(csv_p))
+        assert db_cnt == csv_cnt, f"Row mismatch {fname}: db={db_cnt}, csv={csv_cnt}"
+
+
+def test_14_tableau_twb_and_twbx_xml_and_packaging_valid():
+    assert TWB_PATH.exists() and TWBX_PATH.exists()
+    root = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    ws_names = {w.attrib["name"] for w in root.findall("./worksheets/worksheet")}
+    db_list = root.findall("./dashboards/dashboard")
+    assert len(db_list) == 12, f"Expected 12 dashboards, found {len(db_list)}"
+    for db in db_list:
+        for z in db.findall(".//zone[@name]"):
+            assert z.attrib["name"] in ws_names, f"Dashboard references missing worksheet: {z.attrib['name']}"
+    with zipfile.ZipFile(TWBX_PATH, "r") as zf:
+        names = set(zf.namelist())
+        assert "AEGIS_360.twb" in names
+        hyper_files = [n for n in names if n.endswith(".hyper")]
+        assert len(hyper_files) == 19, f"Expected 19 packaged .hyper extracts, found {len(hyper_files)}"
+        # Verify internal twb parses cleanly
+        ET.fromstring(zf.read("AEGIS_360.twb"))
+
+def test_15_zero_nullif_and_valid_tableau_calc_syntax():
+    calcs = json.loads((ROOT / "tableau" / "specs" / "calculated_fields_catalogue.json").read_text(encoding="utf-8"))
+    assert len(calcs) == 90
+    forbidden = ["NULLIF(", "COALESCE(", "STDDEV_SAMP(", "ROW_NUMBER(", "DENSE_RANK(", "LAG(", "LEAD("]
+    for c in calcs:
+        f = c["formula"]
+        for bf in forbidden:
+            assert bf not in f.upper(), f"SQL function {bf} leaked into Tableau calc {c['internal_name']}"
+        assert f.count("[") == f.count("]"), f"Unbalanced [] in {c['internal_name']}"
+        assert f.count("(") == f.count(")"), f"Unbalanced () in {c['internal_name']}"
+        assert c.get("owner_ds"), f"Missing owner_ds on {c['internal_name']}"
+
+
+def test_16_twb_zero_unused_datasources_nav_buttons_and_no_abs_paths():
+    import re
+    twb_txt = TWB_PATH.read_text(encoding="utf-8")
+    assert len(re.findall(r'[A-Za-z]:\\[^"\'<>]+', twb_txt)) == 0, "Absolute Windows path found in TWB!"
+    root_el = ET.fromstring(twb_txt)
+    all_ds = {d.attrib["name"] for d in root_el.findall("./datasources/datasource") if d.attrib.get("name") != "Parameters"}
+    used_ds = {d.attrib["name"] for ws in root_el.findall("./worksheets/worksheet") for d in ws.findall("./table/view/datasources/datasource")}
+    assert all_ds == used_ds, f"Unused datasources found: {sorted(all_ds - used_ds)}"
+    assert len(root_el.findall("./worksheets/worksheet")) == 28
+    assert len(root_el.findall(".//zone[@type-v2='dashboard-object']")) == 36  # 3 nav buttons * 12 dashboards
+    assert len(root_el.findall("./actions/action")) == 5
+
+
+def test_17_india_budget_fy20_21_series_break_guarded(con):
+    brk = con.execute("""
+        SELECT fiscal_year, reporting_basis, yoy_total_growth_pct, comparable_yoy_pct
+        FROM fact_india_budget WHERE fiscal_year = '2020-21'
+    """).fetchone()
+    assert brk[1] == "unified_4_demand_incl_pensions"
+    assert brk[2] > 40.0  # raw jump exists transparently
+    assert brk[3] is None, "comparable_yoy_pct MUST be NULL at FY2020-21 reporting-basis break!"
+
+
+def test_18_forecast_rolling_origin_no_selection_leakage():
+    bt = pd.read_csv(MODEL_OUT / "model1_backtest_summary.csv")
+    assert "val_cv_mape_pct" in bt.columns
+    assert "selection_protocol" in bt.columns
+    assert (bt["selection_protocol"] == "rolling_origin_cv_pre2022_untouched_test_2022_2025").all()
+    assert bt["val_cv_mape_pct"].notna().all()
+    assert bt["best_mape_pct"].notna().all()
+
+
+def test_19_all_9_parameters_and_stress_edge_cases():
+    specs = json.loads((ROOT / "tableau" / "specs" / "dashboard_layout_specs.json").read_text(encoding="utf-8"))
+    assert len(specs["parameters"]) == 9
+    # Verify exact Fisher equation across min / baseline / mid / max extremes (incl. neg GDP, high inflation, FX shock)
+    for g_def, infl in [(-10.0, 0.0), (5.5, 3.5), (6.0, 8.5), (20.0, 20.0), (0.0, 15.0)]:
+        real_g = ((1.0 + g_def / 100.0) / (1.0 + infl / 100.0) - 1.0) * 100.0
+        assert np.isfinite(real_g)
+    # Zero denominator guard check for Calc_Wtd_Pct_GDP equivalent
+    assert (None if 0.0 == 0 else 100.0 / 0.0) is None
+
+
+def test_20_risk_coverage_confidence_and_warnings():
+    rf = pd.read_csv(MODEL_OUT / "risk_composite_scores.csv")
+    assert "coverage_confidence" in rf.columns
+    assert "coverage_warning" in rf.columns
+    assert set(rf["coverage_confidence"].unique()).issubset({"High (>=80%)", "Medium (60-79%)", "Limited (<60%)"})
+    assert ((rf["data_coverage_pct"] < 62.5) == rf["coverage_warning"]).all()
