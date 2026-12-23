@@ -370,3 +370,102 @@ def test_28_v5_no_simple_id_and_hyper_checksums_unchanged():
             h4 = {n: hashlib.sha256(z4.read(n)).hexdigest() for n in z4.namelist() if n.endswith(".hyper")}
             h5 = {n: hashlib.sha256(z5.read(n)).hexdigest() for n in z5.namelist() if n.endswith(".hyper")}
         assert h4 == h5 and len(h5) == 19, "Hyper extracts changed during V5 hotfix!"
+
+# ---------------- V6 HOTFIX STRUCTURAL REGRESSION TESTS ----------------
+
+V6H_TWB = ROOT / "tableau" / "AEGIS_360_V6_HOTFIX.twb"
+V6H_TWBX = ROOT / "tableau" / "AEGIS_360_V6_HOTFIX.twbx"
+V6E_BAK_TWB = ROOT / "backups" / "v6_pre_hotfix" / "AEGIS_360_V6_ENTERPRISE.twb"
+
+_DS_CONTENT_ORDER = [
+    "repository-location", "connection", "utility-dimensions", "dimension", "overridable-settings",
+    "aliases", "column", "column-instance", "group", "mapped-images", "drill-paths",
+    "unlinked-server-hierarchies", "folders-common", "folders-parameters", "actions",
+    "calculated-members", "extract", "layout", "style", "semantic-values", "date-options",
+    "default-date-format", "default-sorts", "field-sort-info", "datasource-dependencies",
+    "explainability", "filter", "object-graph",
+]
+_VIEW_CONTENT_ORDER = [
+    "datasources", "mapsources", "datasource-dependencies", "filter",
+    "sort", "perspectives", "slices", "aggregation",
+]
+
+
+def _check_ordered_model(el: ET.Element, allowed_order: list[str]) -> list[str]:
+    rank = {t: i for i, t in enumerate(allowed_order)}
+    errs = []
+    last_r, last_t = -1, None
+    for ch in el:
+        rk = rank.get(ch.tag, -999)
+        if rk == -999:
+            errs.append(f"disallowed <{ch.tag}>")
+        elif rk < last_r:
+            errs.append(f"<{ch.tag}> after <{last_t}>")
+        else:
+            last_r, last_t = rk, ch.tag
+    return errs
+
+
+def test_29_v6_hotfix_zero_computed_sort_and_valid_view_order():
+    v6h = ET.fromstring(V6H_TWB.read_bytes())
+    assert len(list(v6h.iter("computed-sort"))) == 0, "Unsupported <computed-sort> present in V6 HOTFIX!"
+    for ws in v6h.findall("./worksheets/worksheet"):
+        errs = _check_ordered_model(ws.find("./table/view"), _VIEW_CONTENT_ORDER)
+        assert not errs, f"{ws.attrib['name']} <view> content-model violation: {errs}"
+
+
+def test_30_v6_hotfix_datasource_content_model_and_ws03_pane():
+    raw = V6H_TWB.read_text(encoding="utf-8")
+    assert "Calc_India_Highlight" not in raw, "Removed [Calc_India_Highlight] still referenced!"
+    assert "ns0:" not in raw, "Mangled ns0: namespace prefix detected!"
+    v6h = ET.fromstring(raw.encode("utf-8"))
+    for ds in v6h.findall("./datasources/datasource"):
+        errs = _check_ordered_model(ds, _DS_CONTENT_ORDER)
+        assert not errs, f"Datasource {ds.attrib.get('name')} content-model violation: {errs}"
+    ws3_pane = v6h.find("./worksheets/worksheet[@name='WS_03_Top_Spenders']/table/panes/pane")
+    assert [c.tag for c in ws3_pane] == ["view", "mark", "encodings", "style"]
+    color_el = ws3_pane.find("./encodings/color")
+    assert color_el is not None and "avg:milex_pct_gdp:qk" in color_el.attrib.get("column", "")
+
+
+def test_31_v6_hotfix_packaging_manifest_and_hyper_parity():
+    import hashlib
+    with zipfile.ZipFile(TWBX_PATH) as z5, zipfile.ZipFile(V6H_TWBX) as z6:
+        v5_twb = ET.fromstring(z5.read([n for n in z5.namelist() if n.endswith(".twb")][0]))
+        v6_names = z6.namelist()
+        assert len(v6_names) == 20 and "AEGIS_360_V6_HOTFIX.twb" in v6_names
+        v6_twb = ET.fromstring(z6.read("AEGIS_360_V6_HOTFIX.twb"))
+        h5 = {n: hashlib.sha256(z5.read(n)).hexdigest() for n in z5.namelist() if n.endswith(".hyper")}
+        h6 = {n: hashlib.sha256(z6.read(n)).hexdigest() for n in v6_names if n.endswith(".hyper")}
+        assert len(h6) == 19 and h5 == h6, "Hyper extracts changed in V6 HOTFIX!"
+    m5 = ET.tostring(v5_twb.find("./document-format-change-manifest"), encoding="unicode").strip()
+    m6 = ET.tostring(v6_twb.find("./document-format-change-manifest"), encoding="unicode").strip()
+    assert m5 == m6, "<document-format-change-manifest> altered!"
+    assert len(v6_twb.findall("./worksheets/worksheet")) == 28
+    assert len(v6_twb.findall("./dashboards/dashboard")) == 12
+    assert len(v6_twb.findall("./windows/window")) == 40
+    for db in v6_twb.findall("./dashboards/dashboard"):
+        zids = [z.attrib["id"] for z in db.findall(".//zone[@id]")]
+        assert len(zids) == len(set(zids))
+    for ws in v6_twb.findall("./worksheets/worksheet"):
+        view = ws.find("./table/view")
+        defined = set()
+        for dep in view.findall("./datasource-dependencies"):
+            ds = dep.attrib["datasource"]
+            for ci in dep.findall("./column-instance"):
+                defined.add(f"[{ds}].{ci.attrib['name']}")
+            for c in dep.findall("./column"):
+                defined.add(f"[{ds}].{c.attrib['name']}")
+        for flt in view.findall("./filter"):
+            assert flt.attrib.get("column") in defined, f"{ws.attrib['name']} missing filter dep {flt.attrib.get('column')}"
+
+
+def test_32_v6_hotfix_validator_detects_v6_enterprise_defects():
+    if not V6E_BAK_TWB.exists():
+        pytest.skip("V6 ENTERPRISE backup missing")
+    v6e = ET.fromstring(V6E_BAK_TWB.read_bytes())
+    ds_errs = []
+    for ds in v6e.findall("./datasources/datasource"):
+        ds_errs.extend(_check_ordered_model(ds, _DS_CONTENT_ORDER))
+    assert len(ds_errs) == 1 and "column" in ds_errs[0]
+    assert len(list(v6e.iter("computed-sort"))) == 13
