@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = ROOT / "data" / "warehouse" / "aegis360.duckdb"
 TABLEAU_CSV = ROOT / "data" / "tableau_csv"
 MODEL_OUT = ROOT / "models" / "outputs"
-TWB_PATH = ROOT / "tableau" / "AEGIS_360_V3_SAFE.twb"
-TWBX_PATH = ROOT / "tableau" / "AEGIS_360_V3_SAFE.twbx"
+TWB_PATH = ROOT / "tableau" / "AEGIS_360_V4_RECOVERY.twb"
+TWBX_PATH = ROOT / "tableau" / "AEGIS_360_V4_RECOVERY.twbx"
 
 
 @pytest.fixture(scope="module")
@@ -182,11 +182,11 @@ def test_14_tableau_twb_and_twbx_xml_and_packaging_valid():
             assert z.attrib["name"] in ws_names, f"Dashboard references missing worksheet: {z.attrib['name']}"
     with zipfile.ZipFile(TWBX_PATH, "r") as zf:
         names = set(zf.namelist())
-        assert "AEGIS_360_V3_SAFE.twb" in names
+        assert "AEGIS_360_V4_RECOVERY.twb" in names
         hyper_files = [n for n in names if n.endswith(".hyper")]
         assert len(hyper_files) == 19, f"Expected 19 packaged .hyper extracts, found {len(hyper_files)}"
         # Verify internal twb parses cleanly
-        ET.fromstring(zf.read("AEGIS_360_V3_SAFE.twb"))
+        ET.fromstring(zf.read("AEGIS_360_V4_RECOVERY.twb"))
 
 def test_15_zero_nullif_and_valid_tableau_calc_syntax():
     calcs = json.loads((ROOT / "tableau" / "specs" / "calculated_fields_catalogue.json").read_text(encoding="utf-8"))
@@ -210,7 +210,7 @@ def test_16_twb_zero_unused_datasources_nav_buttons_and_no_abs_paths():
     used_ds = {d.attrib["name"] for ws in root_el.findall("./worksheets/worksheet") for d in ws.findall("./table/view/datasources/datasource")}
     assert all_ds == used_ds, f"Unused datasources found: {sorted(all_ds - used_ds)}"
     assert len(root_el.findall("./worksheets/worksheet")) == 28
-    assert len(root_el.findall(".//zone[@type-v2='dashboard-object']")) == 0 and len(root_el.findall('./windows/window')) == 12
+    assert len(root_el.findall(".//zone[@type-v2='dashboard-object']")) == 0 and len(root_el.findall("./windows/window[@class='dashboard']")) == 12
     assert len(root_el.findall("./actions/action")) == 5
 
 
@@ -329,7 +329,7 @@ def test_25_v3_schema_vocabulary_matches_authentic_tableau_2026_2():
 def test_26_v3_twbx_unique_ids_and_target_integrity():
     with zipfile.ZipFile(TWBX_PATH) as zf:
         znames = set(zf.namelist())
-        v3 = ET.fromstring(zf.read("AEGIS_360_V3_SAFE.twb"))
+        v3 = ET.fromstring(zf.read("AEGIS_360_V4_RECOVERY.twb"))
     ws_names = [w.attrib["name"] for w in v3.findall("./worksheets/worksheet")]
     assert len(ws_names) == len(set(ws_names)) == 28
     db_names = {d.attrib["name"] for d in v3.findall("./dashboards/dashboard")}
@@ -342,3 +342,17 @@ def test_26_v3_twbx_unique_ids_and_target_integrity():
     for a in v3.findall("./actions/action"):
         tgt = a.find("./command/param[@name='target']")
         assert tgt is not None and tgt.attrib["value"] in db_names
+
+
+def test_27_v4_all_dashboard_worksheets_have_window_entries():
+    """Regression guard for Tableau Desktop 2026.2 assert 0x2805CF18 (m_windowDoc->HasVisualDoc)."""
+    v4 = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    ws_win = {w.attrib["name"] for w in v4.findall("./windows/window[@class='worksheet']")}
+    db_ws = {z.attrib["name"] for d in v4.findall("./dashboards/dashboard") for z in d.findall(".//zone[@name]")}
+    missing = sorted(db_ws - ws_win)
+    assert not missing, f"Worksheets used in dashboards missing from <windows> (triggers 0x2805CF18): {missing}"
+    assert len(ws_win) == 28
+    # Every dashboard window should include viewpoints + simple-id
+    for dw in v4.findall("./windows/window[@class='dashboard']"):
+        assert dw.find("./simple-id") is not None
+        assert dw.find("./viewpoints") is not None

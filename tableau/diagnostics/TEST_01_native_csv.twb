@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workbook source-build="0.0.0 (20262.26.0603.1643)" source-platform="win" version="18.1">
+  <preferences/>
+  <datasources>
+    <datasource caption="aegis_global_summary" inline="true" name="federated.aegis_global_summary" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="aegis_global_summary" name="nc.aegis_global_summary">
+            <connection class="textscan" directory="C:/Users/Ayush Bhushan/Desktop/B.tech CSE AIML/Data_Analytics_Portfolio/Tableau_projects/AEGIS 360/data/tableau_csv" filename="aegis_global_summary.csv" password="" server=""/>
+          </named-connection>
+        </named-connections>
+        <relation connection="nc.aegis_global_summary" name="aegis_global_summary.csv" table="[aegis_global_summary.csv]" type="table"/>
+      </connection>
+      <aliases enabled="yes"/>
+      <column datatype="integer" name="[year]" role="dimension" type="ordinal"/>
+      <column datatype="integer" name="[reporting_countries]" role="measure" type="quantitative"/>
+      <column datatype="integer" name="[total_panel_countries]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[global_milex_current_bn]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[global_milex_const2015_bn]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[global_milex_pct_gdp]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[nato_milex_bn]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[brics_milex_bn]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[g7_milex_bn]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[global_gpr_index]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[global_gpr_threats]" role="measure" type="quantitative"/>
+      <column datatype="real" name="[global_gpr_acts]" role="measure" type="quantitative"/>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="Global_Trend_CSV">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="aegis_global_summary" name="federated.aegis_global_summary"/>
+          </datasources>
+          <datasource-dependencies datasource="federated.aegis_global_summary">
+            <column datatype="integer" name="[year]" role="dimension" type="ordinal"/>
+            <column datatype="real" name="[global_milex_current_bn]" role="measure" type="quantitative"/>
+            <column-instance column="[year]" derivation="None" name="[none:year:ok]" pivot="key" type="ordinal"/>
+            <column-instance column="[global_milex_current_bn]" derivation="Sum" name="[sum:global_milex_current_bn:qk]" pivot="key" type="quantitative"/>
+          </datasource-dependencies>
+          <aggregation value="true"/>
+        </view>
+        <style/>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value="auto"/>
+            </view>
+            <mark class="Bar"/>
+          </pane>
+        </panes>
+        <rows>[federated.aegis_global_summary].[sum:global_milex_current_bn:qk]</rows>
+        <cols>[federated.aegis_global_summary].[none:year:ok]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <windows>
+    <window class="worksheet" name="Global_Trend_CSV" maximized="true">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages"/>
+            <card type="filters"/>
+            <card type="marks"/>
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns"/>
+          </strip>
+          <strip size="2147483647">
+            <card type="rows"/>
+          </strip>
+          <strip size="2147483647">
+            <card type="title"/>
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint/>
+      <simple-id uuid="{A831F71F-A770-569B-8933-5029818E0D56}"/>
+    </window>
+  </windows>
+</workbook>
