@@ -1,0 +1,160 @@
+--- AEGIS_360_V4_RECOVERY.twb
+
++++ AEGIS_360_V5_HOTFIX.twb
+
+@@ -6339 +6338,0 @@
+
+-      <simple-id uuid="{81369B76-AF34-5097-AF93-6308E4333DCE}"/>
+@@ -6396 +6394,0 @@
+
+-      <simple-id uuid="{722A6380-2A60-5EEE-929E-8A48C80E48CB}"/>
+@@ -6461 +6458,0 @@
+
+-      <simple-id uuid="{2FFBDDD8-FD5E-5895-A614-307171B49032}"/>
+@@ -6526 +6522,0 @@
+
+-      <simple-id uuid="{D3124207-7145-5506-A17F-93FDF0532056}"/>
+@@ -6591 +6586,0 @@
+
+-      <simple-id uuid="{8AF3A113-0B8B-535A-B897-C6A295C23C7C}"/>
+@@ -6640 +6634,0 @@
+
+-      <simple-id uuid="{80B3737E-C300-5E87-99CA-3D7ACB591BB9}"/>
+@@ -6689 +6682,0 @@
+
+-      <simple-id uuid="{B3B04D07-5AF1-5DF6-8A9A-12FCE5CD9A3F}"/>
+@@ -6738 +6730,0 @@
+
+-      <simple-id uuid="{F741A90D-EE54-58A7-A84C-DF8CC51CD101}"/>
+@@ -6795 +6786,0 @@
+
+-      <simple-id uuid="{FF093B05-9701-55F5-89DA-2810DD2CDABF}"/>
+@@ -6844 +6834,0 @@
+
+-      <simple-id uuid="{795AAC9E-03A6-5729-9D6D-273402C5F8B9}"/>
+@@ -6901 +6890,0 @@
+
+-      <simple-id uuid="{3422149A-F1C1-52E5-BA35-2B195DEB9062}"/>
+@@ -6950 +6938,0 @@
+
+-      <simple-id uuid="{D9855AB8-F8FA-51E1-87F1-84C1C37950B4}"/>
+@@ -6976 +6963,0 @@
+
+-      <simple-id uuid="{FDBEE21C-6DA0-5036-8E5A-DD74A24DB96C}"/>
+@@ -7000 +6986,0 @@
+
+-      <simple-id uuid="{8F909DF6-F5CC-5D91-ABD7-F238792DE3BC}"/>
+@@ -7024 +7009,0 @@
+
+-      <simple-id uuid="{2FEEC93D-CD52-50D2-8DF6-9A57D6FA9CC5}"/>
+@@ -7048 +7032,0 @@
+
+-      <simple-id uuid="{94A895D7-2AC0-5677-B457-3C663CC9E1C4}"/>
+@@ -7072 +7055,0 @@
+
+-      <simple-id uuid="{F432A5CC-C7C2-57B6-ACEE-BC25F8259A82}"/>
+@@ -7096 +7078,0 @@
+
+-      <simple-id uuid="{4A7A2EAF-7425-5C6D-AC44-FB9CD9F97B26}"/>
+@@ -7120 +7101,0 @@
+
+-      <simple-id uuid="{5833B0E3-71C0-5529-9D4B-6CD51F9B5547}"/>
+@@ -7144 +7124,0 @@
+
+-      <simple-id uuid="{EA5FC009-949F-50EC-9B4F-CE1EBEC616A7}"/>
+@@ -7168 +7147,0 @@
+
+-      <simple-id uuid="{531C47F9-E8D1-5A9D-B027-404412663970}"/>
+@@ -7192 +7170,0 @@
+
+-      <simple-id uuid="{8E9D33F6-D85C-5E1B-8937-14F52D9D7C2A}"/>
+@@ -7216 +7193,0 @@
+
+-      <simple-id uuid="{A0650C21-04A9-5258-BB21-4B9371D648B7}"/>
+@@ -7240 +7216,0 @@
+
+-      <simple-id uuid="{8209E579-8D8D-56F4-80D4-ABF5EE157DD0}"/>
+@@ -7264 +7239,0 @@
+
+-      <simple-id uuid="{5162468F-1BB0-53AB-97E4-38FCE41EC40E}"/>
+@@ -7288 +7262,0 @@
+
+-      <simple-id uuid="{29ACAB18-EC1D-5600-8FD8-10C65FB66D49}"/>
+@@ -7312 +7285,0 @@
+
+-      <simple-id uuid="{A912AC98-B747-594E-A481-5EA00E59E1EC}"/>
+@@ -7336 +7308,0 @@
+
+-      <simple-id uuid="{27C08CC9-8EC9-5CFE-892B-7E7303980DE4}"/>
+@@ -7360 +7331,0 @@
+
+-      <simple-id uuid="{2CFD12B3-5A9B-54D5-B0F3-A667256E868D}"/>
+@@ -7384 +7354,0 @@
+
+-      <simple-id uuid="{283CD14A-AFDB-5864-A178-40A03EE5AEF4}"/>
+@@ -7408 +7377,0 @@
+
+-      <simple-id uuid="{59516743-B2D6-561C-9987-392A032CA5B4}"/>
+@@ -7432 +7400,0 @@
+
+-      <simple-id uuid="{77BEBA43-C11C-57B0-9F0E-B4D0F48D7DBB}"/>
+@@ -7456 +7423,0 @@
+
+-      <simple-id uuid="{75A261B7-D24E-5776-BB62-7F3F5B71EFAA}"/>
+@@ -7480 +7446,0 @@
+
+-      <simple-id uuid="{DE04FA4D-B55D-5A83-A19A-07674B71C5E6}"/>
+@@ -7504 +7469,0 @@
+
+-      <simple-id uuid="{F8E74FF6-727A-59AF-9CD5-98A1EEC0613F}"/>
+@@ -7528 +7492,0 @@
+
+-      <simple-id uuid="{C66D1C14-607B-5A65-8354-E4ABB1E67C6E}"/>
+@@ -7552 +7515,0 @@
+
+-      <simple-id uuid="{1CB04DA9-EE69-5F9C-96C3-3EB88EB055F7}"/>
+@@ -7576 +7538,0 @@
+
+-      <simple-id uuid="{287B3923-AC03-5E01-966B-BC4191D567A3}"/>
+@@ -7600 +7561,0 @@
+
+-      <simple-id uuid="{58E75399-44E9-5D24-A953-521C73AC7910}"/>
+@@ -7624 +7584,0 @@
+
+-      <simple-id uuid="{F82B90E6-E2D7-53D9-B786-40B0428C133C}"/>
+@@ -7642 +7601,0 @@
+
+-      <simple-id uuid="{968FDE19-70CA-5312-B689-9B77E074EF14}"/>
+@@ -7657 +7615,0 @@
+
+-      <simple-id uuid="{20ADF252-9549-577F-ADA9-84DEF6966A52}"/>
+@@ -7675 +7632,0 @@
+
+-      <simple-id uuid="{B505D745-4E43-5C4B-B9CA-EEECF00BE371}"/>
+@@ -7693 +7649,0 @@
+
+-      <simple-id uuid="{947B8D86-C9BD-57E2-801D-1228D16587FE}"/>
+@@ -7711 +7666,0 @@
+
+-      <simple-id uuid="{ACAEEB17-7183-5A34-9DAF-65EE57ED3290}"/>
+@@ -7723 +7677,0 @@
+
+-      <simple-id uuid="{94DD96D4-2849-5C5F-8C26-5A06F4469B3F}"/>
+@@ -7735 +7688,0 @@
+
+-      <simple-id uuid="{E89F7C58-28CC-52B6-B8B3-D1229B54D5F1}"/>
+@@ -7747 +7699,0 @@
+
+-      <simple-id uuid="{1ECCFACC-C0DA-5571-B4D9-6327A864E05E}"/>
+@@ -7762 +7713,0 @@
+
+-      <simple-id uuid="{7BBA2705-E6F9-5925-ACCC-A82654EF2B4E}"/>
+@@ -7774 +7724,0 @@
+
+-      <simple-id uuid="{686623CB-45AD-5060-9584-55E0E70F07D0}"/>
+@@ -7789 +7738,0 @@
+
+-      <simple-id uuid="{7ACD067D-3AF1-5B4F-8B2B-9ACA6A483234}"/>
+@@ -7801 +7749,0 @@
+
+-      <simple-id uuid="{8D89E39C-09BC-5455-8887-B03F5A595081}"/>

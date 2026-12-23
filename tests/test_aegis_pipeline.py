@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = ROOT / "data" / "warehouse" / "aegis360.duckdb"
 TABLEAU_CSV = ROOT / "data" / "tableau_csv"
 MODEL_OUT = ROOT / "models" / "outputs"
-TWB_PATH = ROOT / "tableau" / "AEGIS_360_V4_RECOVERY.twb"
-TWBX_PATH = ROOT / "tableau" / "AEGIS_360_V4_RECOVERY.twbx"
+TWB_PATH = ROOT / "tableau" / "AEGIS_360_V5_HOTFIX.twb"
+TWBX_PATH = ROOT / "tableau" / "AEGIS_360_V5_HOTFIX.twbx"
 
 
 @pytest.fixture(scope="module")
@@ -182,11 +182,11 @@ def test_14_tableau_twb_and_twbx_xml_and_packaging_valid():
             assert z.attrib["name"] in ws_names, f"Dashboard references missing worksheet: {z.attrib['name']}"
     with zipfile.ZipFile(TWBX_PATH, "r") as zf:
         names = set(zf.namelist())
-        assert "AEGIS_360_V4_RECOVERY.twb" in names
+        assert "AEGIS_360_V5_HOTFIX.twb" in names
         hyper_files = [n for n in names if n.endswith(".hyper")]
         assert len(hyper_files) == 19, f"Expected 19 packaged .hyper extracts, found {len(hyper_files)}"
         # Verify internal twb parses cleanly
-        ET.fromstring(zf.read("AEGIS_360_V4_RECOVERY.twb"))
+        ET.fromstring(zf.read("AEGIS_360_V5_HOTFIX.twb"))
 
 def test_15_zero_nullif_and_valid_tableau_calc_syntax():
     calcs = json.loads((ROOT / "tableau" / "specs" / "calculated_fields_catalogue.json").read_text(encoding="utf-8"))
@@ -329,7 +329,7 @@ def test_25_v3_schema_vocabulary_matches_authentic_tableau_2026_2():
 def test_26_v3_twbx_unique_ids_and_target_integrity():
     with zipfile.ZipFile(TWBX_PATH) as zf:
         znames = set(zf.namelist())
-        v3 = ET.fromstring(zf.read("AEGIS_360_V4_RECOVERY.twb"))
+        v3 = ET.fromstring(zf.read("AEGIS_360_V5_HOTFIX.twb"))
     ws_names = [w.attrib["name"] for w in v3.findall("./worksheets/worksheet")]
     assert len(ws_names) == len(set(ws_names)) == 28
     db_names = {d.attrib["name"] for d in v3.findall("./dashboards/dashboard")}
@@ -354,5 +354,19 @@ def test_27_v4_all_dashboard_worksheets_have_window_entries():
     assert len(ws_win) == 28
     # Every dashboard window should include viewpoints + simple-id
     for dw in v4.findall("./windows/window[@class='dashboard']"):
-        assert dw.find("./simple-id") is not None
+        assert dw.find("./simple-id") is None
         assert dw.find("./viewpoints") is not None
+
+
+def test_28_v5_no_simple_id_and_hyper_checksums_unchanged():
+    import hashlib
+    v5 = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    assert len(v5.findall(".//dashboards//simple-id")) == 0, "Invalid <simple-id> inside <dashboard>!"
+    assert len(v5.findall(".//windows//simple-id")) == 0, "Invalid <simple-id> inside <window>!"
+    assert len(v5.findall(".//simple-id")) == 0, "Unexpected <simple-id> in V5 HOTFIX!"
+    v4_bak = ROOT / "backups" / "v4_pre_schema_hotfix" / "tableau" / "AEGIS_360_V4_RECOVERY.twbx"
+    if v4_bak.exists():
+        with zipfile.ZipFile(v4_bak) as z4, zipfile.ZipFile(TWBX_PATH) as z5:
+            h4 = {n: hashlib.sha256(z4.read(n)).hexdigest() for n in z4.namelist() if n.endswith(".hyper")}
+            h5 = {n: hashlib.sha256(z5.read(n)).hexdigest() for n in z5.namelist() if n.endswith(".hyper")}
+        assert h4 == h5 and len(h5) == 19, "Hyper extracts changed during V5 hotfix!"

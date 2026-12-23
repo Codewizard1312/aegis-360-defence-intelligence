@@ -11,7 +11,6 @@ V3 Schema Repair (resolving ALL 136 Tableau Desktop 2026.2 XML errors):
 
 from __future__ import annotations
 
-import uuid
 import zipfile
 from xml.etree import ElementTree as ET
 from xml.dom import minidom
@@ -338,7 +337,6 @@ def _add_dashboard(db_parent: ET.Element, title: str, subtitle: str, ws_names: l
 
     rzs = ET.SubElement(root_z, "zone-style")
     ET.SubElement(rzs, "format", {"attr": "background-color", "value": BG_NAVY})
-    ET.SubElement(db, "simple-id", {"uuid": "{" + str(uuid.uuid5(uuid.NAMESPACE_DNS, f"aegis360.db.{title}")).upper() + "}"})
 
 
 def _build_workbook_xml(packaged: bool) -> str:
@@ -404,7 +402,6 @@ def _build_workbook_xml(packaged: bool) -> str:
             ts = ET.SubElement(top, "strip", {"size": "2147483647"})
             ET.SubElement(ts, "card", {"type": ctype})
         ET.SubElement(w_el, "viewpoint")
-        ET.SubElement(w_el, "simple-id", {"uuid": "{" + str(uuid.uuid5(uuid.NAMESPACE_DNS, f"aegis360.ws.{wname}")).upper() + "}"})
 
     for idx, (title, _, ws_names) in enumerate(DASHBOARDS):
         wa = {"class": "dashboard", "name": title}
@@ -416,7 +413,6 @@ def _build_workbook_xml(packaged: bool) -> str:
             vp = ET.SubElement(vps, "viewpoint", {"name": wn})
             ET.SubElement(vp, "zoom", {"type": "entire-view"})
         ET.SubElement(win, "active", {"id": "-1"})
-        ET.SubElement(win, "simple-id", {"uuid": "{" + str(uuid.uuid5(uuid.NAMESPACE_DNS, f"aegis360.win.{title}")).upper() + "}"})
 
     raw_xml = ET.tostring(root, encoding="utf-8")
     return minidom.parseString(raw_xml).toprettyxml(indent="  ", encoding="utf-8").decode("utf-8")
@@ -425,22 +421,22 @@ def _build_workbook_xml(packaged: bool) -> str:
 def generate_tableau_artifacts() -> None:
     ensure_dirs()
     twb_xml = _build_workbook_xml(packaged=False)
-    twb_safe = TABLEAU_DIR / "AEGIS_360_V4_RECOVERY.twb"
+    twb_safe = TABLEAU_DIR / "AEGIS_360_V5_HOTFIX.twb"
     twb_safe.write_text(twb_xml, encoding="utf-8")
     ET.fromstring(twb_xml.encode("utf-8"))
-    print(f"  [OK] V4 RECOV TWB : {twb_safe} ({len(twb_xml):,} bytes)")
+    print(f"  [OK] V5 HTFX  TWB : {twb_safe} ({len(twb_xml):,} bytes)")
 
     twbx_xml = _build_workbook_xml(packaged=True)
-    twbx_safe = TABLEAU_DIR / "AEGIS_360_V4_RECOVERY.twbx"
+    twbx_safe = TABLEAU_DIR / "AEGIS_360_V5_HOTFIX.twbx"
     with zipfile.ZipFile(twbx_safe, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-        zf.writestr("AEGIS_360_V4_RECOVERY.twb", twbx_xml.encode("utf-8"))
+        zf.writestr("AEGIS_360_V5_HOTFIX.twb", twbx_xml.encode("utf-8"))
         for ds_name, _ in DATASOURCE_LIST:
             hp = TABLEAU_EXTRACTS_DIR / f"{ds_name}.hyper"
             if hp.exists():
                 zf.write(hp, f"Data/AEGIS_360/{ds_name}.hyper")
     with zipfile.ZipFile(twbx_safe, "r") as zf:
         names = zf.namelist()
-    print(f"  [OK] V4 RECOV TWBX : {twbx_safe} ({twbx_safe.stat().st_size:,} bytes, {len(names)} entries)")
+    print(f"  [OK] V5 HTFX  TWBX : {twbx_safe} ({twbx_safe.stat().st_size:,} bytes, {len(names)} entries)")
 
     write_json(TABLEAU_SPECS_DIR / "calculated_fields_catalogue.json", [
         {"caption": c[0], "internal_name": c[1], "formula": c[2], "datatype": c[3], "role": c[4],
@@ -448,7 +444,7 @@ def generate_tableau_artifacts() -> None:
         for c in CALCULATED_FIELDS
     ])
     write_json(TABLEAU_SPECS_DIR / "dashboard_layout_specs.json", {
-        "version": "V4_RECOVERY",
+        "version": "V5_HOTFIX",
         "theme": {"canvas": BG_NAVY, "panel": PANEL_SLATE, "cyan": ACCENT_CYAN, "amber": ACCENT_AMBER, "red": ACCENT_RED, "emerald": ACCENT_EMERALD},
         "size": {"minwidth": 1600, "minheight": 900, "sizing_mode": "range"},
         "navigation": "native_tableau_dashboard_tabs",
