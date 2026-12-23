@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = ROOT / "data" / "warehouse" / "aegis360.duckdb"
 TABLEAU_CSV = ROOT / "data" / "tableau_csv"
 MODEL_OUT = ROOT / "models" / "outputs"
-TWB_PATH = ROOT / "tableau" / "AEGIS_360.twb"
-TWBX_PATH = ROOT / "tableau" / "AEGIS_360.twbx"
+TWB_PATH = ROOT / "tableau" / "AEGIS_360_V3_SAFE.twb"
+TWBX_PATH = ROOT / "tableau" / "AEGIS_360_V3_SAFE.twbx"
 
 
 @pytest.fixture(scope="module")
@@ -182,11 +182,11 @@ def test_14_tableau_twb_and_twbx_xml_and_packaging_valid():
             assert z.attrib["name"] in ws_names, f"Dashboard references missing worksheet: {z.attrib['name']}"
     with zipfile.ZipFile(TWBX_PATH, "r") as zf:
         names = set(zf.namelist())
-        assert "AEGIS_360.twb" in names
+        assert "AEGIS_360_V3_SAFE.twb" in names
         hyper_files = [n for n in names if n.endswith(".hyper")]
         assert len(hyper_files) == 19, f"Expected 19 packaged .hyper extracts, found {len(hyper_files)}"
         # Verify internal twb parses cleanly
-        ET.fromstring(zf.read("AEGIS_360.twb"))
+        ET.fromstring(zf.read("AEGIS_360_V3_SAFE.twb"))
 
 def test_15_zero_nullif_and_valid_tableau_calc_syntax():
     calcs = json.loads((ROOT / "tableau" / "specs" / "calculated_fields_catalogue.json").read_text(encoding="utf-8"))
@@ -210,7 +210,7 @@ def test_16_twb_zero_unused_datasources_nav_buttons_and_no_abs_paths():
     used_ds = {d.attrib["name"] for ws in root_el.findall("./worksheets/worksheet") for d in ws.findall("./table/view/datasources/datasource")}
     assert all_ds == used_ds, f"Unused datasources found: {sorted(all_ds - used_ds)}"
     assert len(root_el.findall("./worksheets/worksheet")) == 28
-    assert len(root_el.findall(".//zone[@type-v2='dashboard-object']")) == 36  # 3 nav buttons * 12 dashboards
+    assert len(root_el.findall(".//zone[@type-v2='dashboard-object']")) == 0 and len(root_el.findall('./windows/window')) == 12
     assert len(root_el.findall("./actions/action")) == 5
 
 
@@ -250,3 +250,95 @@ def test_20_risk_coverage_confidence_and_warnings():
     assert "coverage_warning" in rf.columns
     assert set(rf["coverage_confidence"].unique()).issubset({"High (>=80%)", "Medium (60-79%)", "Limited (<60%)"})
     assert ((rf["data_coverage_pct"] < 62.5) == rf["coverage_warning"]).all()
+
+# ---------------- V3 TABLEAU 2026.2 SCHEMA REGRESSION TESTS ----------------
+
+def test_21_v3_no_invalid_map_mark_type():
+    root_el = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    bad = [m.attrib for m in root_el.findall(".//mark") if m.attrib.get("class") == "Map"]
+    assert not bad, "Invalid mark class='Map' detected (Category A regression)!"
+    ws_map = root_el.find("./worksheets/worksheet[@name='WS_01_Global_Map']")
+    assert ws_map is not None
+    assert ws_map.find(".//mark").attrib.get("class") == "Multipolygon"
+    assert "Latitude (generated)" in (ws_map.find("./table/rows").text or "")
+    assert "Longitude (generated)" in (ws_map.find("./table/cols").text or "")
+    assert ws_map.find(".//encodings/geometry") is not None
+    assert root_el.find("./mapsources/mapsource[@name='Tableau']") is not None
+
+
+def test_22_v3_no_invalid_detail_encoding():
+    root_el = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    assert len(root_el.findall(".//detail")) == 0, "Invalid <detail> encoding detected (Category B regression)!"
+    assert len(root_el.findall(".//encodings/lod")) >= 5, "Expected <lod> encodings for Detail marks!"
+
+
+def test_23_v3_no_invalid_dash_style_rule():
+    root_el = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    bad = root_el.findall(".//style-rule[@element='dash']")
+    assert len(bad) == 0, "Invalid style-rule element='dash' detected (Category C regression)!"
+
+
+def test_24_v3_no_fabricated_navigation_buttons():
+    root_el = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    assert len(root_el.findall(".//button")) == 0, "Fabricated <button> detected (Category D regression)!"
+    assert len(root_el.findall(".//button-visual-state")) == 0
+    assert len(root_el.findall(".//zone[@type-v2='dashboard-object']")) == 0
+    assert len(root_el.findall("./windows/window[@class='dashboard']")) == 12
+
+
+def test_25_v3_schema_vocabulary_matches_authentic_tableau_2026_2():
+    refs = [
+        Path(r"C:\Program Files\Tableau\Tableau 2026.2\help\Workbooks\en_US\Superstore.twbx"),
+        Path(r"C:\Program Files\Tableau\Tableau 2026.2\help\Workbooks\en_US\World Indicators.twbx"),
+    ]
+    if not all(r.exists() for r in refs):
+        pytest.skip("Tableau 2026.2 sample workbooks not installed in this environment")
+    ref_tags, ref_marks, ref_sr, ref_enc, ref_zt, ref_sz, ref_pd, ref_sem = set(), set(), set(), set(), set(), set(), set(), set()
+    for rp in refs:
+        with zipfile.ZipFile(rp) as z:
+            twb_n = [n for n in z.namelist() if n.endswith(".twb")][0]
+            r = ET.fromstring(z.read(twb_n).decode("utf-8"))
+        for el in r.iter():
+            ref_tags.add(el.tag)
+            if el.tag == "mark": ref_marks.add(el.attrib.get("class"))
+            if el.tag == "style-rule":
+                for f in el.findall("./format"):
+                    ref_sr.add((el.attrib.get("element"), f.attrib.get("attr")))
+            if el.tag == "encodings":
+                for ch in el: ref_enc.add(ch.tag)
+            if el.tag == "zone" and "type-v2" in el.attrib: ref_zt.add(el.attrib["type-v2"])
+            if el.tag == "size" and "sizing-mode" in el.attrib: ref_sz.add(el.attrib["sizing-mode"])
+            if el.tag == "column" and "param-domain-type" in el.attrib: ref_pd.add(el.attrib["param-domain-type"])
+            if el.tag == "column" and "semantic-role" in el.attrib: ref_sem.add(el.attrib["semantic-role"])
+
+    v3 = ET.fromstring(TWB_PATH.read_text(encoding="utf-8"))
+    for el in v3.iter():
+        assert el.tag in ref_tags, f"Unknown XML tag: <{el.tag}>"
+        if el.tag == "mark": assert el.attrib.get("class") in ref_marks, f"Bad mark: {el.attrib}"
+        if el.tag == "style-rule":
+            for f in el.findall("./format"):
+                assert (el.attrib.get("element"), f.attrib.get("attr")) in ref_sr, f"Bad style pair: {el.attrib.get('element')}/{f.attrib.get('attr')}"
+        if el.tag == "encodings":
+            for ch in el: assert ch.tag in ref_enc, f"Bad encoding tag: <{ch.tag}>"
+        if el.tag == "zone" and "type-v2" in el.attrib: assert el.attrib["type-v2"] in ref_zt
+        if el.tag == "size" and "sizing-mode" in el.attrib: assert el.attrib["sizing-mode"] in ref_sz
+        if el.tag == "column" and "param-domain-type" in el.attrib: assert el.attrib["param-domain-type"] in ref_pd
+        if el.tag == "column" and "semantic-role" in el.attrib: assert el.attrib["semantic-role"] in ref_sem
+
+
+def test_26_v3_twbx_unique_ids_and_target_integrity():
+    with zipfile.ZipFile(TWBX_PATH) as zf:
+        znames = set(zf.namelist())
+        v3 = ET.fromstring(zf.read("AEGIS_360_V3_SAFE.twb"))
+    ws_names = [w.attrib["name"] for w in v3.findall("./worksheets/worksheet")]
+    assert len(ws_names) == len(set(ws_names)) == 28
+    db_names = {d.attrib["name"] for d in v3.findall("./dashboards/dashboard")}
+    assert len(db_names) == 12
+    for db in v3.findall("./dashboards/dashboard"):
+        zids = [z.attrib["id"] for z in db.findall(".//zone[@id]")]
+        assert len(zids) == len(set(zids)), f"Duplicate zone ID in {db.attrib['name']}"
+    for c in v3.findall(".//named-connection/connection[@class='hyper']"):
+        assert c.attrib["dbname"] in znames, f"Missing hyper in TWBX: {c.attrib['dbname']}"
+    for a in v3.findall("./actions/action"):
+        tgt = a.find("./command/param[@name='target']")
+        assert tgt is not None and tgt.attrib["value"] in db_names

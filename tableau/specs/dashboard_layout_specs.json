@@ -1,4 +1,5 @@
 {
+  "version": "V3_SAFE",
   "theme": {
     "canvas": "#0b1220",
     "panel": "#162032",
@@ -8,9 +9,11 @@
     "emerald": "#10b981"
   },
   "size": {
-    "width": 1600,
-    "height": 900
+    "minwidth": 1600,
+    "minheight": 900,
+    "sizing_mode": "range"
   },
+  "navigation": "native_tableau_dashboard_tabs",
   "parameters": [
     {
       "name": "[Param_Year]",
@@ -38,14 +41,14 @@
       "caption": "Primary Country",
       "datatype": "string",
       "default": "\"India\"",
-      "domain": "any"
+      "domain": "list"
     },
     {
       "name": "[Param_Country_B]",
       "caption": "Benchmark Country",
       "datatype": "string",
       "default": "\"China\"",
-      "domain": "any"
+      "domain": "list"
     },
     {
       "name": "[Param_Scenario]",
@@ -170,7 +173,7 @@
     },
     {
       "title": "11 International Benchmarking",
-      "purpose": "K-Means economic clusters (K=5, ARI=0.83), peer comparison & GDP share",
+      "purpose": "K-Means economic clusters (K=5, ARI=0.80), peer comparison & GDP share",
       "worksheets": [
         "WS_23_Country_Clusters",
         "WS_05_Pct_GDP_Rank",
