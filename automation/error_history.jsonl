@@ -1,0 +1,8 @@
+{"id":"ERR-V2-001","ts":"2026-12-23T13:19:00+05:30","workbook":"AEGIS_360.twbx","errors":136,"status":"RESOLVED","commit":"93a864b"}
+{"id":"ERR-V3-001","ts":"2026-12-23T13:45:00+05:30","workbook":"AEGIS_360_V3_SAFE.twbx","error_code":"0x2805CF18","status":"RESOLVED","commit":"dd45fb2"}
+{"id":"ERR-V4-001","ts":"2026-12-23T14:02:00+05:30","workbook":"AEGIS_360_V4_RECOVERY.twbx","errors":156,"status":"RESOLVED","commit":"19a99a9"}
+{"id":"ERR-V6E-001","ts":"2026-12-23T19:58:00+05:30","workbook":"AEGIS_360_V6_ENTERPRISE.twbx","errors":1,"status":"RESOLVED","commit":"0323ad3"}
+{"id":"ERR-V6E-002","ts":"2026-12-23T19:58:00+05:30","workbook":"AEGIS_360_V6_ENTERPRISE.twbx","errors":65,"status":"RESOLVED","commit":"0323ad3"}
+{"id":"ERR-FINAL-MAP-001","ts":"2026-12-27T13:02:00+05:30","workbook":"AEGIS_360_FINAL.twbx","symptom":"USA/Americas clipped (-68 deg lon)","status":"PATCHED_AWAITING_GUI_VERIFY"}
+{"id":"ERR-FINAL-PALETTE-001","ts":"2026-12-27T13:02:00+05:30","workbook":"AEGIS_360_FINAL.twbx","symptom":"Default blue/orange on WS_03 + DB12 1200px","status":"PATCHED_AWAITING_GUI_VERIFY"}
+{"id": "ENV-CFA-1123", "ts": "2026-12-27T13:01:00+05:30", "workbook": "AEGIS_360_FINAL_POLISHED.twbx", "error_code": "AC0843EA", "defender_event": 1123, "status": "EXTERNALLY_BLOCKED_HOST_SECURITY"}

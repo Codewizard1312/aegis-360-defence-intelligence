@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "project": "AEGIS 360 \u2014 Defence & Strategic Economic Intelligence",
+  "last_updated": "2026-12-27T13:05:00+05:30",
+  "lessons_learned": [
+    {
+      "id": "ERR-V2-001",
+      "category": "Tableau XML Schema",
+      "symptom": "136 Tableau Desktop 2026.2 parser errors (Map mark, 5x <detail>, 12x element='dash', 36x <button>)",
+      "root_cause": "Hand-crafted XML tags not matching Tableau 2026.2 DTD/content model.",
+      "failed_attempts": [
+        "Generic XML well-formedness testing passed despite DTD rejection."
+      ],
+      "successful_fix": "Use Multipolygon + generated lat/lon/geometry, <lod> instead of <detail>, remove element='dash' and fabricated <button> zones.",
+      "regression_tests": [
+        "test_21",
+        "test_22",
+        "test_23",
+        "test_24",
+        "test_25"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ERR-V3-001",
+      "category": "Tableau Runtime Assertion",
+      "error_code": "0x2805CF18",
+      "symptom": "Internal Error on workbook load (DashboardController_VisualControllers.cpp:357)",
+      "root_cause": "m_windowDoc->HasVisualDoc(doc->GetLocator()) failed because 28 worksheets used on dashboards lacked <window class='worksheet' hidden='true'> entries.",
+      "failed_attempts": [
+        "Vocabulary-only XML comparison against sample workbooks."
+      ],
+      "successful_fix": "Register all 28 worksheet windows with hidden='true' inside <windows>.",
+      "regression_tests": [
+        "test_27"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ERR-V4-001",
+      "category": "Tableau XML Manifest",
+      "symptom": "156 XML errors from 52 <simple-id> elements",
+      "root_cause": "V4 lacked <WindowsPersistSimpleIdentifiers /> in <document-format-change-manifest>.",
+      "failed_attempts": [
+        "Copying isolated <simple-id> tags from Tableau sample workbooks without preserving the manifest flag."
+      ],
+      "successful_fix": "Remove <simple-id> when manifest lacks flag, OR preserve Tableau-saved manifest verbatim once saved natively by Tableau Desktop.",
+      "regression_tests": [
+        "test_28",
+        "test_31"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ERR-V6E-001",
+      "category": "Tableau Content Model",
+      "symptom": "Error(1519,262): element 'column' is not allowed for datasource content model",
+      "root_cause": "ET.SubElement appended [Calc_India_Highlight] after <object-graph> in federated.aegis_country_year_master.",
+      "failed_attempts": [
+        "Vocabulary-only tag validation did not check child element ordering."
+      ],
+      "successful_fix": "Remove misplaced <column> and create calculated fields natively in Tableau Desktop (as done by user in FINAL.twbx as [Calculation_0174010149711872]).",
+      "regression_tests": [
+        "test_30",
+        "test_32"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ERR-V6E-002",
+      "category": "Tableau Sort Manifest Gating",
+      "symptom": "65 parser errors (13x5) rejecting <computed-sort>",
+      "root_cause": "V5/V6_ENTERPRISE lacked <SortTagCleanup /> in <document-format-change-manifest>. Once Tableau Desktop 2026.2 natively saved AEGIS_360_FINAL.twbx, it added <SortTagCleanup />, making <computed-sort> authentic and valid.",
+      "failed_attempts": [
+        "Adding <computed-sort> to a workbook without <SortTagCleanup />."
+      ],
+      "successful_fix": "Remove <computed-sort> for non-SortTagCleanup workbooks (V6_HOTFIX); only insert authentic <computed-sort> matching native WS_03_Top_Spenders when <SortTagCleanup /> is natively present (FINAL_POLISHED).",
+      "regression_tests": [
+        "test_29",
+        "test_32"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ERR-V6H-PANE-001",
+      "category": "Tableau Pane Ordering",
+      "symptom": "WS_03 <pane> child order became ['view','mark','style','encodings'] instead of ['view','mark','encodings','style']",
+      "root_cause": "Appending restored <encodings> at end of <pane> after <style>.",
+      "failed_attempts": [
+        "Initial hotfix_v6.py draft caught before delivery."
+      ],
+      "successful_fix": "Insert restored <encodings> at original index before <style>.",
+      "regression_tests": [
+        "test_30"
+      ],
+      "status": "RESOLVED"
+    },
+    {
+      "id": "ERR-FINAL-MAP-001",
+      "category": "Visual / Analytical Defect",
+      "symptom": "WS_01_Global_Map EPSG:3857 viewport panned east (-68.0 deg to +237.7 deg longitude), cutting off mainland USA (#1 defence spender at $954.39B), Canada, and Alaska.",
+      "root_cause": "Accidental pan/zoom saved into FINAL.twbx axis space encoding.",
+      "failed_attempts": [],
+      "successful_fix": "Reset EPSG:3857 bounds in src/aegis/polish_final.py to full world (lon -19500000..+19500000 / -175..+175 deg, lat -7550000..+13400000 / -56..+76 deg).",
+      "regression_tests": [
+        "pending_runtime_verify"
+      ],
+      "status": "FIXED_STRUCTURALLY_CFA_BLOCKED_GUI"
+    },
+    {
+      "id": "ERR-FINAL-PALETTE-001",
+      "category": "UI/UX Consistency",
+      "symptom": "WS_03_Top_Spenders India highlight used Tableau default blue/orange (#4e79a7/#f28e2b) instead of AEGIS Cyan/Amber (#22d3ee/#f59e0b); Dashboard 12 width was 1200px instead of 1280px.",
+      "root_cause": "Default categorical palette assigned on native calculated field creation.",
+      "failed_attempts": [],
+      "successful_fix": "Updated <datasource><style> palette maps for [Calculation_0174010149711872] and set DB 12 minwidth/maxwidth to 1280.",
+      "regression_tests": [
+        "pending_runtime_verify"
+      ],
+      "status": "FIXED_STRUCTURALLY_CFA_BLOCKED_GUI"
+    },
+    {
+      "id": "ENV-CFA-1123",
+      "category": "Host Security / GUI Automation Blocker",
+      "error_code": "AC0843EA",
+      "symptom": "Tableau Desktop 2026.2 opened AEGIS_360_FINAL_POLISHED.twbx with ZERO XML parser errors, then showed hyperd.log SetFileInformationByHandle() Access is denied.",
+      "root_cause": "Windows Defender Controlled Folder Access (EnableControlledFolderAccess=1, Event ID 1123) blocked hyperd.exe and tableau.exe from modifying %USERPROFILE%\\Documents\\My Tableau Repository\\Logs\\hyperd.log when launched by automation.",
+      "failed_attempts": [
+        "Attempted non-destructive log rotation; also blocked by CFA Event ID 1123."
+      ],
+      "successful_fix": "Did NOT disable or bypass Defender CFA. Documented exact allow-list step for user in Windows Security -> Ransomware protection -> Allow an app through Controlled folder access.",
+      "regression_tests": [
+        "test_33",
+        "test_34",
+        "test_35",
+        "test_36"
+      ],
+      "status": "EXTERNALLY_BLOCKED_HOST_SECURITY"
+    }
+  ]
+}

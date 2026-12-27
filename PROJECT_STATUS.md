@@ -1,12 +1,16 @@
-﻿# PROJECT_STATUS.md — AEGIS 360 (V6 Hotfix)
+# PROJECT_STATUS.md — AEGIS 360 (Final Autonomous Checkpoint)
 
-**Last Updated**: 2026-12-23
+**Last Updated**: 2026-12-27
 
 | Phase | Status | Notes |
 |---|---|---|
-| Backend / DuckDB / 19 Hyper / 65 SQL / 5 Models | ✅ COMPLETE | `65/65` SQL (`exit 0`), `32/32` Pytest (`exit 0`), `19/19` Hyper SHA-256 identical |
-| V5 Native Open Confirmed | ✅ COMPLETE | `tableau/AEGIS_360_V5_HOTFIX.twbx` untouched; backed up in `backups/v5_working_master/` & `backups/v5_pre_v6_enterprise/` |
-| V6 Enterprise (`AEGIS_360_V6_ENTERPRISE.twbx`) | ❌ REJECTED BY TABLEAU | 66 parser errors (`1` `<column>` after `<object-graph>` + `13` `<computed-sort>`); backed up in `backups/v6_pre_hotfix/` |
-| V6 Critical Hotfix (`AEGIS_360_V6_HOTFIX.twbx`) | ✅ COMPLETE (XML/STRUCTURAL) | Fixed both defect categories + restored `WS_03` V5 `<pane>` order & encoding; `0` structural errors (`1` non-blocking `WS_06` `<slices>` note). See `V6_HOTFIX_REPORT.md` & `V6_STRUCTURAL_VALIDATION_REPORT.md`. |
-| Tableau Desktop `2026.2` V6 Hotfix GUI Check | ⏳ PENDING USER OPEN | Open `tableau/AEGIS_360_V6_HOTFIX.twbx`, verify 12 dashboards, then apply short native sort/colour steps in `V6_MANUAL_SORT_COLOR_GUIDE.md` |
-| Tableau Public + GitHub + Pages | ⏸️ PAUSED ON GUI + AUTH | Do NOT deploy until Tableau Desktop opens cleanly and `AEGIS_360_FINAL.twbx` is saved & verified |
+| DuckDB Warehouse, ETL, 5 Models, Risk & Stress Engine | ✅ PASS | `27 PASS / 1 INFO / 0 FAIL` (`fact_data_quality`) |
+| 65 SQL Queries (`scripts/audit_sql_65.py`) | ✅ PASS | `65/65 PASSED, 0 FAILED` (`exit 0`) |
+| 19 `.hyper` Extracts (`tableauhyperapi`) | ✅ PASS | `19/19` readable, SHA-256 `3285aa3e74061f0a` unchanged |
+| Pytest Suite (`tests/test_aegis_pipeline.py`) | ✅ PASS | `36/36 passed in 1.52s` (`exit 0`) |
+| `AEGIS_360_FINAL_POLISHED.twbx` Repairs | ✅ PASS | Full-world map bounds, Cyan/Amber India highlight, uniform `1280×720`, 13 native descending sorts |
+| Tableau Desktop `2026.2` XML Open | ✅ PASS | Opened PID `16812` with `0` parser errors |
+| Live Hyper 12-DB GUI Sweep | ⛔ BLOCKED (CFA) | Defender Controlled Folder Access (`Event ID 1123`) blocked `hyperd.log` (`AC0843EA`) — see `TABLEAU_RUNTIME_VALIDATION.md` |
+| Portfolio Assets (`1200×627` LinkedIn + `1280×360` Banner) | ✅ PASS | Visually inspected via `read_file` |
+| GitHub Repo, Actions CI & GitHub Pages | 🚀 DEPLOYING NOW | `Codewizard1312/aegis-360-defence-intelligence` |
+| Tableau Public Live Publish | ⛔ BLOCKED (Auth) | Requires interactive Tableau Public sign-in |

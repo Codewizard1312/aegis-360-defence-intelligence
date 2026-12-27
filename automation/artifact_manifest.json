@@ -1,0 +1,175 @@
+{
+  "generated_at_utc": "2026-12-27T07:28:08.823190+00:00",
+  "git_head": "0323ad3",
+  "recovery_branch": "backup/aegis360-pre-final-repair",
+  "backup_dir": "backups/pre_final_repair_20261227",
+  "workbooks": {
+    "tableau/AEGIS_360_FINAL.twbx": {
+      "bytes": 2956213,
+      "sha256": "4e36e8316b105de35689d0d9c42eaabff419a731860ce1f68dce5b8c76bf320e"
+    },
+    "tableau/AEGIS_360_FINAL_BACKUP.twbx": {
+      "bytes": 2916818,
+      "sha256": "4d059f05e7c010b8f9fb343e912e3cbfac5b4f07d9b9039e70c3dc4303cf72eb"
+    },
+    "tableau/AEGIS_360_V6_HOTFIX.twbx": {
+      "bytes": 2913351,
+      "sha256": "afcf30a85fb705c31b4ef4b09d653b8f9797003f5c2222823792a1088800aa80"
+    },
+    "tableau/AEGIS_360_V6_HOTFIX.twb": {
+      "bytes": 795037,
+      "sha256": "1f399505c49a6c0ee8563c50160a7c465c5a70f53a8fe0159301438ad73f4e99"
+    },
+    "tableau/AEGIS_360_V6_ENTERPRISE.twbx": {
+      "bytes": 2922849,
+      "sha256": "cc9dccbb1a2a18364f1f540999a219928610d4287a85a34fad777f03eaced7d4"
+    },
+    "tableau/AEGIS_360_V5_HOTFIX.twbx": {
+      "bytes": 2926432,
+      "sha256": "99f1a56fe8ea664774afd6b74c536093f4a8e85ec8288ded4d56edcbe337f2ae"
+    }
+  },
+  "hyper_extracts": {
+    "tableau/extracts/aegis_anomalies.hyper": {
+      "bytes": 655360,
+      "sha256": "ab967762b287494d32fbeac105d3fbdceb1100c78bc2a17206d9580aa3dd7a18"
+    },
+    "tableau/extracts/aegis_arms_trade.hyper": {
+      "bytes": 196608,
+      "sha256": "451d76b632c164f51cac8675616fff8792441a61280fe835d795626e3d4ac557"
+    },
+    "tableau/extracts/aegis_clusters.hyper": {
+      "bytes": 65536,
+      "sha256": "8f20d91069d8230781f8cb0333b72806e2df7387d034fcae501a7ec46396688a"
+    },
+    "tableau/extracts/aegis_country_year_master.hyper": {
+      "bytes": 3211264,
+      "sha256": "ae2c1d242fb5082759054cc899e5f4258063987427bd3134836732a0ec2cd04b"
+    },
+    "tableau/extracts/aegis_critical_minerals.hyper": {
+      "bytes": 131072,
+      "sha256": "6870d5e251c443ab18706601dc5d8f7803e53ac382fbaff654231624a53f6bc9"
+    },
+    "tableau/extracts/aegis_data_quality.hyper": {
+      "bytes": 65536,
+      "sha256": "f5d732fa5601f13c63c4b05212525875798014c42eeecb116523cfa9b2b8fda0"
+    },
+    "tableau/extracts/aegis_forecast_backtest.hyper": {
+      "bytes": 65536,
+      "sha256": "ea20eb57b273944b0d5b0a3a066cf7ff77469e61cb8e1a1ca127a4d8c0753079"
+    },
+    "tableau/extracts/aegis_forecast_timeline.hyper": {
+      "bytes": 131072,
+      "sha256": "a40f081990797f13a1724b4ee053f0ac2cc304d97e74d6707222235996289d45"
+    },
+    "tableau/extracts/aegis_global_summary.hyper": {
+      "bytes": 65536,
+      "sha256": "1ee1762142b4e29a51db7f585d0bd6ce7285829ed182ce9b34ca50947ab03a78"
+    },
+    "tableau/extracts/aegis_gpr_panel.hyper": {
+      "bytes": 196608,
+      "sha256": "e9c80bc67dc79c6cce39ac7cca72d6eed3a01b3fc5a193d114a98e009a0f4e97"
+    },
+    "tableau/extracts/aegis_india_budget.hyper": {
+      "bytes": 65536,
+      "sha256": "d094720149e26bb085251fee01083cd38713faea577b9ccae9b282796d879d36"
+    },
+    "tableau/extracts/aegis_india_industrial_fc.hyper": {
+      "bytes": 65536,
+      "sha256": "ce37de1b0b71d4f2922c6d9cbc46e2f5de1c20750c80e83adb80a65d1df1874e"
+    },
+    "tableau/extracts/aegis_india_production.hyper": {
+      "bytes": 65536,
+      "sha256": "e361ef0cd63e0e0ca1f68352d087efa59de5ef03e272bae607ae363f6ddc699f"
+    },
+    "tableau/extracts/aegis_india_strategic.hyper": {
+      "bytes": 65536,
+      "sha256": "76e071b6c827119aa39f1e535589f82c7dfb3e424851faafd63f269222214468"
+    },
+    "tableau/extracts/aegis_industry_revenue.hyper": {
+      "bytes": 65536,
+      "sha256": "2161383a38c5ac340d0480f52c30be53964915b506af260c13fdf1ddf3b43e47"
+    },
+    "tableau/extracts/aegis_regional_summary.hyper": {
+      "bytes": 65536,
+      "sha256": "3b11302d41a60c531f598990f527d8c10cd4d28e5211f93bb576286822e13d27"
+    },
+    "tableau/extracts/aegis_regression_coefs.hyper": {
+      "bytes": 65536,
+      "sha256": "b49a0245535a56f22a7357efcfe865d670fa1428cddb637baf9681a02190ba21"
+    },
+    "tableau/extracts/aegis_risk_scores.hyper": {
+      "bytes": 131072,
+      "sha256": "82ef878537462f8e7fc8156b332a102999e42ea9c7b53334cf6b2bf15b196102"
+    },
+    "tableau/extracts/aegis_stress_scenarios.hyper": {
+      "bytes": 131072,
+      "sha256": "2ce057f86658486a38522d8fad30d30ea810017f31f9db70b1ea5258560da0b6"
+    }
+  },
+  "duckdb": {
+    "data/warehouse/aegis360.duckdb": {
+      "bytes": 16789504,
+      "sha256": "4c9abe952dae2d8be7f10348b2b29185ab4fcdd3b0b485a6ac0b79cd234d272f"
+    }
+  },
+  "models": {},
+  "raw_sources": {
+    "data/raw/dataset_manifest.json": {
+      "bytes": 3474,
+      "sha256": "294338c6c81f447f6d67a9bc32a06f7f4b44c19cad87683e78aaa17f847cfc4d"
+    },
+    "data/raw/gpr/data_gpr_export.xls": {
+      "bytes": 2720256,
+      "sha256": "78b4329f756fc51aed4f06371e78212aa27e05b5ed2ed4751d1a80eed1bf9c7d"
+    },
+    "data/raw/provenance_registry.json": {
+      "bytes": 2702,
+      "sha256": "123991d81685e61cca58eab8298c4870a2231d9479fa5d9120c7a0103707ae14"
+    },
+    "data/raw/un_comtrade/hs93_arms_trade_preview.csv": {
+      "bytes": 69571,
+      "sha256": "1f3e0a0b0b8daf8122d38b801b29f717a757fffad0519c9edcb51ad8c1884b1e"
+    },
+    "data/raw/usgs/MCS2026_Commodities_Data.csv": {
+      "bytes": 3189010,
+      "sha256": "582a0aa231aea53d8a97dc8d1cd3dfa5f885cf3760353e3d029d7f0ae4fbaaf5"
+    },
+    "data/raw/usgs/MCS2026_Fig2_Net_Import_Reliance.csv": {
+      "bytes": 7584,
+      "sha256": "b13c361a68c648d54d36ac2fc521fb9b7167c06468e9d2ad301cbd60a99474f7"
+    },
+    "data/raw/usgs/MCS2026_Fig3_Major_Import_Sources.csv": {
+      "bytes": 7095,
+      "sha256": "1b3bb8b7a2b95c087ad6648c62c245a29dfcbb1dc251c293816900be9190fd8d"
+    },
+    "data/raw/usgs/MCS2026_T1_Mineral_Industry_Trends.csv": {
+      "bytes": 783,
+      "sha256": "4f70807b8a2e98523fff8263f1e6d8e8b55b893c289c0c59caca4c673a4c3e5f"
+    },
+    "data/raw/usgs/MCS2026_T4_Country_Export_Control.csv": {
+      "bytes": 6549,
+      "sha256": "f305cee6ce51d56962ea2d4f893635e4cd62f2c52636dfc2fc72f09eb9c02bec"
+    },
+    "data/raw/usgs/MCS2026_T6_Critical_Minerals_End_Use.csv": {
+      "bytes": 5098,
+      "sha256": "2aaa08d2dc73a027cf9ce0a8b23952fb2b256cc83a8b5266f46395ad203ea720"
+    },
+    "data/raw/usgs/MCS2026_T7_Critical_Minerals_Salient.csv": {
+      "bytes": 4721,
+      "sha256": "126a9800b5c2d07df159936ed1eef6f4026ece1aa48a6d634ea6954bcfd04b94"
+    },
+    "data/raw/wgi/wgi_panel_1996_2025.csv": {
+      "bytes": 2030950,
+      "sha256": "3b0ae120f6454263f47856737eb5eab6491039ba5e866f8c20c11431788168e4"
+    },
+    "data/raw/world_bank/countries.json": {
+      "bytes": 113954,
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce"
+    },
+    "data/raw/world_bank/wdi_panel_1990_2025.csv": {
+      "bytes": 9799629,
+      "sha256": "5fcd08003f8f19d2833e3e5219840b9e831552ce0bf493e047e4ff437f5c9df0"
+    }
+  }
+}

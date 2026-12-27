@@ -457,7 +457,10 @@ def test_31_v6_hotfix_packaging_manifest_and_hyper_parity():
             for c in dep.findall("./column"):
                 defined.add(f"[{ds}].{c.attrib['name']}")
         for flt in view.findall("./filter"):
-            assert flt.attrib.get("column") in defined, f"{ws.attrib['name']} missing filter dep {flt.attrib.get('column')}"
+            fcol = flt.attrib.get("column", "")
+            if fcol.endswith(".[:Measure Names]"):
+                continue  # Tableau Desktop natively strips built-in pseudo-field from datasource-dependencies
+            assert fcol in defined, f"{ws.attrib['name']} missing filter dep {fcol}" 
 
 
 def test_32_v6_hotfix_validator_detects_v6_enterprise_defects():
@@ -469,3 +472,79 @@ def test_32_v6_hotfix_validator_detects_v6_enterprise_defects():
         ds_errs.extend(_check_ordered_model(ds, _DS_CONTENT_ORDER))
     assert len(ds_errs) == 1 and "column" in ds_errs[0]
     assert len(list(v6e.iter("computed-sort"))) == 13
+# ---------------- FINAL POLISHED WORKBOOK REGRESSION TESTS ----------------
+
+FINAL_POL_TWB = ROOT / "tableau" / "AEGIS_360_FINAL_POLISHED.twb"
+FINAL_POL_TWBX = ROOT / "tableau" / "AEGIS_360_FINAL_POLISHED.twbx"
+
+
+def test_33_final_polished_map_bounds_include_americas():
+    """Regression guard: WS_01_Global_Map must not crop USA/Alaska (-68 deg lon bug)."""
+    root_el = ET.fromstring(FINAL_POL_TWB.read_bytes())
+    ws1 = root_el.find("./worksheets/worksheet[@name='WS_01_Global_Map']")
+    assert ws1 is not None
+    lon_found = lat_found = False
+    for enc in ws1.findall("./table/style/style-rule[@element='axis']/encoding[@attr='space']"):
+        fld = enc.attrib.get("field", "")
+        if "Longitude" in fld:
+            assert float(enc.attrib["min"]) <= -18_000_000, "Map longitude min crops Americas!"
+            assert float(enc.attrib["max"]) >= 18_000_000, "Map longitude max crops East Asia/Oceania!"
+            lon_found = True
+        elif "Latitude" in fld:
+            assert float(enc.attrib["min"]) <= -6_000_000
+            assert float(enc.attrib["max"]) >= 12_000_000
+            lat_found = True
+    assert lon_found and lat_found
+
+
+def test_34_final_polished_ws03_palette_and_uniform_1280x720():
+    root_el = ET.fromstring(FINAL_POL_TWB.read_bytes())
+    mds = root_el.find("./datasources/datasource[@name='federated.aegis_country_year_master']")
+    colors = {}
+    for enc in mds.findall("./style/style-rule[@element='mark']/encoding[@field='[none:Calculation_0174010149711872:nk]']"):
+        for mp in enc.findall("./map"):
+            b = mp.find("./bucket")
+            if b is not None and b.text:
+                colors[b.text.strip('"')] = mp.attrib["to"].lower()
+    assert colors.get("India (Focus)") == "#f59e0b", f"Unexpected India colour: {colors}"
+    assert colors.get("Other Economies") == "#22d3ee", f"Unexpected Others colour: {colors}"
+    for db in root_el.findall("./dashboards/dashboard"):
+        sz = db.find("./size")
+        assert sz is not None
+        assert sz.attrib.get("minwidth") == "1280" and sz.attrib.get("maxwidth") == "1280", (
+            f"Dashboard {db.attrib['name']} width mismatch: {sz.attrib}"
+        )
+        assert sz.attrib.get("minheight") == "720" and sz.attrib.get("maxheight") == "720"
+
+
+def test_35_final_polished_native_sort_with_manifest_flag():
+    root_el = ET.fromstring(FINAL_POL_TWB.read_bytes())
+    assert root_el.find("./document-format-change-manifest/SortTagCleanup") is not None
+    assert root_el.find("./document-format-change-manifest/MapboxVectorStylesAndLayers") is not None
+    assert len(list(root_el.iter("computed-sort"))) == 13
+    for ws in root_el.findall("./worksheets/worksheet"):
+        view = ws.find("./table/view")
+        sliced = {s.text for s in view.findall("./slices/column") if s.text}
+        for flt in view.findall("./filter"):
+            assert flt.attrib.get("column") in sliced, f"{ws.attrib['name']} filter missing from <slices>"
+        view_order_stc = ["datasources", "mapsources", "datasource-dependencies", "filter", "computed-sort", "filter", "slices", "aggregation"]
+        valid_tags = set(view_order_stc)
+        seen_post_sort = False
+        for ch in view:
+            assert ch.tag in valid_tags, f"{ws.attrib['name']} disallowed view child <{ch.tag}>"
+            if ch.tag in ("slices", "aggregation"):
+                seen_post_sort = True
+            elif ch.tag == "computed-sort":
+                assert not seen_post_sort, f"{ws.attrib['name']} <computed-sort> placed after <slices>/<aggregation>!" 
+        for cs in view.findall("./computed-sort"):
+            assert cs.attrib.get("direction") == "DESC"
+
+
+def test_36_final_polished_packaging_and_hyper_parity():
+    import hashlib
+    with zipfile.ZipFile(FINAL_POL_TWBX) as zf, zipfile.ZipFile(TWBX_PATH) as z5:
+        names = zf.namelist()
+        assert len(names) == 20 and "AEGIS_360_FINAL_POLISHED.twb" in names
+        h_pol = {n: hashlib.sha256(zf.read(n)).hexdigest() for n in names if n.endswith(".hyper")}
+        h_v5 = {n: hashlib.sha256(z5.read(n)).hexdigest() for n in z5.namelist() if n.endswith(".hyper")}
+        assert len(h_pol) == 19 and h_pol == h_v5

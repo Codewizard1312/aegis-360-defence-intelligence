@@ -1,12 +1,15 @@
 # AEGIS 360 — Global Defence, Geopolitical Risk & Strategic Economic Intelligence Platform
 
-[![CI](https://github.com/<your-username>/aegis-360-defence-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/aegis-360-defence-intelligence/actions)
+![AEGIS 360 Banner](assets/thumbnails/AEGIS_360_GitHub_Banner.png)
+
+[![CI](https://github.com/Codewizard1312/aegis-360-defence-intelligence/actions/workflows/aegis-validation.yml/badge.svg)](https://github.com/Codewizard1312/aegis-360-defence-intelligence/actions)
+[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub_Pages-22D3EE)](https://codewizard1312.github.io/aegis-360-defence-intelligence/)
 ![Tableau](https://img.shields.io/badge/Tableau-2026.2-E97627?logo=tableau)
 ![DuckDB](https://img.shields.io/badge/Warehouse-DuckDB_2.0-FFF000?logo=duckdb)
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python)
 ![License](https://img.shields.io/badge/License-MIT-10B981)
 
-> **Enterprise-grade, zero-cost, reproducible strategic economics & geopolitical risk analytics platform** powered by a 20-table DuckDB star/constellation warehouse, 5 statistical/ML model families, 65 verified analytical SQL queries, 90 documented Tableau calculated fields, 19 native `.hyper` extracts, and a 12-dashboard Tableau workbook (`AEGIS_360.twbx`).
+> **Enterprise-grade, zero-cost, reproducible strategic economics & geopolitical risk analytics platform** powered by a 20-table DuckDB star/constellation warehouse, 5 statistical/ML model families, 65 verified analytical SQL queries, 90 documented Tableau calculated fields, 19 native `.hyper` extracts, and a 12-dashboard Tableau workbook (`tableau/AEGIS_360_FINAL_POLISHED.twbx`).
 
 *Scope & Safety Notice*: Exclusively uses **legally accessible, publicly available, non-sensitive aggregate economic and historical data**. Contains zero classified locations, operational vulnerabilities, tactical intelligence, or fabricated figures. Observed data, derived indicators, model forecasts, and hypothetical scenarios are explicitly separated throughout.
 
@@ -14,7 +17,7 @@
 
 ## Executive Highlights (100% Verified from Real Pipeline Outputs)
 
-- **Global Defence Spending (2025)**: **$2,837.6B nominal** (**$2,085.6B constant 2015 USD**, US-CPI/GDP-deflator chained), equivalent to **2.46% of global GDP** across **149** reporting economies (official WB/SIPRI `WLD` aggregate: **\,856.0B**, **0.64%** gap for non-WB entities) — up from **$714.4B nominal / $1,111.1B real in 1995**.
+- **Global Defence Spending (2025)**: **$2,837.6B nominal** (**$2,085.6B constant 2015 USD**, US-CPI/GDP-deflator chained), equivalent to **2.46% of global GDP** across **149** reporting economies (official WB/SIPRI `WLD` aggregate: **$2,856.0B**, **0.64%** gap for non-WB entities) — up from **$714.4B nominal / $1,111.1B real in 1995**.
 - **Top 5 Economies (2025)**: USA **$954.4B** (3.12% GDP, 33.6% global share), China **$335.5B** (1.72% GDP, 11.8%), Russia **$190.4B** (7.50% GDP, 6.7%), Germany **$113.6B** (2.27% GDP, 4.0%), **India $92.1B** (2.30% GDP, 3.2%).
 - **India Strategic Trajectory**: Union Budget Defence BE expanded from **₹2.29 lakh cr (FY 2014–15)** to **₹7.85 lakh cr (FY 2026–27 BE, +15.19% YoY)**; domestic defence production reached **₹1.78 lakh cr (FY 2025–26)** and defence exports climbed from **₹686 cr (FY 2013–14)** to **₹38,424 cr (FY 2025–26)**.
 - **Global Arms Industry**: SIPRI Top 100 aggregate arms revenues climbed from **$524B (2019)** to a record **$766B (2025, +7.7% real YoY)**; Indian DPSUs HAL (#48, $4.01B) and BEL (#62, $2.70B) featured among cited Top 100 primes.
@@ -41,14 +44,14 @@ flowchart LR
     F --> H["19 Native Tableau .hyper Extracts<br/>+ CSV Fallbacks"]
     G --> H
     D --> H
-    H --> I["Tableau Workbook (1600x900)<br/>tableau/AEGIS_360.twbx<br/>12 Dashboards • 90 Calcs"]
+    H --> I["Tableau Workbook (1600x900)<br/>tableau/AEGIS_360_FINAL_POLISHED.twbx<br/>12 Dashboards • 90 Calcs"]
 ```
 
 ---
 
 ## Dashboard Preview Gallery
 
-*(Python-rendered analytical companion visuals from the exact DuckDB warehouse — open `tableau/AEGIS_360.twbx` in Tableau Desktop 2026.2 for interactive exploration)*
+*(Python-rendered analytical companion visuals from the exact DuckDB warehouse — open `tableau/AEGIS_360_FINAL_POLISHED.twbx` in Tableau Desktop 2026.2 for interactive exploration)*
 
 | 01 Global Strategic Command | 02 Indian Defence Intelligence |
 |---|---|
@@ -81,7 +84,7 @@ powershell -ExecutionPolicy Bypass -File scripts/run_pipeline.ps1 -SkipIngest
 - **Pytest QA & Reconciliation Suite**: `20 / 20 PASSED`
 - **Analytical SQL Audit**: `65 / 65 PASSED`
 - **Automated Warehouse Data Quality Checks**: `27 PASS`, `1 INFO` (structural debt missingness disclosed), `0 FAIL`
-- **Tableau Packaging**: `tableau/AEGIS_360.twbx` validated ZIP containing `AEGIS_360.twb` + 19 native `.hyper` extracts
+- **Tableau Packaging**: `tableau/AEGIS_360_FINAL_POLISHED.twbx` validated ZIP containing `AEGIS_360.twb` + 19 native `.hyper` extracts
 
 ---
 
@@ -95,7 +98,7 @@ powershell -ExecutionPolicy Bypass -File scripts/run_pipeline.ps1 -SkipIngest
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) — Phase-by-phase tracker
 
 ## Live Tableau Public Link
-*Pending user upload — see [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) to publish `tableau/AEGIS_360.twbx` and insert your verified public URL here.*
+*Pending user upload — see [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) to publish `tableau/AEGIS_360_FINAL_POLISHED.twbx` and insert your verified public URL here.*
 
 ## Key Limitations & Disclosures
 1. **Constant-USD Deflation**: Real series use US-CPI (chained with observed 2025 US GDP deflator ratio `122.36 / 119.03`), which differs from SIPRI's native LCU-deflation methodology.
@@ -113,3 +116,15 @@ LinkedIn: `<your-linkedin-url>` • GitHub: `<your-github-url>` • Email: `<you
 - [MODEL_VALIDATION_REPORT.md](MODEL_VALIDATION_REPORT.md) — Rolling-origin CV & untouched 2022–2025 test results
 - [RESEARCH_FINDINGS.md](RESEARCH_FINDINGS.md) — 16 SQL-backed strategic economic findings
 - [INTERVIEW_PREPARATION.md](INTERVIEW_PREPARATION.md) — 3 resume bullets, LinkedIn post, 3-min script & Q&A
+
+
+---
+
+## Verified Links & Release Status
+
+- **GitHub Repository**: https://github.com/Codewizard1312/aegis-360-defence-intelligence
+- **Portfolio Showcase (GitHub Pages)**: https://codewizard1312.github.io/aegis-360-defence-intelligence/
+- **Final Tableau Workbook**: `tableau/AEGIS_360_FINAL_POLISHED.twbx` (`2,953,785` bytes, 19 embedded `.hyper` extracts, uniform `1280×720` layout, full-world map bounds, Cyan/Amber India highlight, 13 native descending sorts)
+- **Automated Checks**: **`36/36` Pytest PASS** (`tests/test_aegis_pipeline.py`), **`65/65` SQL PASS** (`scripts/audit_sql_65.py`), **`19/19` Hyper API verified**, **`27 PASS / 1 INFO / 0 FAIL`** in `fact_data_quality`.
+- **Tableau Public Live Embed**: Pending interactive Tableau Public account sign-in (and local Windows Defender Controlled Folder Access allow-listing for automated `hyperd.exe` GUI screenshot capture — see `TABLEAU_RUNTIME_VALIDATION.md`).
+- **LinkedIn Thumbnail**: `assets/thumbnails/AEGIS_360_LinkedIn_Thumbnail.png` (`1200×627`)

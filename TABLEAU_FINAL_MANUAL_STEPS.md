@@ -1,16 +1,19 @@
-# TABLEAU_FINAL_MANUAL_STEPS.md — Minimal Remaining GUI-Only Steps
+# AEGIS 360 — Remaining Unavoidable Manual Steps (Only 2)
 
-Everything safe to automate has already been applied inside **`tableau\AEGIS_360_V6_ENTERPRISE.twbx`**. Only **these quick native GUI touches** remain inside Tableau Desktop `2026.2`:
+Everything that could be automated safely has been executed. Only **two** actions require your direct Windows/account interaction:
 
-1. **Open & Verify**: Double-click **`tableau\AEGIS_360_V6_ENTERPRISE.twbx`** → confirm zero errors and check all 12 tabs fit comfortably on `1280×720`.
-2. **Fix the 2 Unknown Map Locations (`WS_01_Global_Map`)**: Click **bottom-right `2 unknown` → Edit Locations…** → match to Tableau's standard country name. Hide `Lat`/`Lon` headers if still visible (**uncheck Show Header**). Confirm **Map → Background Maps → Dark**.
-3. **Assign India Highlight Colours (`WS_03_Top_Spenders`)**: Click **Color → Edit Colors…** → `India (Focus)` = **`#F59E0B` (Amber)**, `Other Economies` = **`#22D3EE` (Cyan)**.
-4. **Add Colour to `WS_02_Global_Trend`**: `Nominal` = **`#22D3EE` (Cyan)**, `Real 2015 USD` = **`#F59E0B` (Amber dashed)**.
-5. **Expose Optional Interactive Controls**:
-   - Dashboard 01: Right-click `year` / `region_name` / `country_name` → **Show Filter** (Apply to Worksheets → Selected Worksheets).
-   - Dashboard 09 (`WS_19_Forecast_Bands`): Add dual-axis `lower_95`/`upper_95` Area band (`#F59E0B`, 18% opacity).
-   - Dashboard 10: Right-click `country_iso3` / `scenario_id` / parameters → **Show Parameter** (label clearly as precomputed scenario selector unless wired to custom calc).
-   - Add **6 tiny KPI tile sheets** on Dashboard 01 (exact verified 2025 values in `ANALYTICAL_RECONCILIATION_REPORT.md`).
-   - Optional native **Navigation** buttons from the **Objects** pane (bottom-left) + **Viz-in-Tooltip** on `WS_01_Global_Map`.
-6. **Save Final Release**: **File → Save As… → `tableau\AEGIS_360_FINAL.twbx`**, close & reopen once to verify!
-7. **Export 12 Genuine Tableau Screenshots**: **Dashboard → Export Image…** → save to `screenshots/` (and `docs/screenshots/`), then follow `DEPLOYMENT_GUIDE.md` for Tableau Public + GitHub Pages!
+## 1. Allow Tableau / Hyper Through Windows Defender Controlled Folder Access (1 min)
+During automated launch, Tableau Desktop `2026.2` opened `tableau\AEGIS_360_FINAL_POLISHED.twbx` with **0 XML parser errors**, but Defender Controlled Folder Access (`Event ID 1123`) blocked `hyperd.exe` from rotating `Documents\My Tableau Repository\Logs\hyperd.log` (`Error Code: AC0843EA`).
+1. Open **Windows Security → Virus & threat protection → Ransomware protection → Manage ransomware protection → Allow an app through Controlled folder access**.
+2. Add:
+   - `C:\Program Files\Tableau\Tableau 2026.2\bin\tableau.exe`
+   - `C:\Program Files\Tableau\Tableau 2026.2\bin\hyper\hyperd.exe`
+3. Open `tableau\AEGIS_360_FINAL_POLISHED.twbx` in Tableau Desktop `2026.2`.
+4. Visually inspect all 12 dashboards (confirm `WS_01_Global_Map` shows the full world incl. USA, `WS_03_Top_Spenders` shows Amber India & Cyan others sorted descending, all 12 ranking sheets sorted descending, `WS_06` excludes Somalia `+4,131%` raw outlier, and DB 12 is `1280×720`), then **File → Save**.
+5. Optional: export real Tableau screenshots (**Dashboard → Export Image…**) to replace the companion gallery if desired.
+
+## 2. Publish to Tableau Public (2 min, Requires Account Sign-In)
+1. In Tableau Desktop `2026.2`, click **Server → Tableau Public → Save to Tableau Public…**.
+2. Sign in to your Tableau Public account.
+3. Title: **`AEGIS 360 — Defence & Strategic Economic Intelligence`**.
+4. Copy the published URL and share/paste it into `docs/index.html` and `README.md` (note: workbook is a static 1990–2025 public-data snapshot — not a live auto-refresh connection).

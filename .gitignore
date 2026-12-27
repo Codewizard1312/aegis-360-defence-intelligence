@@ -10,6 +10,8 @@ venv/
 .env
 *.key
 *.pem
+*secret*
+*token*
 
 # Large generated / raw caches (keep manifests & scripts committed)
 data/raw/**/*.xls
@@ -21,15 +23,21 @@ data/warehouse/*.duckdb
 data/warehouse/*.duckdb.wal
 tableau/extracts/*.hyper
 
-# Keep curated CSV marts/metadata tracked if small; ignore huge temp files
+# Local backups, temporary & superseded diagnostic artifacts
+backups/
 *.tmp
 *.bak
 ~$*
+hyperd*.log
+tableau/AEGIS_360_FINAL_BACKUP.twbx
+tableau/AEGIS_360_V3_*
+tableau/AEGIS_360_V4_*
+tableau/AEGIS_360_V6_ENTERPRISE.*
+AEGIS_360_FINAL.twbx
+AEGIS_360_V5_HOTFIX.twbx
+screenshots/tableau/01_global_strategic_command_live.png
 
 # OS
 .DS_Store
 Thumbs.db
 desktop.ini
-# Local pre-audit backups & Hyper logs
-backups/
-hyperd*.log

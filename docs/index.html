@@ -3,77 +3,159 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AEGIS 360 — Global Defence, Geopolitical Risk & Strategic Economic Intelligence</title>
+  <title>AEGIS 360 — Defence &amp; Strategic Economic Intelligence</title>
   <style>
-    :root { --bg: #0b1220; --panel: #162032; --border: #26354d; --text: #f1f5f9; --muted: #94a3b8; --cyan: #22d3ee; --amber: #f59e0b; --emerald: #10b981; --red: #ef4444; }
+    :root { --bg: #0b1220; --panel: #131f32; --panel2: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --cyan: #22d3ee; --amber: #f59e0b; --green: #22c55e; --red: #ef4444; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
-    header { background: linear-gradient(135deg, #0b1220 0%, #10203a 100%); border-bottom: 1px solid var(--border); padding: 3rem 1.5rem 2.5rem; text-align: center; }
-    h1 { margin: 0; font-size: 2.4rem; letter-spacing: 0.04em; color: var(--cyan); }
-    .sub { color: var(--muted); max-width: 820px; margin: 0.75rem auto 1.25rem; font-size: 1.05rem; }
-    .badges span { display: inline-block; background: var(--panel); border: 1px solid var(--border); padding: 0.25rem 0.7rem; border-radius: 999px; font-size: 0.8rem; color: var(--text); margin: 0.2rem; }
-    main { max-width: 1200px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-bottom: 2.25rem; }
-    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { background: linear-gradient(135deg, #0b1220 0%, #11223d 100%); border-bottom: 2px solid var(--cyan); padding: 2.8rem 1.5rem 2.2rem; text-align: center; }
+    .pill { display: inline-block; border: 1px solid var(--cyan); color: var(--cyan); background: rgba(34,211,238,0.08); border-radius: 999px; font-size: 0.78rem; padding: 0.25rem 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; margin-bottom: 0.9rem; }
+    h1 { margin: 0; font-size: 2.7rem; letter-spacing: 0.05em; color: var(--text); }
+    .subtitle { color: var(--amber); font-size: 1.2rem; font-weight: 600; margin: 0.45rem 0 0.8rem; }
+    .sub { color: var(--muted); max-width: 820px; margin: 0 auto 1.25rem; font-size: 1rem; }
+    .cta-row { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin: 1.25rem 0; }
+    .btn { display: inline-block; padding: 0.65rem 1.25rem; border-radius: 8px; font-weight: 600; font-size: 0.92rem; border: 1px solid var(--border); background: var(--panel2); color: var(--text); }
+    .btn.primary { background: var(--cyan); color: #06202b; border-color: var(--cyan); }
+    .badges span { display: inline-block; background: var(--panel); border: 1px solid var(--border); padding: 0.24rem 0.7rem; border-radius: 999px; font-size: 0.78rem; color: var(--muted); margin: 0.2rem; }
+    main { max-width: 1180px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 1rem; margin: 1.5rem 0 2.25rem; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; }
     .kpi-val { font-size: 1.7rem; font-weight: 700; color: var(--cyan); }
-    .kpi-lbl { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    h2 { color: var(--cyan); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; margin-top: 2.5rem; }
-    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 1.25rem; }
-    .gallery img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; }
-    .embed-box { border: 1px dashed var(--cyan); background: rgba(34,211,238,0.05); border-radius: 10px; padding: 2rem; text-align: center; color: var(--muted); margin-top: 1rem; }
-    table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.9rem; }
-    th, td { border: 1px solid var(--border); padding: 0.6rem 0.75rem; text-align: left; }
-    th { background: #1c2a42; color: var(--cyan); }
-    footer { text-align: center; color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--border); padding: 1.5rem; }
+    .kpi-val.amber { color: var(--amber); }
+    .kpi-lbl { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.2rem; }
+    .kpi-note { font-size: 0.75rem; color: var(--muted); margin-top: 0.35rem; }
+    h2 { color: var(--cyan); border-bottom: 1px solid var(--border); padding-bottom: 0.45rem; margin-top: 2.5rem; font-size: 1.35rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.1rem; margin-top: 1rem; }
+    .fig { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 0.75rem; }
+    .fig img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+    .fig figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.55rem; }
+    .notice { border: 1px dashed var(--amber); background: rgba(245,158,11,0.06); border-radius: 10px; padding: 1.25rem 1.4rem; color: var(--text); margin-top: 1rem; }
+    .notice p { margin: 0.35rem 0; color: var(--muted); font-size: 0.92rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.88rem; display: block; overflow-x: auto; }
+    th, td { border: 1px solid var(--border); padding: 0.55rem 0.75rem; text-align: left; white-space: nowrap; }
+    th { background: var(--panel2); color: var(--cyan); }
+    .status-pass { color: var(--green); font-weight: 700; }
+    .status-info { color: var(--amber); font-weight: 700; }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--border); padding: 1.75rem 1rem; margin-top: 2rem; }
+    @media (max-width: 600px) { h1 { font-size: 2rem; } .gallery { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <header>
+    <div class="pill">Public-Data Strategic Analytics Portfolio</div>
     <h1>AEGIS 360</h1>
-    <p class="sub">Global Defence, Geopolitical Risk &amp; Strategic Economic Intelligence Platform — Built with Tableau 2026.2, DuckDB, Python &amp; SQL using 100% real, public, non-sensitive data (1990–2025).</p>
+    <div class="subtitle">Defence &amp; Strategic Economic Intelligence Platform</div>
+    <p class="sub">Enterprise-grade, reproducible portfolio analytics combining 12 Tableau 2026.2 dashboards, 19 native Hyper extracts, a 20-table DuckDB warehouse, 65 verified SQL queries, and 5 statistical/ML model families built exclusively from public, non-sensitive data (1990&ndash;2025).</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://github.com/Codewizard1312/aegis-360-defence-intelligence">View GitHub Repository</a>
+      <a class="btn" href="https://raw.githubusercontent.com/Codewizard1312/aegis-360-defence-intelligence/main/tableau/AEGIS_360_FINAL_POLISHED.twbx">Download Tableau Workbook (.twbx)</a>
+      <a class="btn" href="https://github.com/Codewizard1312/aegis-360-defence-intelligence/blob/main/FINAL_DELIVERY.md">Final Validation Report</a>
+    </div>
     <div class="badges">
-      <span>213 Economies</span><span>20-Table DuckDB Warehouse</span><span>65 SQL Queries</span><span>5 ML/Stat Models</span><span>19 Native .hyper Extracts</span><span>12 Tableau Dashboards</span><span>14/14 Pytest PASS</span>
+      <span>12 Tableau Dashboards</span>
+      <span>28 Worksheets</span>
+      <span>19 .hyper Extracts</span>
+      <span>65/65 SQL PASS</span>
+      <span>36/36 Pytest PASS</span>
+      <span>MIT License</span>
     </div>
   </header>
+
   <main>
     <div class="kpi-grid">
-      <div class="card"><div class="kpi-lbl">Global Spend (2025)</div><div class="kpi-val">$2,837.6B</div><div>$2,085.6B real (2015 USD) • 2.46% GDP</div></div>
-      <div class="card"><div class="kpi-lbl">India Defence BE (FY26–27)</div><div class="kpi-val">₹7.85 L Cr</div><div>+15.19% YoY • Capital ₹2.19 L Cr</div></div>
-      <div class="card"><div class="kpi-lbl">India Exports (FY25–26)</div><div class="kpi-val">₹38,424 Cr</div><div>&gt;56× growth since FY 2013–14</div></div>
-      <div class="card"><div class="kpi-lbl">SIPRI Top 100 Total (2025)</div><div class="kpi-val">$766B</div><div>+7.7% real YoY across global primes</div></div>
+      <div class="card">
+        <div class="kpi-val">$2,837.6B</div>
+        <div class="kpi-lbl">2025 Reporting Spend</div>
+        <div class="kpi-note">149 economies (WB/SIPRI WLD: $2,856.0B)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-val amber">$2,085.6B</div>
+        <div class="kpi-lbl">Real Spend (2015 USD)</div>
+        <div class="kpi-note">Chained US CPI &amp; GDP deflator</div>
+      </div>
+      <div class="card">
+        <div class="kpi-val amber">+4.10%</div>
+        <div class="kpi-lbl">Real YoY Growth</div>
+        <div class="kpi-note">Nominal YoY: +7.01% (2024&rarr;2025)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-val">2.46%</div>
+        <div class="kpi-lbl">Global % of GDP</div>
+        <div class="kpi-note">Matched reporting set (WLD: 2.48%)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-val">73.03%</div>
+        <div class="kpi-lbl">Top-10 Concentration</div>
+        <div class="kpi-note">USA #1 ($954.4B) &bull; India #5 ($92.1B)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-val" style="color:var(--green);">36 / 36</div>
+        <div class="kpi-lbl">Automated Tests</div>
+        <div class="kpi-note">65/65 SQL &bull; 27 PASS / 1 INFO / 0 FAIL</div>
+      </div>
     </div>
 
-    <h2>Interactive Tableau Public Dashboard</h2>
-    <div class="embed-box">
-      <strong>Tableau Public Embed Placeholder</strong><br />
-      Publish <code>tableau/AEGIS_360.twbx</code> to Tableau Public (see <code>DEPLOYMENT_GUIDE.md</code>) and paste your Tableau Public <code>&lt;div class='tableauPlaceholder'&gt;</code> embed code here to activate the live interactive dashboard.
+    <h2>Interactive Tableau Public Status</h2>
+    <div class="notice">
+      <strong>Status: Static Snapshot Portfolio Showcase (Tableau Public Publish Pending User Sign-In)</strong>
+      <p>The native packaged workbook <code>tableau/AEGIS_360_FINAL_POLISHED.twbx</code> (2.95 MB, containing all 19 verified <code>.hyper</code> extracts) is available for direct download above and passes structural validation + 36/36 Pytest + 65/65 SQL. Publishing to Tableau Public requires interactive Tableau Public account authentication, and automated headless GUI verification on this Windows host was blocked by Windows Defender Controlled Folder Access (Event ID 1123). Once published, the live Tableau Public interactive embed will appear here.</p>
     </div>
 
-    <h2>Analytical Preview Gallery (Verified Warehouse Outputs)</h2>
+    <h2>Analytical Companion Gallery (Generated from DuckDB Warehouse)</h2>
+    <p style="color:var(--muted);font-size:0.9rem;">These are Python-rendered companion charts computed directly from the same DuckDB warehouse and 19 <code>.hyper</code> extracts powering the Tableau workbook — <em>not</em> fabricated mockups of Tableau UI.</p>
     <div class="gallery">
-      <img src="screenshots/01_global_strategic_command.png" alt="Global Strategic Command Centre" />
-      <img src="screenshots/02_india_defence_intelligence.png" alt="Indian Defence Intelligence" />
-      <img src="screenshots/03_gpr_industry_trade.png" alt="Geopolitical Risk, Industry & Trade" />
-      <img src="screenshots/04_critical_minerals_usgs2026.png" alt="Critical Minerals USGS MCS 2026" />
-      <img src="screenshots/05_forecasting_and_clustering.png" alt="Forecasting and Clustering" />
-      <img src="screenshots/06_risk_and_stress_testing.png" alt="Risk and Stress Testing" />
+      <figure class="fig">
+        <img src="screenshots/01_global_strategic_command.png" alt="Global Strategic Command analytical visual" loading="lazy" />
+        <figcaption>01 &mdash; Global nominal vs real (2015 USD) expenditure, Top 10 economies (2025), and regional &amp; bloc trajectories.</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="screenshots/02_india_defence_intelligence.png" alt="India Defence Intelligence analytical visual" loading="lazy" />
+        <figcaption>02 &mdash; India Union Budget BE (FY14&ndash;27 BE, noting FY20&ndash;21 basis break), defence production/exports &amp; peer trends.</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="screenshots/03_gpr_industry_trade.png" alt="GPR, industry revenue and arms trade analytical visual" loading="lazy" />
+        <figcaption>03 &mdash; Global GPR Index (WLD only), SIPRI Top 100 aggregate vs cited subset, and SIPRI TIV trade volume index.</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="screenshots/04_critical_minerals_usgs2026.png" alt="USGS 2026 Critical Minerals analytical visual" loading="lazy" />
+        <figcaption>04 &mdash; USGS Mineral Commodity Summaries 2026 (CC0): U.S. net import reliance % &amp; top foreign suppliers.</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="screenshots/05_forecasting_and_clustering.png" alt="Forecasting and clustering analytical visual" loading="lazy" />
+        <figcaption>05 &mdash; Rolling-origin CV (&le;2021) + untouched 2022&ndash;2025 test forecasts &amp; K-Means economic clusters (K=5, ARI=0.80).</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="screenshots/06_risk_and_stress_testing.png" alt="Economic risk and stress-testing analytical visual" loading="lazy" />
+        <figcaption>06 &mdash; 8-pillar research risk indicators (155 economies, avg cov 78.1%) &amp; hypothetical India 2030 Fisher scenarios.</figcaption>
+      </figure>
     </div>
 
-    <h2>Model Evaluation &amp; QA Summary</h2>
+    <h2>Verification &amp; Source Register</h2>
     <table>
-      <thead><tr><th>Component</th><th>Key Metric / Verification</th><th>Status</th></tr></thead>
+      <thead>
+        <tr><th>Component</th><th>Verification</th><th>Source / Standard</th><th>Notes</th></tr>
+      </thead>
       <tbody>
-        <tr><td>Forecasting (2021–2025 holdout)</td><td>21 entities • ARIMA_Log 9 wins (12.75% MAPE), Holt_Damped 4 (5.41%), Drift 8 (24.46%)</td><td style="color:var(--emerald)">PASS</td></tr>
-        <tr><td>Macro Regression (OLS HC3)</td><td>Broad Macro N=3,556 (R²=0.889) • Fiscal+GPR N=401 (R²=0.919) • Non-causal</td><td style="color:var(--emerald)">PASS</td></tr>
-        <tr><td>Clustering (K-Means)</td><td>K=5 • Silhouette 0.3283 • 5-seed ARI stability 0.8266</td><td style="color:var(--emerald)">PASS</td></tr>
-        <tr><td>Anomaly Detection</td><td>48 consensus anomaly flags / 4,515 country-years (Mod-Z + IsoForest)</td><td style="color:var(--emerald)">PASS</td></tr>
-        <tr><td>Risk Composite (8 Pillars)</td><td>155/155 countries scored • Avg cov 78.1% • Spearman sensitivity 0.930–0.987</td><td style="color:var(--emerald)">PASS</td></tr>
-        <tr><td>SQL &amp; Pytest Verification</td><td>65/65 SQL queries • 14/14 Pytest • 27 PASS / 0 FAIL warehouse checks</td><td style="color:var(--emerald)">PASS</td></tr>
+        <tr><td>Defence Expenditure (1990&ndash;2025)</td><td class="status-pass">RECONCILED</td><td>SIPRI via WB WDI (CC BY 4.0)</td><td>Official WLD vs 149-country sum disclosed</td></tr>
+        <tr><td>Macro &amp; Governance Indicators</td><td class="status-pass">VERIFIED</td><td>WB WDI &amp; WGI Source 3 (CC BY 4.0)</td><td>Somalia raw HIPC outlier preserved &amp; noted</td></tr>
+        <tr><td>Geopolitical Risk Index</td><td class="status-pass">VERIFIED</td><td>Caldara &amp; Iacoviello (Academic)</td><td>WLD timeline separated from national series</td></tr>
+        <tr><td>Critical Minerals (2021&ndash;2025)</td><td class="status-pass">VERIFIED</td><td>USGS MCS 2026 (CC0 1.0)</td><td>Non-additive commodity units respected</td></tr>
+        <tr><td>Arms Trade Volume (1990&ndash;2025)</td><td class="status-pass">SEPARATED</td><td>SIPRI TIV &amp; UN Comtrade HS-93</td><td>TIV volume index &ne; USD monetary revenue</td></tr>
+        <tr><td>India Budget &amp; Production</td><td class="status-pass">VERIFIED</td><td>GoI MoF / MoD / DDP / PIB</td><td>FY20&ndash;21 4-demand reporting break guarded</td></tr>
+        <tr><td>DuckDB Data Quality</td><td class="status-info">27 PASS / 1 INFO</td><td><code>fact_data_quality</code></td><td>INFO: public_debt_missing_pct = 78.22%</td></tr>
       </tbody>
     </table>
+
+    <h2>Scope, Methodology &amp; Limitations</h2>
+    <p style="color:var(--muted);font-size:0.9rem;">AEGIS 360 exclusively analyzes publicly available, non-sensitive historical economic and industrial statistics. It contains no classified data, military locations, operational capabilities, or targeting information. Regression results represent non-causal associations; composite risk scores are research indicators (not official sovereign ratings); and all stress-testing scenarios are hypothetical projections. No government affiliation is claimed.</p>
   </main>
+
   <footer>
-    AEGIS 360 • Public Non-Sensitive Data Only • Observed vs Derived vs Forecast vs Hypothetical Clearly Disclosed • Zero Paid Infrastructure
+    AEGIS 360 &bull; Built by Ayush Bhushan (<a href="https://github.com/Codewizard1312">Codewizard1312</a>) &bull;
+    <a href="https://github.com/Codewizard1312/aegis-360-defence-intelligence">GitHub</a> &bull;
+    <a href="https://github.com/Codewizard1312/aegis-360-defence-intelligence/blob/main/DATA_LICENSES.md">Data Licenses</a>
   </footer>
 </body>
 </html>
