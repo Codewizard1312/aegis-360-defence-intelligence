@@ -41,3 +41,7 @@ screenshots/tableau/01_global_strategic_command_live.png
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Tableau autosave recovery files
+*.twbr
+~*.twb*
