@@ -108,8 +108,8 @@ powershell -ExecutionPolicy Bypass -File scripts/run_pipeline.ps1 -SkipIngest
 5. **Tableau GUI Validation**: `.twb`/`.twbx` XML and `.hyper` extracts passed automated integrity tests; final visual inspection in Tableau Desktop 2026.2 is required prior to Tableau Public publishing.
 
 ## Author
-**[Your Name]** — Data Analytics & AI Portfolio Project  
-LinkedIn: `<your-linkedin-url>` • GitHub: `<your-github-url>` • Email: `<your-email>`
+**Ayush Bhushan** — Data Analytics & AI Portfolio Project  
+LinkedIn: https://www.linkedin.com/in/ayush-bhushan-408174320/ • GitHub: https://github.com/Codewizard1312 • Email: ayushbhushan132004@gmail.com
 ---
 ## V2 Audit & Research Reports
 - [AUDIT_REPORT_V2.md](AUDIT_REPORT_V2.md) — Full remediation log (10 defects found & fixed)
